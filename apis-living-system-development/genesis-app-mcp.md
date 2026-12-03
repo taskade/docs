@@ -518,7 +518,7 @@ These tools show who can use the data of a Taskade Genesis app, and who can crea
 
 | Tool | What it does |
 | --- | --- |
-| `app_access` | Read only. For one app, list each project list with its access setting as the **Publish** menu shows it. For each list, it says what a visitor with no account, a signed-in app user, the app account of a workspace editor, and an app admin can do. It never returns a row |
+| `app_access` | Read only. For one app, list each project list with its access setting as the **Publish** menu shows it. For each list, it says what a visitor with no account, a signed-in app user, the app account of a workspace editor, and an app admin can do. It reads the settings only: it never returns the records that a list holds |
 | `app_users` | For the workspace owner. `mode: "list"` returns the sign-up mode of an app and the people with an account, 50 at a time. `mode: "set_signup_mode"` with `signupMode` `open` or `invite` sets who can create an account. It first returns a preview and changes nothing. Call again with `confirm: true` to make the change |
 
 ### Project lifecycle
