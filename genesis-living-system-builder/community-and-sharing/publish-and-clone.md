@@ -70,7 +70,7 @@ Taskade Genesis has two publishing strategies:
 Both strategies work on every plan, Free included. You can change the strategy at any time in the app settings. Auto is good while you build. Manual is good when real users use your app.
 
 {% hint style="info" %}
-**New apps save changes as drafts.** When Taskade EVE finishes the first build of a new app, the app goes live once at its link, unlisted. After that, Taskade saves each change as a draft. Visitors see a change only after you click **Publish** again. The header button reads **Update** when changes wait to go live, and **Live** when the app is up to date.
+**New apps save changes as drafts.** When Taskade EVE finishes the first build of a new app, the app goes live once at its link, unlisted. After that, Taskade saves each change as a draft. Visitors see a change only after you click **Update**. The header button reads **Update** when changes wait to go live. While the app is live but unlisted, the button reads **Publish** with a small green dot. To make the app public, click **Publish** and turn on **Show in public listings**. A public app that is up to date reads **Live**.
 {% endhint %}
 
 ---

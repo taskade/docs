@@ -106,7 +106,7 @@ How version history interacts with your publishing strategy:
 
 Genesis lets you choose how versions reach your live app. Click **Publish**, then the **Advanced settings** icon, and pick **Auto Publishing** or **Manual Publishing** under **Publishing Mode**.
 
-**Auto publish** (the default) pushes every save and every restored version directly to your published URL. This is convenient during early development but means any mistake — including a misfire restore — is immediately visible to users.
+**Auto publish** pushes every save and every restored version directly to your published URL. A new app that Taskade EVE builds starts in **Manual Publishing**. This is convenient during early development but means any mistake — including a misfire restore — is immediately visible to users.
 
 **Manual publish** decouples iteration from release. Changes (including restored versions) stay in draft until you explicitly click **Publish**. For an app that already has live users, manual mode is the safer choice: you can restore, preview, and validate a version internally before anyone else sees it. A restore under manual publish updates the draft state only — the published app continues running whatever version was last deliberately published.
 

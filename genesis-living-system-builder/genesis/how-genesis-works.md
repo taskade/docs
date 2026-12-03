@@ -43,7 +43,7 @@ One prompt gives you these parts:
 | **Security** | Role-based access control, app sign-in on every plan, password protection (Pro and up), and custom domains (Pro and up) |
 | **Analytics** | Visitor counts, locations, traffic sources, and devices (Business and up) |
 | **Version Control** | Version history. Restore the design and code of an earlier version with one click |
-| **Publishing** | A link that you can share, custom domains, and Taskade App Factory. The first clean build goes live one time, unlisted. Later changes stay a draft until you click **Publish**. Manual Updates work on every plan |
+| **Publishing** | A link that you can share, custom domains, and Taskade App Factory. The first clean build goes live one time, unlisted. Later changes stay a draft until you click **Update**. To make the app public, click **Publish**. Manual Updates work on every plan |
 
 > **Taskade Genesis hint:** Your AI credits pay for app creation. Different models use different amounts of credits. See [Taskade AI Credits](https://www.taskade.com/learn/agents/ai-usage) for details.
 

@@ -61,7 +61,7 @@ No. You describe your business needs in plain English. Taskade Genesis writes th
 
 ### Can I change my app after Taskade Genesis builds it?
 
-Yes. Describe the change in the chat, and Taskade Genesis makes it. Your first clean build goes live one time, at an unlisted link. After that, each change stays a draft until you click **Publish**.
+Yes. Describe the change in the chat, and Taskade Genesis makes it. Your first clean build goes live one time, at an unlisted link. After that, each change stays a draft until you click **Update**.
 
 ### What if the first version is not correct?
 
@@ -96,7 +96,7 @@ Use the **Preview** to use your app as your users will:
 
 ### How do I publish my app?
 
-Each app gets its own URL. Your first clean build goes live one time at its link, unlisted. Later changes stay a draft until you publish them:
+Each app gets its own URL. Your first clean build goes live one time at its link, unlisted. Later changes stay a draft until you click **Update**. To choose who can open the app and share it:
 
 1. Click **Publish** in the top-right corner of your app.
 2. Under **Who can open it**, pick **Anyone with the link**, **Anyone with the password** (Pro and up), or **Each person signs in**.

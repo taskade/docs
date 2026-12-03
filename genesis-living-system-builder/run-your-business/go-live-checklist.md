@@ -25,7 +25,7 @@ Your app works. Before real customers or your team use it, do this checklist. Ea
 * [ ] **Make sure that your custom domain is live with HTTPS (Pro and up).** Open your app at your own address and look for the padlock. → [Put your app on your own domain](../space-apps-guide/custom-domains.md)
 * [ ] **Set who can open the app.** Under **Who can open it**, pick the link, a password, or each person signs in. Then turn **Show in public listings** on or off for your audience. → [Publishing & cloning](../community-and-sharing/publish-and-clone.md)
 * [ ] **Test the shared password (Pro and up).** If you picked **Anyone with the password**, click **Save password**. The line "Password protection is on" shows. Wait about a minute, then test the password in a private browser window. → [Publishing & cloning](../community-and-sharing/publish-and-clone.md)
-* [ ] **Publish your latest changes.** On a new app, Taskade saves each change as a draft. If the publish status says **Changes not live yet**, click **Publish** again. → [Publishing & cloning](../community-and-sharing/publish-and-clone.md)
+* [ ] **Publish your latest changes.** On a new app, Taskade saves each change as a draft. If the publish status says **Changes not live yet**, click **Update**. → [Publishing & cloning](../community-and-sharing/publish-and-clone.md)
 
 ### Cost & reliability
 
