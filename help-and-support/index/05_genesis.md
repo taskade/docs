@@ -96,7 +96,7 @@ flowchart TD
 
 * The first build of a new app goes live once at its own link. It stays unlisted, so only people with the link can open it.
 * The app works on a computer, a tablet, and a phone.
-* You change the app when you chat with Taskade EVE. On a new app, Taskade saves each change as a draft until you click **Publish** again.
+* You change the app when you chat with Taskade EVE. On a new app, Taskade saves each change as a draft until you click **Update**.
 
 ## Building Your First Genesis App (Step-by-Step)
 

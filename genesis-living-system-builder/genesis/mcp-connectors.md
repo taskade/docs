@@ -67,8 +67,9 @@ Through the hosted server, your AI tool works with the three parts of Workspace 
 | --- | --- |
 | [Projects](https://www.taskade.com/learn/projects/databases) (Memory) | Read, create, and copy projects. Add and edit tasks |
 | [AI agents](https://www.taskade.com/learn/agents/custom-agents) (Intelligence) | Create, update, and ask agents. Add knowledge |
-| [Automations](https://www.taskade.com/learn/automation/automations-execution) (Execution) | List them, run one that starts with the [Agent Tool](https://www.taskade.com/learn/automation/agent-tool) trigger, read its runs |
-| [Taskade Genesis app](https://www.taskade.com/learn/genesis/first-app), built on top | Read and edit the app files |
+| [Automations](https://www.taskade.com/learn/automation/automations-execution) (Execution) | List them, run one that starts with the [Agent Tool](https://www.taskade.com/learn/automation/agent-tool) trigger, read its runs. Create an automation that starts Off, and add a step to it |
+| [Taskade Genesis app](https://www.taskade.com/learn/genesis/first-app), built on top | Read and edit the app files. Ask Taskade EVE to build a new app or to change an app |
+| [App Kits](https://www.taskade.com/apps) | Find an App Kit and copy it into your workspace as a new app |
 
 ## Edit Your Taskade Genesis App Over MCP
 
@@ -79,9 +80,11 @@ Your AI tool can change the source files of a Taskade Genesis app. It can write 
 - Delete a file that nothing imports. If an import still points at the file, Taskade refuses the delete.
 - Bring back a deleted file from the [version history](https://www.taskade.com/learn/genesis/version-history) of the app.
 
-A saved edit is final, not a draft. The app builds again. If the app uses the default publish setting, the change goes live. You do not press Publish again.
+Each saved edit starts a new build of the app. If the app uses **Auto Publishing**, the change goes live. A new app that Taskade EVE builds uses **Manual Publishing**: the change stays a draft until you click **Update** in Taskade.
 
-You must do some app jobs in Taskade. MCP cannot build a new app or publish an app that is not live yet. MCP also cannot set who can use an app, or create or edit an automation. Ask Taskade EVE to do these jobs.
+Your AI tool can also ask Taskade EVE to build a new app or to change an app. Taskade shows the request on a card in your open Taskade tab. Nothing runs until you click **Run**, or until you choose **Always allow** for that AI tool in the tab. The build spends AI credits, the same as a message that you type to Taskade EVE.
+
+You must do some app jobs in Taskade. To publish an app that is not live yet, or to change who can use the data of an app, use the **Publish** menu of the app. To put a step inside a branch or a loop of an automation, or to connect an account, open the automation in Taskade.
 
 ## Plans and Credits
 
@@ -92,7 +95,7 @@ You must do some app jobs in Taskade. MCP cannot build a new app or publish an a
 | Automation calls out | Yes | Yes |
 | Agent calls out alone (production) | No | No |
 
-MCP has no separate fee. If your AI tool starts an automation run, the run counts toward the monthly automation runs of your plan. Runs and agent questions can use AI credits, the same as in Taskade. Read [Pricing](https://www.taskade.com/pricing).
+MCP has no separate fee. If your AI tool starts an automation run, the run counts toward the monthly automation runs of your plan. Runs, agent questions, and Taskade EVE builds can use AI credits, the same as in Taskade. Read [Pricing](https://www.taskade.com/pricing).
 
 ## Frequently Asked Questions
 
@@ -105,7 +108,7 @@ The hosted Taskade MCP server is on every paid plan. The open-source `taskade/mc
 <details>
 <summary>Do MCP calls cost credits?</summary>
 
-MCP has no separate fee. When your AI tool runs an automation or asks an agent, that work counts toward your plan. The work can use AI credits, the same as in Taskade.
+MCP has no separate fee. When your AI tool runs an automation, asks an agent, or asks Taskade EVE to build an app, that work counts toward your plan. The work can use AI credits, the same as in Taskade.
 </details>
 
 <details>
@@ -135,6 +138,8 @@ Yes. MCP does not depend on the model. Each AI tool that supports MCP can connec
 ## Related guides
 
 - [Taskade MCP Server](https://www.taskade.com/learn/connect/mcp-server). Connect Claude, ChatGPT, Cursor, or VS Code
+- [Hosted Taskade MCP server](https://www.taskade.com/mcp). The setup page of the server
+- [Taskade App Factory](https://www.taskade.com/apps). App Kits that your AI tool can find and copy
 - [MCP Client Integration](https://www.taskade.com/learn/connect/mcp-client-integration). Call a remote MCP server from an automation
 - [Agents and External MCP Servers](https://www.taskade.com/learn/connect/mcp-client). How an agent hands an outside MCP call to an automation
 - [Tools for AI Agents](https://www.taskade.com/learn/agents/agent-tools). The built-in agent tools

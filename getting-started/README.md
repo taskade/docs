@@ -109,7 +109,7 @@ Taskade Genesis makes the data structure, the screens, the automations, and the 
 5. Make sure that your connected services (Slack, email) get the alerts.
 6. To change the app, chat with Taskade EVE in the left panel.
 
-On a new app, Taskade saves each change as a draft. Visitors see a change only after you click **Publish** again.
+On a new app, Taskade saves each change as a draft. Visitors see a change only after you click **Update**.
 {% endstep %}
 {% endstepper %}
 

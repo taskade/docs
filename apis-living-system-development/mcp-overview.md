@@ -23,8 +23,8 @@ Answer the questions from the top. Stop at the first match:
       │
       Need a REST API v1 operation that
       hosted MCP does not expose? (For
-      example: generate agent, public
-      agent access, media delete)
+      example: generate agent, media
+      delete)
       ├── Yes ──▶ Workspace MCP (local stdio)
       └── No ───▶ Hosted Taskade MCP
                   (every paid plan)
@@ -38,7 +38,8 @@ If you need a REST API v1 operation that the hosted server does not expose, use 
 |---|---|---|
 | Have Claude **read and write my tasks** | **[Hosted Taskade MCP](genesis-app-mcp.md)** or **[Workspace MCP](workspace-mcp.md)** | Hosted HTTPS with OAuth 2.0 or a personal access token, or local stdio with a personal access token |
 | **Work on my workspace from my IDE** and edit Taskade Genesis app source | **[Hosted Taskade MCP](genesis-app-mcp.md)** | `https://www.taskade.com/mcp` |
-| Generate agents, turn on public agent access, or delete media | **[Workspace MCP](workspace-mcp.md)** | Local stdio with a personal access token |
+| Find an App Kit and copy it, create an automation that starts Off, ask Taskade EVE to build an app, or turn on public agent access | **[Hosted Taskade MCP](genesis-app-mcp.md)** | `https://www.taskade.com/mcp` |
+| Generate agents, or delete media | **[Workspace MCP](workspace-mcp.md)** | Local stdio with a personal access token |
 
 | | Hosted Taskade MCP | Workspace MCP |
 | --- | --- | --- |
@@ -52,9 +53,9 @@ If you need a REST API v1 operation that the hosted server does not expose, use 
 **Note:** Neither MCP server uploads media. Upload a file with the REST API ([`media-upload`](https://www.taskade.com/docs/rest/media-upload)) or the Action API ([`upload-media`](https://www.taskade.com/docs/actions/upload-media)).
 {% endhint %}
 
-Neither server creates or edits an automation, or builds a new app. Neither one publishes an app that is not live yet, or sets who can use an app. For those jobs, use Taskade EVE inside Taskade.
+Hosted MCP can create an automation that starts Off, add a step to it, and turn it on or off. It can ask Taskade EVE to build a new app or to change an app. The user clicks **Run** in the open Taskade tab, and the build spends AI credits. It can also find an App Kit and copy it as a new app, and edit the source of an existing app. An edit to a live app can go live on its own.
 
-Hosted MCP can edit the source of an existing app. An edit to a live app can go live on its own.
+Neither server publishes an app that is not live yet, or changes who can use the data of an app. Do those jobs in the **Publish** menu of the app in Taskade.
 
 ## Outbound: Taskade calls another MCP server
 
@@ -81,7 +82,9 @@ Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Str
 
 ## Next steps
 
-- [Hosted Taskade MCP](genesis-app-mcp.md): set up Claude, Claude Code, Codex, Cursor, VS Code, ChatGPT, or Windsurf.
+- [Hosted Taskade MCP](genesis-app-mcp.md): set up Claude, Claude Code, Codex, Cursor, VS Code, ChatGPT, or Windsurf. The server has its own setup page at [taskade.com/mcp](https://www.taskade.com/mcp).
+- [MCP developer docs](https://www.taskade.com/docs/mcp): the MCP pages on taskade.com.
+- [Taskade App Factory](https://www.taskade.com/apps): App Kits that hosted MCP can find and copy.
 - [Workspace MCP](workspace-mcp.md): install the local server.
 - [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration): call another MCP server from an automation.
 - [Taskade API overview](developers/api.md): every Taskade API surface on one page.

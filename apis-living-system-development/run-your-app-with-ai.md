@@ -16,7 +16,7 @@ You need one MCP connection and the link to your app.
 | MCP connection | The [hosted Taskade MCP](genesis-app-mcp.md) at `https://www.taskade.com/mcp` (paid plans, OAuth or a token), or the local [Workspace MCP](workspace-mcp.md) with `TASKADE_API_KEY` |
 | Token | Only for a token-based setup. Create it at [taskade.com/settings/api](https://www.taskade.com/settings/api). |
 | App link | The link to your Taskade Genesis app, or the name of the workspace that has the app. The app reads its data from projects in that workspace |
-| Fields | Every custom field that you want to update. Neither MCP server creates a new custom field. |
+| Fields | Every custom field that you want to update. The hosted server can add a custom field with `set_field`. Workspace MCP cannot, so add the field in Taskade first. |
 
 ## 1. Point your assistant at your app
 
@@ -93,7 +93,7 @@ Both MCP options change the data of your app. Only the hosted server can also ch
 | Item | Hosted Taskade MCP | Workspace MCP |
 | --- | --- | --- |
 | Projects, tasks, and field values | Read and write | Read and write |
-| New custom fields | No. Add the field in Taskade first. | No. Add the field in Taskade first. |
+| New custom fields | Yes, with `set_field`. It adds or renames a field and never deletes one. | No. Add the field in Taskade first. |
 | App design, layout, and source code | Yes, with `write_file` in the `app/` folder | No |
 
 To change the design of the app, use Taskade Genesis or the [hosted Taskade MCP](genesis-app-mcp.md).
@@ -110,7 +110,8 @@ Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Str
 
 ## Next steps
 
-- [Hosted Taskade MCP](genesis-app-mcp.md): set up a remote connection with OAuth.
+- [Hosted Taskade MCP](genesis-app-mcp.md): set up a remote connection with OAuth. The server has its own setup page at [taskade.com/mcp](https://www.taskade.com/mcp).
+- [MCP developer docs](https://www.taskade.com/docs/mcp): the MCP pages on taskade.com.
 - [Workspace MCP](workspace-mcp.md): run the local npm server.
 - [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration): call another MCP server from an automation. An agent can trigger that automation.
 - [Integrations](https://www.taskade.com/integrations): connect Slack, Notion, or Gmail to an automation.

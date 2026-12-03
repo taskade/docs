@@ -399,7 +399,7 @@ Make your app usable for all people:
 
 **Problem**: The app does not show your changes. **Solutions**:
 
-* On a new app, Taskade saves each change as a draft. Visitors see it only after you click **Publish** again. Until you do, the publish status says **Changes not live yet**.
+* On a new app, Taskade saves each change as a draft. Visitors see it only after you click **Update**. Until you do, the publish status says **Changes not live yet**.
 * Clear the browser cache and refresh the page.
 * Look at the publish status in Taskade Genesis.
 * Make sure that Taskade EVE saved the change in the code.

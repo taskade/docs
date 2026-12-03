@@ -254,7 +254,7 @@ To change your app, describe the change in the chat.
 3. Wait for Taskade Genesis to make the change. This usually takes 10 to 30 seconds.
 4. Test the change.
 
-On a new app, Taskade saves each change as a draft. Visitors see a change only after you click **Publish** again. Until you do, the publish status says **Changes not live yet**. You can also roll back to an earlier version from the version history.
+On a new app, Taskade saves each change as a draft. Visitors see a change only after you click **Update**. Until you do, the publish status says **Changes not live yet**. You can also roll back to an earlier version from the version history.
 
 ***
 
