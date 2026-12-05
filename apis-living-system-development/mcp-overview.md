@@ -26,38 +26,39 @@ Answer the questions from the top. Stop at the first match:
       example: generate agent, media
       delete)
       ├── Yes ──▶ Workspace MCP (local stdio)
+      │           with --legacy
       └── No ───▶ Hosted Taskade MCP
                   (every paid plan)
 ```
 
 ## Inbound: an AI client connects to Taskade
 
-If you need a REST API v1 operation that the hosted server does not expose, use Workspace MCP. Otherwise, use the hosted server.
+If you need a REST API v1 operation that the hosted server does not expose, use Workspace MCP with `--legacy`. Otherwise, use the hosted server.
 
 | I want to | Use | Where and auth |
 |---|---|---|
 | Have Claude **read and write my tasks** | **[Hosted Taskade MCP](genesis-app-mcp.md)** or **[Workspace MCP](workspace-mcp.md)** | Hosted HTTPS with OAuth 2.0 or a personal access token, or local stdio with a personal access token |
 | **Work on my workspace from my IDE** and edit Taskade Genesis app source | **[Hosted Taskade MCP](genesis-app-mcp.md)** | `https://www.taskade.com/mcp` |
 | Find an App Kit and copy it, create an automation that starts Off, ask Taskade EVE to build an app, or turn on public agent access | **[Hosted Taskade MCP](genesis-app-mcp.md)** | `https://www.taskade.com/mcp` |
-| Generate agents, or delete media | **[Workspace MCP](workspace-mcp.md)** | Local stdio with a personal access token |
+| Generate agents, or delete media | **[Workspace MCP](workspace-mcp.md)** with `--legacy` | Local stdio with a personal access token |
 
 | | Hosted Taskade MCP | Workspace MCP |
 | --- | --- | --- |
-| Install | None | `npx -y @taskade/mcp-server --legacy` |
+| Install | None | `npx -y @taskade/mcp-server` |
 | Sign-in | OAuth 2.0 with PKCE, or a personal access token | A personal access token in `TASKADE_API_KEY` |
-| Plan | Every paid plan (Starter and above) | The access rules of each API call |
-| Edits Taskade Genesis app source | Yes | No |
-| Surface | Most of the Action API v2 | REST API v1, plus some Action API v2 tools |
+| Plan | Every paid plan (Starter and above) | Default: every paid plan. With `--legacy`: the access rules of each API call |
+| Edits Taskade Genesis app source | Yes | Default: yes. With `--legacy`: no |
+| Surface | Most of the Action API v2 | Default: the hosted tools, forwarded to the hosted server. With `--legacy`: REST API v1, plus some Action API v2 tools |
 
-Version 1.0.0 of `@taskade/mcp-server` forwards to the hosted server by default. The Workspace MCP column describes its legacy mode, which `--legacy` starts.
+Since version 1.0.0, `@taskade/mcp-server` forwards each request to the hosted server by default. `--legacy` starts the REST API v1 tools of version 0.2.
 
 {% hint style="info" %}
 **Note:** Neither MCP server uploads media. Upload a file with the REST API ([`media-upload`](https://www.taskade.com/docs/rest/media-upload)) or the Action API ([`upload-media`](https://www.taskade.com/docs/actions/upload-media)).
 {% endhint %}
 
-Hosted MCP can create an automation that starts Off, add a step to it, and turn it on or off. It can ask Taskade EVE to build a new app or to change an app. The user clicks **Run** in the open Taskade tab, and the build spends AI credits. It can also find an App Kit and copy it as a new app, and edit the source of an existing app. An edit to a live app can go live on its own.
+Hosted MCP can create an automation that starts Off, add a step to it, and turn it on or off. It can ask Taskade EVE to build a new app or to change an app. The user clicks **Run** in the open Taskade tab, and the build spends AI credits. It can also find an App Kit and copy it as a new app, and edit the source of an existing app. An edit to a live app can go live on its own. The local server does these jobs in the default mode, and none of them with `--legacy`.
 
-Neither server publishes an app that is not live yet, or changes who can use the data of an app. Do those jobs in the **Publish** menu of the app in Taskade.
+Neither server publishes an app that is not live yet. The workspace owner can make one list of an app readable by signed-in users only with the hosted tool `set_app_list_private`. Do every other change to who can use the data of an app in the **Publish** menu of the app in Taskade.
 
 ## Outbound: Taskade calls another MCP server
 

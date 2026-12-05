@@ -770,16 +770,15 @@ Every rate-limited response carries the current budget in two sets of headers. H
 
 Read the headers rather than a fixed number. Taskade can change a ceiling without a docs release.
 
-The budget for each IP address is 40 requests per 60 seconds, and it covers every public API request. The Action API v2 specification publishes this figure. Taskade does not publish the other ceilings. The headers above carry the live values:
+The published budget is 40 requests per 60 seconds. REST API v1 also has a limit for each account. Read the `RateLimit-*` headers for the live values. Taskade does not publish the other ceilings:
 
 | Scope | Counted per |
 | --- | --- |
-| Every public API request | IP address |
 | Authenticated v1 endpoints | user account |
 | `/bundles/*` export and import | IP address, on a tighter budget than ordinary reads and writes |
 | `/public-agents/*` | IP address |
 
-The authenticated v1 budget is keyed on the **account**, not on the token. Extra tokens do not add capacity. The other budgets are keyed on the IP address.
+The authenticated v1 budget is keyed on the **account**, not on the token. Extra tokens do not add capacity.
 
 A `429` response carries `Retry-After`, in whole seconds. Wait that number of seconds before you retry. Earlier retries are also rejected.
 

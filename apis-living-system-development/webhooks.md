@@ -38,7 +38,7 @@ The no-code route covers more events. Automation triggers also cover events such
 
 ## Before you start
 
-- A workspace on the **Pro plan or higher**. Webhook triggers and the Webhook Registration API return `402` on Free and Starter.
+- The **Pro plan or higher**. A webhook trigger needs a workspace on Pro or higher. The Webhook Registration API checks the plan of your own account. Both return `402` on Free and Starter.
 - For the Webhook Registration API, an account with a verified email address and a personal access token from [taskade.com/settings/api](https://www.taskade.com/settings/api).
 - An HTTPS endpoint that you control, if you receive events.
 - `curl` in a terminal.

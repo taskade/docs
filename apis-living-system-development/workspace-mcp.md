@@ -5,14 +5,14 @@ description: >-
 
 # Workspace MCP
 
-Workspace MCP runs `@taskade/mcp-server` on your computer and connects your MCP client to Taskade projects, tasks, agents, and media. In legacy mode, the local server wraps [REST API v1](comprehensive-api-guide/README.md) and adds a small set of Action API v2 tools.
+Workspace MCP runs `@taskade/mcp-server` on your computer and connects your MCP client to your Taskade workspace. Since version 1.0.0, the local server forwards each request to the [hosted Taskade MCP](genesis-app-mcp.md) by default and serves the hosted tools. With `--legacy`, it serves the tools of version 0.2, which wrap [REST API v1](comprehensive-api-guide/README.md) and add a small set of Action API v2 tools.
 
 {% hint style="success" %}
 **Tip:** Most readers want the [hosted Taskade MCP](genesis-app-mcp.md) instead. It needs no install, signs in with OAuth, and can edit Taskade Genesis app source. If you are not sure, see [Which Taskade MCP do I want?](mcp-overview.md).
 {% endhint %}
 
 {% hint style="warning" %}
-**Warning:** Version 1.0.0 of `@taskade/mcp-server` forwards each request to the hosted Taskade MCP by default. In that mode, it serves the hosted tools and needs a paid plan. The REST API v1 tools on this page need legacy mode. Add `--legacy` after `@taskade/mcp-server`, or set `TASKADE_MCP_LEGACY=1`. Legacy mode stays for one major version.
+**Warning:** Version 1.0.0 changed the default tools. A client config with no version gets 1.0.0 at the next start of the client. Its tools then take the hosted names, for example `list_spaces` in place of `workspacesGet`. To keep the old tools, add `--legacy` to `args`, or pin `@taskade/mcp-server@0.2.1`. Legacy mode stays for one major version.
 {% endhint %}
 
 ## Before you start
@@ -24,19 +24,21 @@ You need a token and Node.js.
 | Token | A [personal access token](developers/personal-tokens.md) from [taskade.com/settings/api](https://www.taskade.com/settings/api) |
 | Runtime | Node.js 18 or later, with `npx` |
 | Client | An MCP client that runs local stdio servers: Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf |
-| Plan | Any plan in legacy mode. Each tool keeps the access rules of the API call that it makes. |
+| Plan | Every paid plan in the default mode, as the hosted server. Any plan with `--legacy`: each legacy tool keeps the access rules of the API call that it makes. |
 
 ## What is MCP?
 
-The [Model Context Protocol](https://modelcontextprotocol.io/) lets an AI assistant call outside tools and read outside data. The `@taskade/mcp-server` package turns the Taskade API into MCP tools.
+The [Model Context Protocol](https://modelcontextprotocol.io/) lets an AI assistant call outside tools and read outside data. The `@taskade/mcp-server` package gives your client the Taskade tools over stdio.
 
-Your MCP client starts the server on your computer. In legacy mode, the server calls REST API v1 with your token.
+Your MCP client starts the server on your computer. In the default mode, the server forwards each request to `https://www.taskade.com/mcp` with your token as a Bearer token. In legacy mode, it calls REST API v1 and v2 with your token.
 
 ```mermaid
 graph TD
   A["MCP client<br/>Claude Desktop, Cursor, VS Code"] -->|"MCP tools"| B["@taskade/mcp-server<br/>on your computer"]
-  B -->|"Token from TASKADE_API_KEY"| C["REST API v1"]
-  C --> D["Workspaces, projects,<br/>tasks, agents, media"]
+  B -->|"Default mode, token from TASKADE_API_KEY"| C["Hosted Taskade MCP<br/>www.taskade.com/mcp"]
+  B -->|"Legacy mode"| E["REST API v1 and v2"]
+  C --> D["Your Taskade workspace"]
+  E --> D
 ```
 
 ## Install & run
@@ -44,10 +46,16 @@ graph TD
 Taskade publishes the server as **`@taskade/mcp-server`** on npm. Your client runs it with `npx`. Thus you do not install it globally.
 
 ```bash
-TASKADE_API_KEY="your_api_token_placeholder" npx -y @taskade/mcp-server --legacy
+TASKADE_API_KEY="your_api_token_placeholder" npx -y @taskade/mcp-server
 ```
 
 The server reads the personal access token from `TASKADE_API_KEY`. On the Settings â†’ **API** page, you can also manage OAuth 2.0 clients and webhooks.
+
+To start the tools of version 0.2, add `--legacy`, or set `TASKADE_MCP_LEGACY=1`:
+
+```bash
+TASKADE_API_KEY="your_api_token_placeholder" npx -y @taskade/mcp-server --legacy
+```
 
 {% hint style="warning" %}
 **Warning:** Do not commit a config file that has a real token. The token can do everything that your account can do.
@@ -55,7 +63,7 @@ The server reads the personal access token from `TASKADE_API_KEY`. On the Settin
 
 ## Set up your client
 
-Each client below starts the local server for you. Replace `your_api_token_placeholder` with your token.
+Each client below starts the local server for you. Replace `your_api_token_placeholder` with your token. For legacy mode, add `"--legacy"` to `args`.
 
 ### Claude Desktop
 
@@ -71,7 +79,7 @@ Add the server to the Claude Desktop config file, then restart Claude Desktop.
   "mcpServers": {
     "taskade": {
       "command": "npx",
-      "args": ["-y", "@taskade/mcp-server", "--legacy"],
+      "args": ["-y", "@taskade/mcp-server"],
       "env": {
         "TASKADE_API_KEY": "your_api_token_placeholder"
       }
@@ -85,7 +93,7 @@ Add the server to the Claude Desktop config file, then restart Claude Desktop.
 One command adds the server with its token:
 
 ```bash
-claude mcp add --transport stdio taskade --env TASKADE_API_KEY=your_api_token_placeholder -- npx -y @taskade/mcp-server --legacy
+claude mcp add --transport stdio taskade --env TASKADE_API_KEY=your_api_token_placeholder -- npx -y @taskade/mcp-server
 ```
 
 ### Cursor
@@ -97,7 +105,7 @@ Cursor uses the same shape, in `~/.cursor/mcp.json` (all projects) or `.cursor/m
   "mcpServers": {
     "taskade": {
       "command": "npx",
-      "args": ["-y", "@taskade/mcp-server", "--legacy"],
+      "args": ["-y", "@taskade/mcp-server"],
       "env": {
         "TASKADE_API_KEY": "your_api_token_placeholder"
       }
@@ -124,7 +132,7 @@ Add `.vscode/mcp.json` to your workspace. VS Code uses `servers`. The `${input:â
     "taskade": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@taskade/mcp-server", "--legacy"],
+      "args": ["-y", "@taskade/mcp-server"],
       "env": {
         "TASKADE_API_KEY": "${input:taskade_api_key}"
       }
@@ -142,7 +150,7 @@ Add the server to `~/.codeium/windsurf/mcp_config.json`:
   "mcpServers": {
     "taskade": {
       "command": "npx",
-      "args": ["-y", "@taskade/mcp-server", "--legacy"],
+      "args": ["-y", "@taskade/mcp-server"],
       "env": {
         "TASKADE_API_KEY": "your_api_token_placeholder"
       }
@@ -157,10 +165,10 @@ ChatGPT connects only to remote MCP servers. Thus it cannot start this local ser
 
 ## HTTP / SSE mode
 
-The npm package runs over stdio only. The source code also has an HTTP mode.
+The npm package runs over stdio only. For a client that connects over HTTP, use the [hosted Taskade MCP](genesis-app-mcp.md). The source code also has an HTTP mode, and it serves only the legacy tools.
 
 {% hint style="info" %}
-**Note:** For HTTP or SSE, clone [github.com/taskade/mcp](https://github.com/taskade/mcp) and run the HTTP entry of the server package. The server listens on `http://localhost:3000`. Set `PORT` to change the port.
+**Note:** For HTTP or SSE with the legacy tools, clone [github.com/taskade/mcp](https://github.com/taskade/mcp) and run the HTTP entry of the server package. The server listens on `http://localhost:3000`. Set `PORT` to change the port.
 {% endhint %}
 
 Connect over SSE at `http://localhost:3000/sse?access_token=your_api_token_placeholder`.
@@ -191,9 +199,9 @@ Show me the tasks in my Sales Pipeline project and mark the first one complete.
 
 ## Full tool reference
 
-This table lists every tool that the local server exposes in legacy mode, by area. Use the names to configure exact tool calls.
+In the default mode, the local server serves the [hosted tools](genesis-app-mcp.md#the-mcp-toolset). This table lists every tool of legacy mode (`--legacy`), by area. Use the names to configure exact tool calls.
 
-The tool catalog follows [REST API v1](comprehensive-api-guide/README.md). It also adds tools from Action API v2 for task lists and writes, project rename, agent chat, and legacy webhook subscriptions.
+The legacy tool catalog follows [REST API v1](comprehensive-api-guide/README.md). It also adds tools from Action API v2 for task lists and writes, project rename, agent chat, and legacy webhook subscriptions.
 
 | Area | Tools |
 | --- | --- |
@@ -214,9 +222,9 @@ The tool catalog follows [REST API v1](comprehensive-api-guide/README.md). It al
 
 ## Access Behavior
 
-In legacy mode, Workspace MCP keeps the authentication, permission, and plan rules of each API operation that it calls. It does not use the plan check of the hosted server. That check allows paid workspaces only.
+In the default mode, Workspace MCP has the access rules of the hosted server, which allows paid workspaces only. A token of a Free account signs in, and each workspace tool answers that the workspace needs a paid plan. In legacy mode, Workspace MCP keeps the authentication, permission, and plan rules of each API operation that it calls.
 
-- The `subscribeWebhook` and `unsubscribeWebhook` tools call the legacy unsigned subscription operations.
+- In legacy mode, the `subscribeWebhook` and `unsubscribeWebhook` tools call the legacy unsigned subscription operations.
 - The signed [Webhook Registration API](webhooks.md#webhook-registration-api) is a separate surface. This server has no tool for it.
 - If a tool returns an access error, read the requirements of that operation. Then make sure that the token owner has the correct permissions.
 
@@ -225,14 +233,14 @@ In legacy mode, Workspace MCP keeps the authentication, permission, and plan rul
 Paste this block into your coding agent to connect it.
 
 ```text
-Start the local Taskade MCP server with "npx -y @taskade/mcp-server --legacy" over stdio. Set the environment variable TASKADE_API_KEY to a personal access token from https://www.taskade.com/settings/api. First call workspacesGet and report the workspaces you can see. Do not write anything until I confirm.
+Start the local Taskade MCP server with "npx -y @taskade/mcp-server" over stdio. Set the environment variable TASKADE_API_KEY to a personal access token from https://www.taskade.com/settings/api. First call list_spaces and report the workspaces you can see. Do not write anything until I confirm.
 ```
 
 ## Next steps
 
 - [Workspace MCP: Advanced](workspace-mcp-advanced.md): token scoping, rate limits, troubleshooting, and security.
 - [Hosted Taskade MCP](genesis-app-mcp.md): the no-install server with OAuth and app source editing.
-- [REST API guide](comprehensive-api-guide/README.md): the endpoints that these tools call.
+- [REST API guide](comprehensive-api-guide/README.md): the endpoints that the legacy tools call.
 - [github.com/taskade/mcp](https://github.com/taskade/mcp): the source code of the server.
 
 ---

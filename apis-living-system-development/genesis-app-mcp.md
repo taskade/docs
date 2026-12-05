@@ -54,8 +54,8 @@ Your workspace role sets what each tool can do:
 | Read run results with `get_flow_runs` | Permission to edit automations |
 | Turn an automation on or off with `switch_automation`, or change its fields with `edit_automation` | Editor or above |
 | Create an automation with `create_automation`, or add a step with `add_automation_step` | Editor or above |
-| Ask Taskade EVE to build a new app with `eve_build` | A role that can add an app to the workspace |
-| Ask Taskade EVE to change an app with `eve_build` | A role that can start a Taskade EVE chat in the app |
+| Ask Taskade EVE to build a new app with `build_app` | A role that can add an app to the workspace |
+| Ask Taskade EVE to change an app with `build_app` | A role that can start a Taskade EVE chat in the app |
 | Copy an App Kit with `clone_kit` | A role that can add an app to the workspace that gets the copy |
 | Put an agent on a public link with `enable_public_agent_access` | The same permission as **Share > Public** of the agent in Taskade |
 | Read who can use the lists of an app with `app_access` | Permission to edit the app |
@@ -105,15 +105,15 @@ Some work stays in the Taskade app or in another API.
 | The hosted server cannot | Use instead |
 | --- | --- |
 | Add a branch or a loop to an automation, remove or move a step, connect an account, or pick a different start | Taskade EVE, or the automation in Taskade. `create_automation` and `add_automation_step` build one line of integration steps (see [Create automations](#create-automations)). `switch_automation` and `edit_automation` turn an automation on or off and change the fields that a read shows (see [Change automations](#change-automations)) |
-| Publish an app that is not live yet | The **Publish** menu of the app in Taskade. To build a new app or change an app, `eve_build` asks Taskade EVE (see [Build with Taskade EVE](#build-with-taskade-eve)). `clone_kit` copies an App Kit as a new app, and the copy starts as a draft (see [App kits](#app-kits)). MCP edits the source of an existing app, and an edit to a live app can go live on its own (see [Tips and gotchas](#tips-and-gotchas)). `publish_kit_version` releases a new version of a kit you already published |
-| Change the access setting of a list of an app | The **Publish** menu of the app in Taskade, under **Who can use this app's data**. `app_access` reads the setting of each list (see [App access and sign-in](#app-access-and-sign-in)) |
+| Publish an app that is not live yet | The **Publish** menu of the app in Taskade. To build a new app or change an app, `build_app` asks Taskade EVE (see [Build with Taskade EVE](#build-with-taskade-eve)). `clone_kit` copies an App Kit as a new app, and the copy starts as a draft (see [App kits](#app-kits)). MCP edits the source of an existing app, and an edit to a live app can go live on its own (see [Tips and gotchas](#tips-and-gotchas)). `publish_kit_version` releases a new version of a kit you already published |
+| Open a list of an app to more people, or set any access other than signed-in users only | The **Publish** menu of the app in Taskade, under **Who can use this app's data**. `app_access` reads the setting of each list, and `set_app_list_private` can make one list readable by signed-in users only (see [App access and sign-in](#app-access-and-sign-in)) |
 | Change the role of an app account, turn an account off or on, or add a person | **App users** in Taskade. `app_users` lists the accounts and sets the sign-up mode (see [App access and sign-in](#app-access-and-sign-in)) |
 | Buy a paid App Kit | The kit page. `clone_kit` copies a paid kit only after you buy it |
 | Upload or delete media | The REST API ([`media-upload`](https://www.taskade.com/docs/rest/media-upload)) or the Action API ([`upload-media`](https://www.taskade.com/docs/actions/upload-media), [`delete-media`](https://www.taskade.com/docs/actions/delete-media)) |
 | Export or soft-delete a project | The Action API v2: `exportProject` and `archiveProject`. To archive a project as completed, use `complete_project` |
 | Register webhooks | The [Webhook Registration API](webhooks.md#webhook-registration-api) |
 
-For a Taskade EVE job, the client sends the request with `eve_build`, and the user approves it in Taskade. If the server does not list `eve_build`, the client can write the request for the user to paste into Taskade EVE.
+For a Taskade EVE job, the client sends the request with `build_app`, and the user approves it in Taskade. If the server does not list `build_app`, the client can write the request for the user to paste into Taskade EVE.
 
 ## Connecting your client
 
@@ -341,16 +341,16 @@ You are done when the client calls `list_spaces` and shows your paid workspaces.
 
 The tables below list every tool that the hosted server exposes: workspace, project, task, agent, automation, app-editing, app access, App Kit, Taskade EVE, and guide tools. The server also exposes a `taskade://getting-started` resource that an MCP client can read as a quickstart.
 
-Most tools mirror an [Action API v2](api-v2-reference.md) operation. The MCP-native tools are `inspect_space`, `read_project`, `list_automations`, `write_file`, `run_flow`, `get_flow_runs`, `switch_automation`, `edit_automation`, `app_access`, `app_users`, `list_my_kits`, `publish_kit_version`, `search_kits`, and `clone_kit`. These tools are MCP-native too: `list_automation_pieces`, `create_automation`, `add_automation_step`, `learn_taskade`, `eve_build`, and `eve_build_status`.
+Most tools mirror an [Action API v2](api-v2-reference.md) operation. The MCP-native tools are `inspect_space`, `read_project`, `list_automations`, `write_file`, `run_flow`, `get_flow_runs`, `switch_automation`, `edit_automation`, `app_access`, `app_users`, `list_my_kits`, `publish_kit_version`, `search_kits`, and `clone_kit`. These tools are MCP-native too: `list_automation_pieces`, `create_automation`, `add_automation_step`, `learn_taskade`, `build_app`, `get_build`, `set_app_list_private`, `search`, and `fetch`.
 
-Every tool states the MCP hints `readOnlyHint`, `destructiveHint`, and `openWorldHint`. A client can use the hints to approve read tools without a prompt and to ask before a write. The tools whose effects can reach outside the workspace state `openWorldHint: true`: `prompt_agent`, `run_flow`, `switch_automation`, `edit_automation`, `publish_kit_version`, `clone_kit`, `enable_public_agent_access`, and `eve_build`.
+Every tool states the MCP hints `readOnlyHint`, `destructiveHint`, and `openWorldHint`. A client can use the hints to approve read tools without a prompt and to ask before a write. The tools whose effects can reach outside the workspace state `openWorldHint: true`: `prompt_agent`, `run_flow`, `switch_automation`, `edit_automation`, `publish_kit_version`, `clone_kit`, `enable_public_agent_access`, and `build_app`.
 
 The server also adds two Taskade keys to the `_meta` of a tool. A client that does not know them ignores them.
 
 | `_meta` key | Tools | Use it to |
 | --- | --- | --- |
 | `taskade/write: true` | Every tool that is not read-only | Ask the user before a write |
-| `taskade/billed: true` | `prompt_agent`, `run_flow`, and `eve_build` | Ask the user before a call that uses AI credits or counts toward the monthly automation runs |
+| `taskade/billed: true` | `prompt_agent`, `run_flow`, and `build_app` | Ask the user before a call that uses AI credits or counts toward the monthly automation runs |
 
 Most tools take a `spaceId`. Call `list_spaces` first to find it. That list is **plan-filtered and paginated**, so a page can be empty when more pages remain. Request the next page until `hasNextPage` is false.
 
@@ -467,21 +467,21 @@ The result names each part that the user must finish in Taskade before the autom
 
 ### Build with Taskade EVE
 
-`eve_build` asks Taskade EVE, the app builder, to build a new app or to change an app, the same as a message typed in the Taskade EVE chat. Taskade EVE runs in the open Taskade tab of the user, so the user can watch the work. Each request shows the user a card with the name of the client and the text of the request. Nothing runs until the user clicks **Run**. The card can also offer **Always allow** for that client in the tab. After that click, later requests from the same client run in that tab with no card, until the tab closes.
+`build_app` asks Taskade EVE, the app builder, to build a new app or to change an app, the same as a message typed in the Taskade EVE chat. Taskade EVE runs in the open Taskade tab of the user, so the user can watch the work. Each request shows the user a card with the name of the client and the text of the request. Nothing runs until the user clicks **Run**. The card can also offer **Always allow** for that client in the tab. After that click, later requests from the same client run in that tab with no card, until the tab closes.
 
 | Tool | What it does |
 | --- | --- |
-| `eve_build` | Send one message to Taskade EVE. Pass `message` (up to 10,000 characters) and exactly one of `workspaceId` (a root workspace from `list_spaces`, for a new app), `appId` (an app from `list_spaces`, to change it), or `chatId` (from `eve_build_status`, to continue a chat) |
-| `eve_build_status` | Follow one request. Pass the `requestId` from `eve_build`, or a `chatId`. The `status` is `waiting_for_page`, `waiting_for_consent`, `starting`, `running`, `waiting_for_answer`, `done`, `failed`, `cancelled`, or `expired`. At `done`, it returns a summary and the app link |
+| `build_app` | Send one message to Taskade EVE. Pass `message` (up to 10,000 characters) and exactly one of `workspaceId` (a root workspace from `list_spaces`, for a new app), `appId` (an app from `list_spaces`, to change it), or `chatId` (from `get_build`, to continue a chat) |
+| `get_build` | Follow one request. Pass the `requestId` from `build_app`, or a `chatId`. The `status` is `waiting_for_page`, `waiting_for_consent`, `starting`, `running`, `waiting_for_answer`, `done`, `failed`, `cancelled`, or `expired`. At `done`, it returns a summary and the app link |
 
-A newer server lists `eve_build` as `build_app`, and `eve_build_status` as `get_build`. They work the same way. Use the name that your tool list shows.
+The server lists these tools as `build_app` and `get_build`. The old names `eve_build` and `eve_build_status` still answer a call.
 
 {% hint style="warning" %}
-Ask the user before you call `eve_build`. Each run spends AI credits of the workspace, the same as a message typed in Taskade. Taskade EVE can change the app and its projects, agents, and automations.
+Ask the user before you call `build_app`. Each run spends AI credits of the workspace, the same as a message typed in Taskade. Taskade EVE can change the app and its projects, agents, and automations.
 {% endhint %}
 
 * If the result is `waiting_for_page`, no Taskade tab picked up the request. Give the user `openUrl`. It opens Taskade and shows the card.
-* Call `eve_build_status` about once a minute while the build runs. At `waiting_for_answer`, the user answers the questions of Taskade EVE in Taskade.
+* Call `get_build` about once a minute while the build runs. At `waiting_for_answer`, the user answers the questions of Taskade EVE in Taskade.
 * When the first build of a new app ends cleanly, the app goes live at an unlisted link. Later edits stay a draft until the user clicks **Update**. To make the app public, the user clicks **Publish**.
 
 ### App kits
@@ -521,6 +521,7 @@ These tools show who can use the data of a Taskade Genesis app, and who can crea
 | Tool | What it does |
 | --- | --- |
 | `app_access` | Read only. For one app, list each project list with its access setting as the **Publish** menu shows it. For each list, it says what a visitor with no account, a signed-in app user, the app account of a workspace editor, and an app admin can do. It reads the settings only: it never returns the records that a list holds |
+| `set_app_list_private` | For the workspace owner. Set one list of an app to signed-in users only, the same as that choice in the **Publish** menu. The first call changes nothing and returns a preview. After the user says yes, send the `confirmWith` call from the preview. It never opens a list |
 | `app_users` | For the workspace owner. `mode: "list"` returns the sign-up mode of an app and the people with an account, 50 at a time. `mode: "set_signup_mode"` with `signupMode` `open` or `invite` sets who can create an account. It first returns a preview and changes nothing. Call again with `confirm: true` to make the change |
 
 ### Project lifecycle
@@ -593,7 +594,7 @@ The client calls `list_spaces`, `list_projects`, `list_automation_pieces`, and `
 Ask Taskade EVE to build a client intake app in my "Agency" workspace, with a form for new clients and a board of open requests. Tell me when to click Run in Taskade, then follow the build until it is done.
 ```
 
-The client calls `list_spaces` and `eve_build`, then `eve_build_status` about once a minute.
+The client calls `list_spaces` and `build_app`, then `get_build` about once a minute.
 
 ### Start from an App Kit
 
@@ -609,7 +610,7 @@ These rules prevent most surprises.
 
 * **Read before you edit.** Ask your client to inspect a file first. An edit against an old view can fail or give an unexpected result.
 * **One workspace at a time.** Tools take a `spaceId`. Before you give a command, point your client at the right workspace.
-* **A write can go live.** Each successful `write_file` commits the change and starts a new build. On a live app, the app publishes that build by default. If the app owner chose **Manual Updates**, click **Publish** in Taskade to make the change live.
+* **A write can go live.** Each successful `write_file` commits the change and starts a new build. On a live app, the app publishes that build by default. If the app owner chose **Manual Updates**, click **Update** in Taskade to make the change live.
 * **`prompt_agent` runs the agent.** It uses the agent's model and consumes AI credits. Treat it as a real prompt, not a preview. One account can send 60 prompts in 10 minutes, across all agents.
 
 ## When to use MCP vs. Taskade EVE
@@ -643,7 +644,7 @@ Match the message that your client shows to a fix.
 | `…, so "…" did not run.`, with the error code `connector_plan_required` | A step of the automation uses a connector that the plan does not include | Upgrade the workspace plan, or remove that step. |
 | `"…" is On, so nothing changed. Turn it off with switch_automation, add the step, then turn it on again.` | `add_automation_step` adds a step only to an automation that is Off | Turn the automation off with `switch_automation`, add the step, then turn it on again. |
 | `clone_kit` refuses with the error code `purchase_required` | The kit is paid, and you did not buy it | Open the kit page from the link in the message, buy the kit, then call `clone_kit` again. |
-| `eve_build` returns the status `waiting_for_page` | No open Taskade tab picked up the request | Give the user `openUrl`. It opens Taskade and shows the request card. |
+| `build_app` returns the status `waiting_for_page` | No open Taskade tab picked up the request | Give the user `openUrl`. It opens Taskade and shows the request card. |
 | `Only the workspace owner can publish a kit version.` | `publish_kit_version` needs the Owner role in the workspace of the kit | Ask the workspace owner to publish, or to run the tool from their account. |
 | `No live kit listing with this id. An archived or removed listing takes no new version.` | The `publicSpaceAppId` is wrong, or the kit is archived or removed | Call `list_my_kits` and use a `publicSpaceAppId` from its result. |
 | `Too many versions of this kit in a short time, so nothing was published. Try again in about … min.` | You published 5 versions of this kit in the last hour | Wait the number of minutes in the message, then publish once. |

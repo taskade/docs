@@ -426,7 +426,7 @@ class RateLimitedAPI {
   constructor(client = api) {
     this.api = client;
     this.requests = [];
-    this.rateLimit = 40; // requests per 60 seconds, the published budget per IP address
+    this.rateLimit = 40; // requests per 60 seconds, the published budget. Read the RateLimit-* headers for the live values
   }
 
   async request(method, path, options = {}) {
