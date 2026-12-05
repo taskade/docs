@@ -28,7 +28,7 @@ Pick your client. Every client uses the same server: `https://www.taskade.com/mc
 | Client | Do this |
 | --- | --- |
 | **Claude Code** | Run the Claude Code command below this table, then run `/mcp` and sign in. |
-| **Claude Code plugin** | Run `claude plugin marketplace add taskade/mcp`, then `claude plugin install taskade@taskade`. You get the Taskade skill plus six job skills. |
+| **Claude Code plugin** | Run `claude plugin marketplace add taskade/mcp`, then `claude plugin install taskade@taskade`. You get the Taskade skill plus one skill for each job. |
 | **Claude (desktop and web)** | **Settings → Connectors → Add custom connector**. Name it `Taskade` and paste the URL. |
 | **Cursor, VS Code** | In Taskade, open **Settings → API → MCP connection** and click **Add to Cursor** or **Add to VS Code**. |
 | **Any other MCP client** | Add the URL as a remote MCP server or connector, then sign in. |
@@ -99,7 +99,7 @@ claude mcp add --transport http taskade-docs https://docs.taskade.com/~gitbook/m
 | Report on projects and automations | `read_project`, `list_fields`, `list_automations`, `get_flow_runs` |
 | Run an automation that is On and starts "When asked" | `list_automations`, `run_flow`, then `get_flow_runs` |
 | Create an automation, or add a step to one | `list_automation_pieces`, `create_automation`, `add_automation_step`. A new automation starts Off, so it runs nothing until someone turns it on |
-| Ask Taskade EVE to build a new app or to change an app | `eve_build`, then `eve_build_status` to follow the build |
+| Ask Taskade EVE to build a new app or to change an app | `eve_build`, then `eve_build_status` to follow the build. A newer server lists them as `build_app` and `get_build` |
 | Start from an App Kit | `search_kits`, then `clone_kit` |
 | Learn how the parts of Taskade fit together | `learn_taskade`. It returns short guides and reads no workspace data |
 | Ask a Taskade agent | `list_agents`, `prompt_agent` |

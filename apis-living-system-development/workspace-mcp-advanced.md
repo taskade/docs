@@ -65,7 +65,7 @@ The hosted Taskade MCP (which runs at `https://www.taskade.com/mcp`) accepts eit
 
 ## Rate Limits
 
-MCP tools call Taskade APIs and can return `429` when a request reaches the current limit.
+MCP tools call Taskade APIs and can return `429` when a request reaches the current limit. In legacy mode, the local server calls the public API. The public API allows 40 requests per 60 seconds for each IP address.
 
 | Symptom | Cause | Fix |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ The two inbound servers check access differently.
 | Server | Access check |
 | --- | --- |
 | [Hosted Taskade MCP](genesis-app-mcp.md) | Checks the plan of each workspace. Every paid plan has access. `list_spaces` leaves out workspaces without access |
-| `@taskade/mcp-server` (local) | Inherits the authentication, permission, and availability rules of each API operation |
+| `@taskade/mcp-server` (local) | By default, forwards to the hosted server and uses its plan check. In legacy mode (`--legacy`), inherits the authentication, permission, and availability rules of each API operation |
 
 An empty hosted `list_spaces` response can mean that the account has no accessible workspace with MCP enabled. The local server reports access errors from the API operation it calls.
 
@@ -112,7 +112,7 @@ The hosted server is on every paid plan (Starter and above). See the [pricing pa
 
 ## Tool Catalog Details
 
-The npm-published inbound server mirrors [REST API v1](comprehensive-api-guide/README.md) and adds selected agent chat and legacy webhook subscription tools. The [Workspace MCP](workspace-mcp.md) page lists them by name.
+In legacy mode, the npm-published inbound server mirrors [REST API v1](comprehensive-api-guide/README.md). It adds selected Action API v2 tools for task lists and writes, project rename, agent chat, and legacy webhook subscriptions. The [Workspace MCP](workspace-mcp.md) page lists them by name.
 
 This section describes the tools that integrators most often configure.
 
@@ -207,7 +207,7 @@ Paste this block into your coding agent to connect it.
 
 {% code overflow="wrap" %}
 ```text
-Start the local Taskade MCP server with "npx -y @taskade/mcp-server" over stdio. Set the environment variable TASKADE_API_KEY to a personal access token from https://www.taskade.com/settings/api. First call workspacesGet and report the workspaces you can see. Do not write anything until I confirm.
+Start the local Taskade MCP server with "npx -y @taskade/mcp-server --legacy" over stdio. Set the environment variable TASKADE_API_KEY to a personal access token from https://www.taskade.com/settings/api. First call workspacesGet and report the workspaces you can see. Do not write anything until I confirm.
 ```
 {% endcode %}
 

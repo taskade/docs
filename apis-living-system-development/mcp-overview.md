@@ -5,7 +5,7 @@ description: >-
 
 # Which Taskade MCP Do I Want?
 
-Taskade uses MCP in two directions, with three separate paths. Choose a path by what starts the connection: an AI client that connects to Taskade, or a Taskade automation that calls out.
+Taskade uses MCP in two directions. Choose a path by what starts the connection: an AI client that connects to Taskade, or a Taskade automation or Taskade EVE that calls out.
 
 {% hint style="info" %}
 **In short:** To use Taskade from Claude, Codex, Cursor, VS Code, or ChatGPT, use the [hosted Taskade MCP](genesis-app-mcp.md) at `https://www.taskade.com/mcp` (paid plans). To call another MCP server from Taskade, use the [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) in an automation (every plan).
@@ -43,11 +43,13 @@ If you need a REST API v1 operation that the hosted server does not expose, use 
 
 | | Hosted Taskade MCP | Workspace MCP |
 | --- | --- | --- |
-| Install | None | `npx -y @taskade/mcp-server` |
+| Install | None | `npx -y @taskade/mcp-server --legacy` |
 | Sign-in | OAuth 2.0 with PKCE, or a personal access token | A personal access token in `TASKADE_API_KEY` |
 | Plan | Every paid plan (Starter and above) | The access rules of each API call |
 | Edits Taskade Genesis app source | Yes | No |
 | Surface | Most of the Action API v2 | REST API v1, plus some Action API v2 tools |
+
+Version 1.0.0 of `@taskade/mcp-server` forwards to the hosted server by default. The Workspace MCP column describes its legacy mode, which `--legacy` starts.
 
 {% hint style="info" %}
 **Note:** Neither MCP server uploads media. Upload a file with the REST API ([`media-upload`](https://www.taskade.com/docs/rest/media-upload)) or the Action API ([`upload-media`](https://www.taskade.com/docs/actions/upload-media)).
@@ -59,15 +61,16 @@ Neither server publishes an app that is not live yet, or changes who can use the
 
 ## Outbound: Taskade calls another MCP server
 
-The outbound direction runs through automations, not through agents.
+Two parts of Taskade can call another MCP server: an automation and Taskade EVE.
 
 | I want to | Use | Where and auth |
 |---|---|---|
 | **Call the tools of another MCP server from Taskade** | **[MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration)** | An automation step with the HTTPS URL of the remote server and an optional bearer token |
 
 - The MCP Client connector runs on every plan, including Free.
-- In production, an agent cannot call an outside MCP server directly.
-- To use a remote MCP tool, an agent must trigger an automation that has an **MCP Client** step. The automation returns the result.
+- In chat, Taskade EVE can call the tools of the MCP servers that your workspace connects on the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) tab.
+- In production, a custom agent cannot call an outside MCP server directly.
+- To use a remote MCP tool, a custom agent must trigger an automation that has an **MCP Client** step. The automation returns the result.
 - For services without MCP, Taskade has [100+ native integrations](https://www.taskade.com/integrations). Premium integrations, for example Slack, Gmail, and Notion, need a paid plan.
 
 ## Set this up with your coding agent

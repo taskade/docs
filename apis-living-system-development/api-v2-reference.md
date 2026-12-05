@@ -5,7 +5,7 @@ description: >-
 
 # Action API Guide
 
-The Action API **v2** is an **action-based** API. Each operation sends a JSON body with `POST` to a named endpoint.
+The Taskade Action API **v2** is an **action-based** API. Each operation sends a JSON body with `POST` to a named endpoint.
 
 It is not a REST API. It has no `GET /workspaces` or `PUT /tasks/{id}` endpoints.
 
@@ -215,7 +215,7 @@ To filter by name, send `{ "filterBy": { "name": { "operator": "contains", "valu
 
 ### List folders in a space
 
-**`POST /listFolders`** returns `{ ok, items: [{ id, name }] }`.
+**`POST /listFolders`** returns `{ ok, items: [{ id, name, archived? }] }`.
 
 ```bash
 curl -s -X POST https://www.taskade.com/api/v2/listFolders \

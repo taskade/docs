@@ -13,7 +13,7 @@ A **Subspace** is the top-level container for every AI-powered application you b
 
 When you generate an app or create one manually, you are creating a Subspace. Everything related to that app—its data (Projects), its logic (Agents), and its workflows (Automations)—is organized within it.
 
-The API calls a Subspace a folder, so each endpoint below takes a `folderId`. These endpoints manage the Subspaces in your workspace.
+The API calls a Subspace a folder, so each endpoint below takes a `folderId`. These endpoints list the projects, agents, media, and project templates of a Subspace, and create or generate agents in it.
 
 ## Summary of Endpoints
 

@@ -8,7 +8,7 @@ description: >-
 Connect Claude, Codex, Cursor, VS Code, ChatGPT, or any MCP client to your Taskade workspace through the hosted server at `https://www.taskade.com/mcp`. You install nothing: add the URL, sign in, and your client can work with projects, tasks, agents, automations, App Kits, and Taskade Genesis app source. It can also ask Taskade EVE to build an app.
 
 {% hint style="info" %}
-**TL;DR:** Add `https://www.taskade.com/mcp` to your MCP client and sign in with Taskade. The workspace must be on a paid plan (Starter and above). For a local server that wraps REST API v1, see [Workspace MCP](workspace-mcp.md).
+**TL;DR:** Add `https://www.taskade.com/mcp` to your MCP client and sign in with Taskade. The workspace must be on a paid plan (Starter and above). For a local server that wraps REST API v1 in legacy mode, see [Workspace MCP](workspace-mcp.md).
 {% endhint %}
 
 ```text
@@ -474,6 +474,8 @@ The result names each part that the user must finish in Taskade before the autom
 | `eve_build` | Send one message to Taskade EVE. Pass `message` (up to 10,000 characters) and exactly one of `workspaceId` (a root workspace from `list_spaces`, for a new app), `appId` (an app from `list_spaces`, to change it), or `chatId` (from `eve_build_status`, to continue a chat) |
 | `eve_build_status` | Follow one request. Pass the `requestId` from `eve_build`, or a `chatId`. The `status` is `waiting_for_page`, `waiting_for_consent`, `starting`, `running`, `waiting_for_answer`, `done`, `failed`, `cancelled`, or `expired`. At `done`, it returns a summary and the app link |
 
+A newer server lists `eve_build` as `build_app`, and `eve_build_status` as `get_build`. They work the same way. Use the name that your tool list shows.
+
 {% hint style="warning" %}
 Ask the user before you call `eve_build`. Each run spends AI credits of the workspace, the same as a message typed in Taskade. Taskade EVE can change the app and its projects, agents, and automations.
 {% endhint %}
@@ -607,7 +609,7 @@ These rules prevent most surprises.
 
 * **Read before you edit.** Ask your client to inspect a file first. An edit against an old view can fail or give an unexpected result.
 * **One workspace at a time.** Tools take a `spaceId`. Before you give a command, point your client at the right workspace.
-* **A write can go live.** Each successful `write_file` commits the change and starts a new build. If the app uses **Auto Publishing**, the build goes live by itself. A new app that Taskade EVE builds uses **Manual Publishing**: the change stays a draft until the owner clicks **Update** in Taskade.
+* **A write can go live.** Each successful `write_file` commits the change and starts a new build. On a live app, the app publishes that build by default. If the app owner chose **Manual Updates**, click **Publish** in Taskade to make the change live.
 * **`prompt_agent` runs the agent.** It uses the agent's model and consumes AI credits. Treat it as a real prompt, not a preview. One account can send 60 prompts in 10 minutes, across all agents.
 
 ## When to use MCP vs. Taskade EVE
@@ -692,7 +694,7 @@ Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Str
 - [Hosted MCP setup page](https://www.taskade.com/mcp): the page that the server URL shows in a browser.
 - [MCP developer docs](https://www.taskade.com/docs/mcp): the MCP pages on taskade.com.
 - [Taskade App Factory](https://www.taskade.com/apps): App Kits that `search_kits` finds and `clone_kit` copies.
-- [Workspace MCP](workspace-mcp.md): run a local server that wraps REST API v1.
+- [Workspace MCP](workspace-mcp.md): run a local server that wraps REST API v1 in legacy mode.
 - [Run your live app with AI](run-your-app-with-ai.md): run a Taskade Genesis app from a chat with Claude.
 - [Action API guide](api-v2-reference.md): the API that most hosted MCP tools mirror.
 - [Authentication](developers/authentication.md): personal tokens and OAuth 2.0 in detail.

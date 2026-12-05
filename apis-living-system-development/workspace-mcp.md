@@ -5,10 +5,14 @@ description: >-
 
 # Workspace MCP
 
-Workspace MCP runs `@taskade/mcp-server` on your computer and connects your MCP client to Taskade projects, tasks, agents, and media. The local server wraps [REST API v1](comprehensive-api-guide/README.md) and adds a small set of Action API v2 tools.
+Workspace MCP runs `@taskade/mcp-server` on your computer and connects your MCP client to Taskade projects, tasks, agents, and media. In legacy mode, the local server wraps [REST API v1](comprehensive-api-guide/README.md) and adds a small set of Action API v2 tools.
 
 {% hint style="success" %}
 **Tip:** Most readers want the [hosted Taskade MCP](genesis-app-mcp.md) instead. It needs no install, signs in with OAuth, and can edit Taskade Genesis app source. If you are not sure, see [Which Taskade MCP do I want?](mcp-overview.md).
+{% endhint %}
+
+{% hint style="warning" %}
+**Warning:** Version 1.0.0 of `@taskade/mcp-server` forwards each request to the hosted Taskade MCP by default. In that mode, it serves the hosted tools and needs a paid plan. The REST API v1 tools on this page need legacy mode. Add `--legacy` after `@taskade/mcp-server`, or set `TASKADE_MCP_LEGACY=1`. Legacy mode stays for one major version.
 {% endhint %}
 
 ## Before you start
@@ -20,13 +24,13 @@ You need a token and Node.js.
 | Token | A [personal access token](developers/personal-tokens.md) from [taskade.com/settings/api](https://www.taskade.com/settings/api) |
 | Runtime | Node.js 18 or later, with `npx` |
 | Client | An MCP client that runs local stdio servers: Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf |
-| Plan | Any plan. Each tool keeps the access rules of the API call that it makes. |
+| Plan | Any plan in legacy mode. Each tool keeps the access rules of the API call that it makes. |
 
 ## What is MCP?
 
 The [Model Context Protocol](https://modelcontextprotocol.io/) lets an AI assistant call outside tools and read outside data. The `@taskade/mcp-server` package turns the Taskade API into MCP tools.
 
-Your MCP client starts the server on your computer. The server calls REST API v1 with your token.
+Your MCP client starts the server on your computer. In legacy mode, the server calls REST API v1 with your token.
 
 ```mermaid
 graph TD
@@ -40,7 +44,7 @@ graph TD
 Taskade publishes the server as **`@taskade/mcp-server`** on npm. Your client runs it with `npx`. Thus you do not install it globally.
 
 ```bash
-TASKADE_API_KEY="your_api_token_placeholder" npx -y @taskade/mcp-server
+TASKADE_API_KEY="your_api_token_placeholder" npx -y @taskade/mcp-server --legacy
 ```
 
 The server reads the personal access token from `TASKADE_API_KEY`. On the Settings â†’ **API** page, you can also manage OAuth 2.0 clients and webhooks.
@@ -67,7 +71,7 @@ Add the server to the Claude Desktop config file, then restart Claude Desktop.
   "mcpServers": {
     "taskade": {
       "command": "npx",
-      "args": ["-y", "@taskade/mcp-server"],
+      "args": ["-y", "@taskade/mcp-server", "--legacy"],
       "env": {
         "TASKADE_API_KEY": "your_api_token_placeholder"
       }
@@ -81,7 +85,7 @@ Add the server to the Claude Desktop config file, then restart Claude Desktop.
 One command adds the server with its token:
 
 ```bash
-claude mcp add --transport stdio taskade --env TASKADE_API_KEY=your_api_token_placeholder -- npx -y @taskade/mcp-server
+claude mcp add --transport stdio taskade --env TASKADE_API_KEY=your_api_token_placeholder -- npx -y @taskade/mcp-server --legacy
 ```
 
 ### Cursor
@@ -93,7 +97,7 @@ Cursor uses the same shape, in `~/.cursor/mcp.json` (all projects) or `.cursor/m
   "mcpServers": {
     "taskade": {
       "command": "npx",
-      "args": ["-y", "@taskade/mcp-server"],
+      "args": ["-y", "@taskade/mcp-server", "--legacy"],
       "env": {
         "TASKADE_API_KEY": "your_api_token_placeholder"
       }
@@ -120,7 +124,7 @@ Add `.vscode/mcp.json` to your workspace. VS Code uses `servers`. The `${input:â
     "taskade": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@taskade/mcp-server"],
+      "args": ["-y", "@taskade/mcp-server", "--legacy"],
       "env": {
         "TASKADE_API_KEY": "${input:taskade_api_key}"
       }
@@ -138,7 +142,7 @@ Add the server to `~/.codeium/windsurf/mcp_config.json`:
   "mcpServers": {
     "taskade": {
       "command": "npx",
-      "args": ["-y", "@taskade/mcp-server"],
+      "args": ["-y", "@taskade/mcp-server", "--legacy"],
       "env": {
         "TASKADE_API_KEY": "your_api_token_placeholder"
       }
@@ -187,9 +191,9 @@ Show me the tasks in my Sales Pipeline project and mark the first one complete.
 
 ## Full tool reference
 
-This table lists every tool that the local server exposes, by area. Use the names to configure exact tool calls.
+This table lists every tool that the local server exposes in legacy mode, by area. Use the names to configure exact tool calls.
 
-The tool catalog follows [REST API v1](comprehensive-api-guide/README.md). It also adds tools from Action API v2 for agent chat and legacy webhook subscriptions.
+The tool catalog follows [REST API v1](comprehensive-api-guide/README.md). It also adds tools from Action API v2 for task lists and writes, project rename, agent chat, and legacy webhook subscriptions.
 
 | Area | Tools |
 | --- | --- |
@@ -200,16 +204,17 @@ The tool catalog follows [REST API v1](comprehensive-api-guide/README.md). It al
 | **Agents** | `folderAgentGenerate`, `folderCreateAgent`, `folderAgentGet`, `agentGet`, `agentUpdate`, `deleteAgent`, `agentKnowledgeProjectCreate`, `agentKnowledgeMediaCreate`, `agentKnowledgeProjectRemove`, `agentKnowledgeMediaRemove`, `agentPublicAccessEnable`, `agentPublicGet`, `agentPublicUpdate`, `agentConvosGet`, `agentConvoGet`, `publicAgentGet` |
 | **Media** | `mediasGet`, `mediaGet`, `mediaDelete` |
 | **Personal** | `meProjectsGet` |
+| **Tasks and projects (API v2, beta)** | `listTasks`, `createTask`, `setTaskFieldValue`, `renameProject` |
 | **Agent Chat & Webhooks (API v2, beta)** | `promptAgent`, `listConversations`, `getConversation`, `subscribeWebhook`, `unsubscribeWebhook` |
 
 
 {% hint style="info" %}
-**Note:** The **API v2 (beta)** tools cover agent prompts, agent chat, and the legacy webhook subscriptions. For signed webhooks, use the [Webhook Registration API](webhooks.md#webhook-registration-api).
+**Note:** The **API v2 (beta)** tools cover task lists and writes, project rename, agent prompts, agent chat, and the legacy webhook subscriptions. For signed webhooks, use the [Webhook Registration API](webhooks.md#webhook-registration-api).
 {% endhint %}
 
 ## Access Behavior
 
-Workspace MCP keeps the authentication, permission, and plan rules of each API operation that it calls. It does not use the plan check of the hosted server. That check allows paid workspaces only.
+In legacy mode, Workspace MCP keeps the authentication, permission, and plan rules of each API operation that it calls. It does not use the plan check of the hosted server. That check allows paid workspaces only.
 
 - The `subscribeWebhook` and `unsubscribeWebhook` tools call the legacy unsigned subscription operations.
 - The signed [Webhook Registration API](webhooks.md#webhook-registration-api) is a separate surface. This server has no tool for it.
@@ -220,7 +225,7 @@ Workspace MCP keeps the authentication, permission, and plan rules of each API o
 Paste this block into your coding agent to connect it.
 
 ```text
-Start the local Taskade MCP server with "npx -y @taskade/mcp-server" over stdio. Set the environment variable TASKADE_API_KEY to a personal access token from https://www.taskade.com/settings/api. First call workspacesGet and report the workspaces you can see. Do not write anything until I confirm.
+Start the local Taskade MCP server with "npx -y @taskade/mcp-server --legacy" over stdio. Set the environment variable TASKADE_API_KEY to a personal access token from https://www.taskade.com/settings/api. First call workspacesGet and report the workspaces you can see. Do not write anything until I confirm.
 ```
 
 ## Next steps

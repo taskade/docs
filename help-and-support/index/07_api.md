@@ -403,7 +403,7 @@ const apiKey = process.env.TASKADE_API_KEY;
 
 // Implement proper error handling
 try {
-  const response = await api.get('/projects');
+  const response = await api.get('/me/projects');
   // Process response
 } catch (error) {
   if (error.status === 401) {

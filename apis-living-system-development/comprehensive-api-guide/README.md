@@ -251,6 +251,8 @@ Content-Type: application/json
 }
 ```
 
+The copy leaves out the values of Password fields.
+
 #### Create project from template
 
 ```http
@@ -429,6 +431,8 @@ Content-Type: application/json
 }
 ```
 
+Each handle must belong to a person who can open the project. An unknown handle returns `400`. A person outside the project returns `400` with `Invalid user <handle>` or `The assignee cannot view this project`.
+
 #### Remove task assignee
 
 ```http
@@ -505,6 +509,8 @@ GET /projects/{projectId}/tasks/{taskId}/fields
 GET /projects/{projectId}/tasks/{taskId}/fields/{fieldId}
 ```
 
+The API never returns the value of a Password field. `GET .../fields` leaves it out. `GET .../fields/{fieldId}` returns `404`, the same as for a field with no value, so the reply does not tell you if a password is set.
+
 #### Update field value
 
 ```http
@@ -515,6 +521,8 @@ Content-Type: application/json
   "value": "field_value"
 }
 ```
+
+Send an option ID for a Select field, a number for a number field, and text for a text field. Send digits for a text field as a JSON string, for example `"01234"`. A JSON number loses leading zeros. If the number is too long to keep every digit, Taskade returns `400` and does not store it.
 
 #### Delete field value
 
