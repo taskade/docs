@@ -1,6 +1,6 @@
 ---
 description: >-
-  Build on Taskade with REST API v1, Action API v2, OAuth 2.0, signed webhooks, agent embeds, and three MCP connection paths.
+  Build on Taskade with REST API v1, Action API v2, OAuth 2.0, signed webhooks, agent embeds, and MCP.
 ---
 
 # Developer Platform
@@ -23,7 +23,7 @@ Many teams first build an app visually with [Taskade Genesis](https://www.taskad
 
 * **REST API v1** (RESTful, Bearer auth): projects and tasks, AI agents, media and bundles.
 * **Action API v2** (RPC, Bearer auth): projects and tasks, AI agents, media and bundles.
-* **`@taskade/mcp-server`** (inbound MCP, from npm): runs on your machine and calls REST API v1.
+* **`@taskade/mcp-server`** (inbound MCP, from npm): runs on your machine. By default, it forwards each request to the hosted MCP server. With `--legacy`, it calls REST API v1.
 * **Hosted MCP** at `https://www.taskade.com/mcp`: projects, AI agents, and Taskade Genesis app source. It also lists and runs automations.
 
 **Events from Taskade to your app:**
@@ -170,8 +170,8 @@ Some `PAYMENT_REQUIRED` errors also have a `featureId` field. It names the plan 
 | [Workspace MCP](workspace-mcp.md) | Run `@taskade/mcp-server` to connect Claude Desktop, Cursor, and Claude Code ([source](https://github.com/taskade/mcp)) |
 | [Workspace MCP - Advanced](workspace-mcp-advanced.md) | Setup for more than one client, troubleshooting, and security |
 | [Hosted Taskade MCP](genesis-app-mcp.md) | Connect to `https://www.taskade.com/mcp` with OAuth or a Personal Access Token. Create and manage projects, edit tasks, manage and prompt agents, and edit Taskade Genesis app source |
-| [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) | Outbound MCP through an **automation**. Point the connector at a remote MCP server. Agents do not call MCP servers directly ([which MCP?](mcp-overview.md)) |
-| [Integration Kit (GitHub)](https://github.com/taskade/integrations) | Open-source Zapier and n8n actions and triggers that use the public API. You can contribute or self-host |
+| [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) | Outbound MCP through an **automation**. Point the connector at a remote MCP server. Custom agents do not call MCP servers directly ([which MCP?](mcp-overview.md)) |
+| [Integration Kit (GitHub)](https://github.com/taskade/integrations) | Open-source code of the Taskade app on Zapier and the n8n node (`n8n-nodes-taskade` on npm), built on the public API. It also holds a Make app that is not listed on Make yet |
 | [Agent skills (GitHub)](https://github.com/taskade/skills) | Skills that teach an AI agent to connect to Taskade and work in your workspace |
 | [Webhooks](webhooks.md) | Trigger automations from external events and call any API |
 | [Agent Embeds](agent-embeds.md) | Add a public AI agent with an iframe or configurable widget |

@@ -5,7 +5,7 @@ description: >-
 
 # Action API Guide
 
-The Action API **v2** is an **action-based** API. Each operation sends a JSON body with `POST` to a named endpoint.
+The Taskade Action API **v2** is an **action-based** API. Each operation sends a JSON body with `POST` to a named endpoint.
 
 It is not a REST API. It has no `GET /workspaces` or `PUT /tasks/{id}` endpoints.
 
@@ -215,7 +215,7 @@ To filter by name, send `{ "filterBy": { "name": { "operator": "contains", "valu
 
 ### List folders in a space
 
-**`POST /listFolders`** returns `{ ok, items: [{ id, name }] }`.
+**`POST /listFolders`** returns `{ ok, items: [{ id, name, archived? }] }`.
 
 ```bash
 curl -s -X POST https://www.taskade.com/api/v2/listFolders \
@@ -520,7 +520,7 @@ Each response with a rate limit shows the current budget in two sets of headers.
 | `X-Rate-Limit-Reset` | Seconds until the window reopens. This value can be fractional |
 | `Retry-After` | Sent on a `429` response only. Whole seconds to wait before you retry |
 
-v2 operations share one budget for each **IP** address with all other public API requests. The budget is 40 requests per 60 seconds for each IP address, as the [live v2 spec](https://www.taskade.com/api/documentation/v2) states. Taskade can change it without a docs release. Read the headers for the live values.
+The published budget is 40 requests per 60 seconds. REST API v1 also has a limit for each account. Read the `RateLimit-*` headers for the live values. The [live v2 spec](https://www.taskade.com/api/documentation/v2) also states the budget. Taskade can change it without a docs release.
 
 A `429` response carries `Retry-After`, in whole seconds. Wait that number of seconds before you retry. The API also rejects a retry that comes earlier.
 

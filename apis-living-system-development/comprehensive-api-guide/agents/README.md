@@ -17,7 +17,7 @@ An Agent is more than just a chatbot. It is an autonomous worker that can be con
 * **Execute Complex Tasks:** Trigger agents via automations to perform multi-step operations like analyzing data, qualifying leads, or summarizing documents.
 * **Collaborate with Humans:** Assign tasks to agents and have them work alongside your team members within a project.
 
-These endpoints allow you to create, manage, and interact with the AI Agents that bring your applications to life.
+These endpoints get, update, and delete the AI Agents that bring your applications to life. They also manage the public access and the knowledge of an agent, and read its conversations. To create an agent, use the [Folders](../folders/README.md) endpoints. To prompt an agent, use `promptAgent` in the [Action API v2](../../api-v2-reference.md).
 
 ### Learn More
 

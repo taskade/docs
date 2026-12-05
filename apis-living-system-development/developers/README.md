@@ -88,10 +88,10 @@ These links cover the specs, examples, and support channels.
 | [OpenAPI specification (v1)](https://www.taskade.com/api/documentation/v1) | Interactive API documentation with live testing |
 | [API documentation](https://www.taskade.com/api/documentation/) | The Swagger UI. This address opens v1. The v2 UI is at [/api/documentation/v2](https://www.taskade.com/api/documentation/v2) |
 | [Taskade API overview](api.md) | Every endpoint group, with Node.js, Python, and cURL examples |
-| [API best practices](api.md#best-practices) | Security, performance, pagination, caching, and retry with backoff. Rate limits apply per IP address and, for REST API v1, per account |
+| [API best practices](api.md#best-practices) | Security, performance, pagination, caching, and retry with backoff. The published budget is 40 requests per 60 seconds. REST API v1 also has a limit for each account. Read the `RateLimit-*` headers for the live values |
 | [Autonomous agents guide](../autonomous-agents.md) | Agent use cases and architecture patterns |
 | [Sample app](https://github.com/taskade/taskade-sample-app) | A Taskade Genesis app example |
-| [Integration Kit](https://github.com/taskade/integrations) | Open-source Zapier and n8n actions and triggers, built on the public API |
+| [Integration Kit](https://github.com/taskade/integrations) | Open-source code of the Taskade app on Zapier and the n8n node (`n8n-nodes-taskade` on npm), built on the public API. It also holds a Make app that is not listed on Make yet |
 | [Taskade App Factory](https://www.taskade.com/apps) | Taskade Genesis App Kits built by the community |
 | [GitHub repository](https://github.com/taskade/docs) | Documentation contributions and feature requests |
 | [Status page](https://status.taskade.com/) | API uptime and service announcements |

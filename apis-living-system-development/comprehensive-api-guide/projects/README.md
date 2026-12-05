@@ -18,9 +18,9 @@ A Project is a flexible, powerful resource that can be used as:
 * A task list for a project management system.
 * A queue for processing data in an automation workflow.
 
-**Task Add-ons** – Every project node can be enriched with optional add-ons including **attachments**, **assignments**, **timers / due-dates**, **reactions & comments**, **custom fields**, and **AI pills** for context-aware suggestions. These add-ons travel with the node and are fully accessible via the Tasks API.
+**Task data**: The [Tasks API](../tasks/README.md) reads and writes the assignees, the date, the note, and the custom field values of each task.
 
-These endpoints allow you to create, read, update, and delete the Projects that form the Knowledge Layer of your applications.
+These endpoints create, read, copy, complete, and restore the Projects that form the Knowledge Layer of your applications, and manage their share links. REST API v1 does not rename or delete a project.
 
 ### Learn More
 
