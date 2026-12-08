@@ -610,7 +610,7 @@ These rules prevent most surprises.
 
 * **Read before you edit.** Ask your client to inspect a file first. An edit against an old view can fail or give an unexpected result.
 * **One workspace at a time.** Tools take a `spaceId`. Before you give a command, point your client at the right workspace.
-* **A write can go live.** Each successful `write_file` commits the change and starts a new build. On a live app, the app publishes that build by default. If the app owner chose **Manual Updates**, click **Update** in Taskade to make the change live.
+* **A write can go live.** Each successful `write_file` commits the change and starts a new build. If the app uses **Auto Publishing**, the build goes live by itself. A new app that Taskade EVE builds uses **Manual Publishing**: the change stays a draft until the owner clicks **Update** in Taskade.
 * **`prompt_agent` runs the agent.** It uses the agent's model and consumes AI credits. Treat it as a real prompt, not a preview. One account can send 60 prompts in 10 minutes, across all agents.
 
 ## When to use MCP vs. Taskade EVE

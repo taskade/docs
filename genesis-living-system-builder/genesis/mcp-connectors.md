@@ -81,7 +81,7 @@ Your AI tool can change the source files of a Taskade Genesis app. It can write 
 - Delete a file that nothing imports. If an import still points at the file, Taskade refuses the delete.
 - Bring back a deleted file from the [version history](https://www.taskade.com/learn/genesis/version-history) of the app.
 
-Each saved edit starts a new build of the app. On a live app, the app publishes that build by default. With **Manual Updates**, click **Update** in Taskade.
+Each saved edit starts a new build of the app. If the app uses **Auto Publishing**, the change goes live. A new app that Taskade EVE builds uses **Manual Publishing**: the change stays a draft until you click **Update** in Taskade.
 
 Your AI tool can also ask Taskade EVE to build a new app or to change an app. Taskade shows the request on a card in your open Taskade tab. Nothing runs until you click **Run**, or until you choose **Always allow** for that AI tool in the tab. The build spends AI credits, the same as a message that you type to Taskade EVE.
 

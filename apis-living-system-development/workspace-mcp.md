@@ -12,7 +12,7 @@ Workspace MCP runs `@taskade/mcp-server` on your computer and connects your MCP 
 {% endhint %}
 
 {% hint style="warning" %}
-**Warning:** Version 1.0.0 changed the default tools. A client config with no version gets 1.0.0 at the next start of the client. Its tools then take the hosted names, for example `list_spaces` in place of `workspacesGet`. To keep the old tools, add `--legacy` to `args`, or pin `@taskade/mcp-server@0.2.1`. Legacy mode stays for one major version.
+**Warning:** Version 1.0.0 changed the default tools. A client config with no version gets the latest version at the next start of the client. Its tools then take the hosted names, for example `list_spaces` in place of `workspacesGet`. To keep the old tools, add `--legacy` to `args`, or pin `@taskade/mcp-server@0.2.1`. Legacy mode stays for one major version.
 {% endhint %}
 
 ## Before you start
