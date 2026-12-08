@@ -65,7 +65,7 @@ graph TD
 | **REST API v1** | Resources and HTTP verbs for workspaces, folders, projects, tasks, agents, media, and bundles | [REST API guide](../comprehensive-api-guide/README.md) · [Reference](https://www.taskade.com/docs/rest) |
 | **Action API v2** (beta, `2.0.0-beta`) | One verb for each operation, such as `/listSpaces`, `/createTask`, and `/promptAgent`. It works well for AI tools. | [Action API guide](../api-v2-reference.md) · [Reference](https://www.taskade.com/docs/actions) |
 | **Hosted MCP server** | Lets Claude, Cursor, VS Code, ChatGPT, and other MCP clients read and change a workspace and edit Taskade Genesis app source | [Hosted Taskade MCP](../genesis-app-mcp.md) |
-| **Workspace MCP** (local) | Runs a local stdio server that wraps REST API v1 | [Workspace MCP](../workspace-mcp.md) |
+| **Workspace MCP** (local) | Runs a local stdio server. By default, it forwards each request to the hosted MCP server. With `--legacy`, it wraps REST API v1 | [Workspace MCP](../workspace-mcp.md) |
 | **Webhooks** | Sends signed Taskade events to your endpoint, or starts an automation from an incoming HTTP call | [Webhooks](../webhooks.md) |
 | **Public agent embed** | Puts a public AI agent on your site as an iframe or a chat widget | [Agent embeds](../agent-embeds.md) |
 | **Bundles** | Exports and imports a whole app or workspace as JSON, `.zip`, or `.tsk` | [Bundles & App Kits](../bundles.md) |
@@ -79,7 +79,7 @@ Each surface has its own endpoint and access rule:
 | **REST API v1** | `https://www.taskade.com/api/v1` | Every plan. Personal access token or OAuth 2.0, with the permissions of the token owner. |
 | **Action API v2** | `https://www.taskade.com/api/v2` | Every plan. Same credentials as REST API v1. |
 | **Hosted MCP server** | `https://www.taskade.com/mcp` | OAuth 2.0 with PKCE or a personal access token. Every paid plan (Starter and above). |
-| **Workspace MCP** (local) | `npx -y @taskade/mcp-server` | Personal access token in `TASKADE_API_KEY`. Each call keeps its API access rules. |
+| **Workspace MCP** (local) | `npx -y @taskade/mcp-server` | Personal access token in `TASKADE_API_KEY`. By default, every paid plan, as the hosted MCP server. With `--legacy`, each call keeps its API access rules. |
 | **Webhooks** | `POST https://www.taskade.com/api/v2/webhooks` | Pro plan and above |
 | **Public agent embed** | The embed code in the publish settings of the agent | Every plan. No token: the agent must be public. |
 | **Bundles** | `/api/v1/bundles/…` or `/api/v2/exportBundle` | Export: Pro plan and above. Import: the plan limit for each item type. |

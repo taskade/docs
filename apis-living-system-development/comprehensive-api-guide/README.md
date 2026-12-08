@@ -251,6 +251,8 @@ Content-Type: application/json
 }
 ```
 
+The copy leaves out the values of Password fields.
+
 #### Create project from template
 
 ```http
@@ -429,6 +431,8 @@ Content-Type: application/json
 }
 ```
 
+Each handle must belong to a person who can open the project. An unknown handle returns `400`. A person outside the project returns `400` with `Invalid user <handle>` or `The assignee cannot view this project`.
+
 #### Remove task assignee
 
 ```http
@@ -505,6 +509,8 @@ GET /projects/{projectId}/tasks/{taskId}/fields
 GET /projects/{projectId}/tasks/{taskId}/fields/{fieldId}
 ```
 
+The API never returns the value of a Password field. `GET .../fields` leaves it out. `GET .../fields/{fieldId}` returns `404`, the same as for a field with no value, so the reply does not tell you if a password is set.
+
 #### Update field value
 
 ```http
@@ -515,6 +521,8 @@ Content-Type: application/json
   "value": "field_value"
 }
 ```
+
+Send an option ID for a Select field, a number for a number field, and text for a text field. Send digits for a text field as a JSON string, for example `"01234"`. A JSON number loses leading zeros. If the number is too long to keep every digit, Taskade returns `400` and does not store it.
 
 #### Delete field value
 
@@ -762,16 +770,15 @@ Every rate-limited response carries the current budget in two sets of headers. H
 
 Read the headers rather than a fixed number. Taskade can change a ceiling without a docs release.
 
-The budget for each IP address is 40 requests per 60 seconds, and it covers every public API request. The Action API v2 specification publishes this figure. Taskade does not publish the other ceilings. The headers above carry the live values:
+The published budget is 40 requests per 60 seconds. REST API v1 also has a limit for each account. Read the `RateLimit-*` headers for the live values. Taskade does not publish the other ceilings:
 
 | Scope | Counted per |
 | --- | --- |
-| Every public API request | IP address |
 | Authenticated v1 endpoints | user account |
 | `/bundles/*` export and import | IP address, on a tighter budget than ordinary reads and writes |
 | `/public-agents/*` | IP address |
 
-The authenticated v1 budget is keyed on the **account**, not on the token. Extra tokens do not add capacity. The other budgets are keyed on the IP address.
+The authenticated v1 budget is keyed on the **account**, not on the token. Extra tokens do not add capacity.
 
 A `429` response carries `Retry-After`, in whole seconds. Wait that number of seconds before you retry. Earlier retries are also rejected.
 

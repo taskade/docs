@@ -76,6 +76,31 @@
           "name": {
             "type": "string",
             "description": "The project’s name or title."
+          },
+          "icon": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "emoji"
+                ]
+              },
+              "value": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "value"
+            ],
+            "additionalProperties": false,
+            "nullable": true,
+            "description": "The project’s emoji icon, when one is set. Null when the project has no icon."
+          },
+          "completed": {
+            "type": "boolean",
+            "description": "True when the project itself is marked complete. This flag does not track task progress, and it is unrelated to archiving."
           }
         },
         "required": [
@@ -138,6 +163,10 @@
           },
           "statusMessage": {
             "type": "string"
+          },
+          "featureId": {
+            "type": "string",
+            "description": "The plan entitlement the request needs, set on some PAYMENT_REQUIRED errors."
           }
         },
         "required": [
@@ -176,10 +205,7 @@
         "properties": {
           "type": {
             "type": "string",
-            "enum": [
-              "text/plain",
-              "text/markdown"
-            ],
+            "description": "The note format. The API writes notes as \"text/plain\" or \"text/markdown\".",
             "example": "text/markdown"
           },
           "value": {
@@ -416,6 +442,10 @@
               {
                 "type": "object",
                 "properties": {
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
                   "type": {
                     "type": "string",
                     "enum": [
@@ -1235,6 +1265,46 @@
                   "type": {
                     "type": "string",
                     "enum": [
+                      "Event"
+                    ]
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "format": {
+                    "type": "object",
+                    "properties": {
+                      "time": {
+                        "type": "boolean"
+                      },
+                      "zone": {
+                        "anyOf": [
+                          {
+                            "type": "boolean"
+                          },
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
                       "NodeText"
                     ]
                   }
@@ -1276,6 +1346,29 @@
                   }
                 },
                 "required": [
+                  "type"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "TimeTracking"
+                    ]
+                  },
+                  "description": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "displayName",
                   "type"
                 ],
                 "additionalProperties": false
@@ -1439,7 +1532,24 @@
                           "openai/gpt-5.5-pro",
                           "openai/gpt-5.5-pro:medium",
                           "openai/gpt-5.5-pro:high",
-                          "openai/gpt-5.5-pro:xhigh"
+                          "openai/gpt-5.5-pro:xhigh",
+                          "openai/gpt-5.6-luna",
+                          "openai/gpt-5.6-luna:high",
+                          "openai/gpt-5.6-sol",
+                          "openai/gpt-5.6-sol:high",
+                          "openai/gpt-5.6-terra",
+                          "openai/gpt-5.6-terra:high",
+                          "openai/gpt-6-luna",
+                          "openai/gpt-6-luna:low",
+                          "openai/gpt-6-luna:high",
+                          "openai/gpt-6-luna:xhigh",
+                          "openai/gpt-6-sol",
+                          "openai/gpt-6-sol:high",
+                          "openai/gpt-6.1-sol",
+                          "openai/gpt-6.1-sol:high",
+                          "openai/gpt-6.1-sol:xhigh",
+                          "openai/gpt-6.1-terra",
+                          "openai/gpt-6.2-sol"
                         ]
                       }
                     },
@@ -1477,8 +1587,14 @@
                           "anthropic/claude-opus-4.7:thinking",
                           "anthropic/claude-opus-4.6",
                           "anthropic/claude-opus-4.6:thinking",
+                          "anthropic/claude-opus-5",
+                          "anthropic/claude-opus-5:thinking",
+                          "anthropic/claude-opus-5.5",
+                          "anthropic/claude-opus-5.5:thinking",
                           "anthropic/claude-sonnet-5",
                           "anthropic/claude-sonnet-5:thinking",
+                          "anthropic/claude-sonnet-5.5",
+                          "anthropic/claude-sonnet-5.5:thinking",
                           "anthropic/claude-sonnet-4.6",
                           "anthropic/claude-sonnet-4.6:thinking",
                           "anthropic/claude-3.5-sonnet",
@@ -1515,6 +1631,8 @@
                           "google/gemini-3.1-flash-lite-preview",
                           "google/gemini-3.1-flash-lite",
                           "google/gemini-3.5-flash",
+                          "google/gemini-3.6-flash",
+                          "google/gemini-3.7-flash",
                           "google/gemma-4-31b-it",
                           "google/gemma-4-26b-a4b-it"
                         ]
@@ -1588,7 +1706,8 @@
                         "type": "string",
                         "enum": [
                           "zai/glm-5.1",
-                          "zai/glm-5.2"
+                          "zai/glm-5.2",
+                          "zai/glm-5.3"
                         ]
                       }
                     },
@@ -1611,7 +1730,37 @@
                         "type": "string",
                         "enum": [
                           "moonshotai/kimi-k2.6",
-                          "moonshotai/kimi-k2.7-code"
+                          "moonshotai/kimi-k2.7-code",
+                          "moonshotai/kimi-k3"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "name"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "enum": [
+                          "deepseek"
+                        ]
+                      },
+                      "name": {
+                        "type": "string",
+                        "enum": [
+                          "deepseek/deepseek-v4-pro",
+                          "deepseek/deepseek-v4-flash",
+                          "deepseek/deepseek-v4.1-flash",
+                          "deepseek/deepseek-v4.1-flash-1017",
+                          "deepseek/deepseek-v4-pro-0813",
+                          "deepseek/deepseek-v4-pro:high",
+                          "deepseek/deepseek-v4-pro:max",
+                          "deepseek/deepseek-v4-flash:max"
                         ]
                       }
                     },
@@ -1634,7 +1783,10 @@
                         "type": "string",
                         "enum": [
                           "xai/grok-4.3",
-                          "xai/grok-build-0.1"
+                          "xai/grok-4.5",
+                          "xai/grok-4.6",
+                          "xai/grok-build-0.1",
+                          "xai/grok-4.7"
                         ]
                       }
                     },
@@ -1679,7 +1831,30 @@
                       "name": {
                         "type": "string",
                         "enum": [
-                          "nvidia/nemotron-3-ultra-550b-a55b"
+                          "nvidia/nemotron-3-ultra-550b-a55b",
+                          "nvidia/nemotron-3-super-120b-a12b"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "name"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "enum": [
+                          "typesafe-ai"
+                        ]
+                      },
+                      "name": {
+                        "type": "string",
+                        "enum": [
+                          "typesafe-ai/jev"
                         ]
                       }
                     },
@@ -1689,7 +1864,11 @@
                     ],
                     "additionalProperties": false
                   }
-                ]
+                ],
+                "example": {
+                  "type": "openai",
+                  "name": "gpt-4.1"
+                }
               },
               "endedAt": {
                 "type": "number"
@@ -2885,11 +3064,22 @@
                       "items": {
                         "$ref": "#/components/schemas/Task"
                       }
+                    },
+                    "hasMore": {
+                      "type": "boolean",
+                      "description": "Whether more tasks exist after this page. Pass `nextCursor` as `after` to fetch them."
+                    },
+                    "nextCursor": {
+                      "type": "string",
+                      "nullable": true,
+                      "description": "Task ID to pass as the `after` cursor to fetch the next page, or null if this is the last page."
                     }
                   },
                   "required": [
                     "ok",
-                    "items"
+                    "items",
+                    "hasMore",
+                    "nextCursor"
                   ],
                   "additionalProperties": false,
                   "description": "Tasks"
@@ -3223,9 +3413,8 @@
                 "example": {
                   "ok": true,
                   "item": {
-                    "id": "abc123DEF456",
-                    "text": "Follow up with client",
-                    "parentId": "abc123DEF456",
+                    "id": "9f1c2d3e-4b5a-4c6d-8e7f-0a1b2c3d4e5f",
+                    "text": "Send the invoice",
                     "completed": true
                   }
                 }
@@ -3342,7 +3531,7 @@
                   "tasks": {
                     "type": "array",
                     "items": {
-                      "allOf": [
+                      "anyOf": [
                         {
                           "type": "object",
                           "properties": {
@@ -3356,60 +3545,62 @@
                             "content": {
                               "type": "string",
                               "maxLength": 2000
+                            },
+                            "taskId": {
+                              "enum": [
+                                "null"
+                              ],
+                              "nullable": true
+                            },
+                            "placement": {
+                              "type": "string",
+                              "enum": [
+                                "afterbegin",
+                                "beforeend"
+                              ]
                             }
                           },
                           "required": [
                             "contentType",
-                            "content"
-                          ]
+                            "content",
+                            "placement"
+                          ],
+                          "additionalProperties": false
                         },
                         {
-                          "anyOf": [
-                            {
-                              "type": "object",
-                              "properties": {
-                                "taskId": {
-                                  "enum": [
-                                    "null"
-                                  ],
-                                  "nullable": true
-                                },
-                                "placement": {
-                                  "type": "string",
-                                  "enum": [
-                                    "afterbegin",
-                                    "beforeend"
-                                  ]
-                                }
-                              },
-                              "required": [
-                                "placement"
-                              ],
-                              "additionalProperties": false
+                          "type": "object",
+                          "properties": {
+                            "contentType": {
+                              "type": "string",
+                              "enum": [
+                                "text/markdown",
+                                "text/plain"
+                              ]
                             },
-                            {
-                              "type": "object",
-                              "properties": {
-                                "taskId": {
-                                  "type": "string"
-                                },
-                                "placement": {
-                                  "type": "string",
-                                  "enum": [
-                                    "beforebegin",
-                                    "afterbegin",
-                                    "beforeend",
-                                    "afterend"
-                                  ]
-                                }
-                              },
-                              "required": [
-                                "taskId",
-                                "placement"
-                              ],
-                              "additionalProperties": false
+                            "content": {
+                              "type": "string",
+                              "maxLength": 2000
+                            },
+                            "taskId": {
+                              "type": "string"
+                            },
+                            "placement": {
+                              "type": "string",
+                              "enum": [
+                                "beforebegin",
+                                "afterbegin",
+                                "beforeend",
+                                "afterend"
+                              ]
                             }
-                          ]
+                          },
+                          "required": [
+                            "contentType",
+                            "content",
+                            "taskId",
+                            "placement"
+                          ],
+                          "additionalProperties": false
                         }
                       ]
                     },
@@ -3820,7 +4011,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Task assignees removed",
+            "description": "Task assignee removed",
             "content": {
               "application/json": {
                 "schema": {
@@ -3846,7 +4037,7 @@
                     "item"
                   ],
                   "additionalProperties": false,
-                  "description": "Task assignees removed"
+                  "description": "Task assignee removed"
                 },
                 "example": {
                   "ok": true,
@@ -4643,7 +4834,8 @@
                         "type": "string",
                         "minLength": 1
                       }
-                    ]
+                    ],
+                    "description": "Number for number fields; option ID for Select fields; text for string fields. Send digits for a string field as a JSON string (for example \"01234\"): a number loses leading zeros, and a long ID loses digits."
                   }
                 },
                 "required": [
@@ -5629,7 +5821,7 @@
         "tags": [
           "Agent"
         ],
-        "description": "Get agent with id",
+        "description": "Get an agent by ID",
         "parameters": [
           {
             "schema": {
@@ -6150,6 +6342,152 @@
                                 }
                               ],
                               "nullable": true
+                            },
+                            "widget": {
+                              "type": "object",
+                              "properties": {
+                                "mode": {
+                                  "type": "string",
+                                  "enum": [
+                                    "bubble",
+                                    "modal",
+                                    "sidebar"
+                                  ]
+                                },
+                                "theme": {
+                                  "type": "object",
+                                  "properties": {
+                                    "colorScheme": {
+                                      "type": "string",
+                                      "enum": [
+                                        "host"
+                                      ]
+                                    },
+                                    "radius": {
+                                      "type": "string",
+                                      "enum": [
+                                        "none",
+                                        "small",
+                                        "medium",
+                                        "large",
+                                        "full"
+                                      ]
+                                    },
+                                    "density": {
+                                      "type": "string",
+                                      "enum": [
+                                        "compact",
+                                        "comfortable",
+                                        "spacious"
+                                      ]
+                                    },
+                                    "fontFamily": {
+                                      "type": "string",
+                                      "maxLength": 200,
+                                      "pattern": "^[\\w\\s'\",.-]+$"
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "popup": {
+                                  "type": "object",
+                                  "properties": {
+                                    "position": {
+                                      "type": "string",
+                                      "enum": [
+                                        "bottom-right",
+                                        "bottom-left",
+                                        "top-right",
+                                        "top-left"
+                                      ]
+                                    },
+                                    "offset": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 200
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "launcher": {
+                                  "type": "object",
+                                  "properties": {
+                                    "hidden": {
+                                      "type": "boolean"
+                                    },
+                                    "size": {
+                                      "type": "string",
+                                      "enum": [
+                                        "sm",
+                                        "md",
+                                        "lg"
+                                      ]
+                                    },
+                                    "label": {
+                                      "type": "string",
+                                      "maxLength": 60
+                                    },
+                                    "backgroundColor": {
+                                      "type": "string",
+                                      "pattern": "^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "behavior": {
+                                  "type": "object",
+                                  "properties": {
+                                    "autoOpenDelay": {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 120
+                                    },
+                                    "proactiveMessage": {
+                                      "type": "object",
+                                      "properties": {
+                                        "text": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "maxLength": 200
+                                        }
+                                      },
+                                      "required": [
+                                        "text"
+                                      ],
+                                      "additionalProperties": false
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "visibility": {
+                                  "type": "object",
+                                  "properties": {
+                                    "revealAfterScroll": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 10000
+                                    },
+                                    "hidePaths": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "minLength": 1,
+                                        "maxLength": 200
+                                      },
+                                      "maxItems": 20
+                                    },
+                                    "mobile": {
+                                      "type": "string",
+                                      "enum": [
+                                        "hide"
+                                      ]
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                }
+                              },
+                              "additionalProperties": false,
+                              "nullable": true
                             }
                           },
                           "additionalProperties": false
@@ -6438,6 +6776,152 @@
                           }
                         ],
                         "nullable": true
+                      },
+                      "widget": {
+                        "type": "object",
+                        "properties": {
+                          "mode": {
+                            "type": "string",
+                            "enum": [
+                              "bubble",
+                              "modal",
+                              "sidebar"
+                            ]
+                          },
+                          "theme": {
+                            "type": "object",
+                            "properties": {
+                              "colorScheme": {
+                                "type": "string",
+                                "enum": [
+                                  "host"
+                                ]
+                              },
+                              "radius": {
+                                "type": "string",
+                                "enum": [
+                                  "none",
+                                  "small",
+                                  "medium",
+                                  "large",
+                                  "full"
+                                ]
+                              },
+                              "density": {
+                                "type": "string",
+                                "enum": [
+                                  "compact",
+                                  "comfortable",
+                                  "spacious"
+                                ]
+                              },
+                              "fontFamily": {
+                                "type": "string",
+                                "maxLength": 200,
+                                "pattern": "^[\\w\\s'\",.-]+$"
+                              }
+                            },
+                            "additionalProperties": false
+                          },
+                          "popup": {
+                            "type": "object",
+                            "properties": {
+                              "position": {
+                                "type": "string",
+                                "enum": [
+                                  "bottom-right",
+                                  "bottom-left",
+                                  "top-right",
+                                  "top-left"
+                                ]
+                              },
+                              "offset": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 200
+                              }
+                            },
+                            "additionalProperties": false
+                          },
+                          "launcher": {
+                            "type": "object",
+                            "properties": {
+                              "hidden": {
+                                "type": "boolean"
+                              },
+                              "size": {
+                                "type": "string",
+                                "enum": [
+                                  "sm",
+                                  "md",
+                                  "lg"
+                                ]
+                              },
+                              "label": {
+                                "type": "string",
+                                "maxLength": 60
+                              },
+                              "backgroundColor": {
+                                "type": "string",
+                                "pattern": "^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+                              }
+                            },
+                            "additionalProperties": false
+                          },
+                          "behavior": {
+                            "type": "object",
+                            "properties": {
+                              "autoOpenDelay": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 120
+                              },
+                              "proactiveMessage": {
+                                "type": "object",
+                                "properties": {
+                                  "text": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "maxLength": 200
+                                  }
+                                },
+                                "required": [
+                                  "text"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "additionalProperties": false
+                          },
+                          "visibility": {
+                            "type": "object",
+                            "properties": {
+                              "revealAfterScroll": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 10000
+                              },
+                              "hidePaths": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 200
+                                },
+                                "maxItems": 20
+                              },
+                              "mobile": {
+                                "type": "string",
+                                "enum": [
+                                  "hide"
+                                ]
+                              }
+                            },
+                            "additionalProperties": false
+                          }
+                        },
+                        "additionalProperties": false,
+                        "nullable": true
                       }
                     },
                     "additionalProperties": false
@@ -6713,6 +7197,152 @@
                                 }
                               ],
                               "nullable": true
+                            },
+                            "widget": {
+                              "type": "object",
+                              "properties": {
+                                "mode": {
+                                  "type": "string",
+                                  "enum": [
+                                    "bubble",
+                                    "modal",
+                                    "sidebar"
+                                  ]
+                                },
+                                "theme": {
+                                  "type": "object",
+                                  "properties": {
+                                    "colorScheme": {
+                                      "type": "string",
+                                      "enum": [
+                                        "host"
+                                      ]
+                                    },
+                                    "radius": {
+                                      "type": "string",
+                                      "enum": [
+                                        "none",
+                                        "small",
+                                        "medium",
+                                        "large",
+                                        "full"
+                                      ]
+                                    },
+                                    "density": {
+                                      "type": "string",
+                                      "enum": [
+                                        "compact",
+                                        "comfortable",
+                                        "spacious"
+                                      ]
+                                    },
+                                    "fontFamily": {
+                                      "type": "string",
+                                      "maxLength": 200,
+                                      "pattern": "^[\\w\\s'\",.-]+$"
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "popup": {
+                                  "type": "object",
+                                  "properties": {
+                                    "position": {
+                                      "type": "string",
+                                      "enum": [
+                                        "bottom-right",
+                                        "bottom-left",
+                                        "top-right",
+                                        "top-left"
+                                      ]
+                                    },
+                                    "offset": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 200
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "launcher": {
+                                  "type": "object",
+                                  "properties": {
+                                    "hidden": {
+                                      "type": "boolean"
+                                    },
+                                    "size": {
+                                      "type": "string",
+                                      "enum": [
+                                        "sm",
+                                        "md",
+                                        "lg"
+                                      ]
+                                    },
+                                    "label": {
+                                      "type": "string",
+                                      "maxLength": 60
+                                    },
+                                    "backgroundColor": {
+                                      "type": "string",
+                                      "pattern": "^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "behavior": {
+                                  "type": "object",
+                                  "properties": {
+                                    "autoOpenDelay": {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 120
+                                    },
+                                    "proactiveMessage": {
+                                      "type": "object",
+                                      "properties": {
+                                        "text": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "maxLength": 200
+                                        }
+                                      },
+                                      "required": [
+                                        "text"
+                                      ],
+                                      "additionalProperties": false
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "visibility": {
+                                  "type": "object",
+                                  "properties": {
+                                    "revealAfterScroll": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 10000
+                                    },
+                                    "hidePaths": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "minLength": 1,
+                                        "maxLength": 200
+                                      },
+                                      "maxItems": 20
+                                    },
+                                    "mobile": {
+                                      "type": "string",
+                                      "enum": [
+                                        "hide"
+                                      ]
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                }
+                              },
+                              "additionalProperties": false,
+                              "nullable": true
                             }
                           },
                           "additionalProperties": false
@@ -6936,7 +7566,7 @@
         "tags": [
           "Agent"
         ],
-        "description": "Create a knowledge media",
+        "description": "Add a media file to the agent's knowledge",
         "requestBody": {
           "required": true,
           "content": {
@@ -7352,7 +7982,7 @@
         "tags": [
           "Media"
         ],
-        "description": "Get media with id",
+        "description": "Get a media file by ID",
         "parameters": [
           {
             "schema": {
@@ -7492,7 +8122,7 @@
         ],
         "responses": {
           "200": {
-            "description": "The binary content of the media file.",
+            "description": "The binary content of the media file, with the Content-Type it was uploaded with.",
             "content": {
               "application/octet-stream": {
                 "schema": {
@@ -7565,6 +8195,19 @@
           "Media"
         ],
         "description": "Upload a media file to a space (root workspace or subspace / app). Send the file as the raw request body with the appropriate Content-Type header (e.g. image/png, application/pdf, application/octet-stream). Pass the original filename as the `filename` query parameter.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/octet-stream": {
+              "schema": {
+                "type": "string",
+                "format": "binary",
+                "description": "The raw file bytes. Set Content-Type to the type of the file."
+              }
+            }
+          },
+          "description": "The raw file bytes. Set Content-Type to the type of the file."
+        },
         "parameters": [
           {
             "schema": {
@@ -7657,18 +8300,6 @@
               }
             }
           }
-        },
-        "requestBody": {
-          "required": true,
-          "description": "The raw file bytes. Set Content-Type to the file type.",
-          "content": {
-            "application/octet-stream": {
-              "schema": {
-                "type": "string",
-                "format": "binary"
-              }
-            }
-          }
         }
       }
     },
@@ -7728,7 +8359,7 @@
                             ],
                             "additionalProperties": true
                           },
-                          "description": "Map of bundle items keyed by ID. Each item has a `type` field: space-bundle-flow-item, space-bundle-project-item, space-bundle-agent-item, space-bundle-template-item, space-bundle-media-item, space-bundle-app-item."
+                          "description": "Map of bundle items keyed by ID. Each item has a `type` field: space-bundle-flow-item, space-bundle-project-item, space-bundle-agent-item, space-bundle-template-item, space-bundle-media-item, space-bundle-app-item, space-bundle-agent-team-item. Agent-team items name their members by SOURCE agent id in `agentIds`; the importer remaps them and drops any member whose agent is not also in the bundle."
                         }
                       },
                       "required": [
@@ -7752,6 +8383,41 @@
                     "version": "1",
                     "items": {}
                   }
+                }
+              }
+            }
+          },
+          "402": {
+            "description": "Payment required: the workspace plan does not include app bundle export. The body carries code \"PAYMENT_REQUIRED\" and featureId \"space.bundle.export\".",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "$ref": "#/components/schemas/Error/properties/ok"
+                    },
+                    "message": {
+                      "$ref": "#/components/schemas/Error/properties/message"
+                    },
+                    "code": {
+                      "$ref": "#/components/schemas/Error/properties/code"
+                    },
+                    "statusMessage": {
+                      "$ref": "#/components/schemas/Error/properties/statusMessage"
+                    },
+                    "featureId": {
+                      "$ref": "#/components/schemas/Error/properties/featureId"
+                    }
+                  },
+                  "required": [
+                    "ok",
+                    "message",
+                    "code",
+                    "statusMessage"
+                  ],
+                  "additionalProperties": false,
+                  "description": "Payment required: the workspace plan does not include app bundle export. The body carries code \"PAYMENT_REQUIRED\" and featureId \"space.bundle.export\"."
                 }
               }
             }
@@ -7802,6 +8468,41 @@
           }
         ],
         "responses": {
+          "402": {
+            "description": "Payment required: the workspace plan does not include app bundle export. The body carries code \"PAYMENT_REQUIRED\" and featureId \"space.bundle.export\".",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "$ref": "#/components/schemas/Error/properties/ok"
+                    },
+                    "message": {
+                      "$ref": "#/components/schemas/Error/properties/message"
+                    },
+                    "code": {
+                      "$ref": "#/components/schemas/Error/properties/code"
+                    },
+                    "statusMessage": {
+                      "$ref": "#/components/schemas/Error/properties/statusMessage"
+                    },
+                    "featureId": {
+                      "$ref": "#/components/schemas/Error/properties/featureId"
+                    }
+                  },
+                  "required": [
+                    "ok",
+                    "message",
+                    "code",
+                    "statusMessage"
+                  ],
+                  "additionalProperties": false,
+                  "description": "Payment required: the workspace plan does not include app bundle export. The body carries code \"PAYMENT_REQUIRED\" and featureId \"space.bundle.export\"."
+                }
+              }
+            }
+          },
           "4XX": {
             "description": "Error description",
             "content": {
@@ -7853,7 +8554,7 @@
                           ],
                           "additionalProperties": true
                         },
-                        "description": "Map of bundle items keyed by ID. Each item has a `type` field: space-bundle-flow-item, space-bundle-project-item, space-bundle-agent-item, space-bundle-template-item, space-bundle-media-item, space-bundle-app-item."
+                        "description": "Map of bundle items keyed by ID. Each item has a `type` field: space-bundle-flow-item, space-bundle-project-item, space-bundle-agent-item, space-bundle-template-item, space-bundle-media-item, space-bundle-app-item, space-bundle-agent-team-item. Agent-team items name their members by SOURCE agent id in `agentIds`; the importer remaps them and drops any member whose agent is not also in the bundle."
                       }
                     },
                     "required": [
@@ -8275,6 +8976,152 @@
                                   "additionalProperties": false
                                 }
                               ],
+                              "nullable": true
+                            },
+                            "widget": {
+                              "type": "object",
+                              "properties": {
+                                "mode": {
+                                  "type": "string",
+                                  "enum": [
+                                    "bubble",
+                                    "modal",
+                                    "sidebar"
+                                  ]
+                                },
+                                "theme": {
+                                  "type": "object",
+                                  "properties": {
+                                    "colorScheme": {
+                                      "type": "string",
+                                      "enum": [
+                                        "host"
+                                      ]
+                                    },
+                                    "radius": {
+                                      "type": "string",
+                                      "enum": [
+                                        "none",
+                                        "small",
+                                        "medium",
+                                        "large",
+                                        "full"
+                                      ]
+                                    },
+                                    "density": {
+                                      "type": "string",
+                                      "enum": [
+                                        "compact",
+                                        "comfortable",
+                                        "spacious"
+                                      ]
+                                    },
+                                    "fontFamily": {
+                                      "type": "string",
+                                      "maxLength": 200,
+                                      "pattern": "^[\\w\\s'\",.-]+$"
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "popup": {
+                                  "type": "object",
+                                  "properties": {
+                                    "position": {
+                                      "type": "string",
+                                      "enum": [
+                                        "bottom-right",
+                                        "bottom-left",
+                                        "top-right",
+                                        "top-left"
+                                      ]
+                                    },
+                                    "offset": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 200
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "launcher": {
+                                  "type": "object",
+                                  "properties": {
+                                    "hidden": {
+                                      "type": "boolean"
+                                    },
+                                    "size": {
+                                      "type": "string",
+                                      "enum": [
+                                        "sm",
+                                        "md",
+                                        "lg"
+                                      ]
+                                    },
+                                    "label": {
+                                      "type": "string",
+                                      "maxLength": 60
+                                    },
+                                    "backgroundColor": {
+                                      "type": "string",
+                                      "pattern": "^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$"
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "behavior": {
+                                  "type": "object",
+                                  "properties": {
+                                    "autoOpenDelay": {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 120
+                                    },
+                                    "proactiveMessage": {
+                                      "type": "object",
+                                      "properties": {
+                                        "text": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "maxLength": 200
+                                        }
+                                      },
+                                      "required": [
+                                        "text"
+                                      ],
+                                      "additionalProperties": false
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                },
+                                "visibility": {
+                                  "type": "object",
+                                  "properties": {
+                                    "revealAfterScroll": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 10000
+                                    },
+                                    "hidePaths": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "minLength": 1,
+                                        "maxLength": 200
+                                      },
+                                      "maxItems": 20
+                                    },
+                                    "mobile": {
+                                      "type": "string",
+                                      "enum": [
+                                        "hide"
+                                      ]
+                                    }
+                                  },
+                                  "additionalProperties": false
+                                }
+                              },
+                              "additionalProperties": false,
                               "nullable": true
                             }
                           },

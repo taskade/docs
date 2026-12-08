@@ -38,7 +38,7 @@ The no-code route covers more events. Automation triggers also cover events such
 
 ## Before you start
 
-- A workspace on the **Pro plan or higher**. Webhook triggers and the Webhook Registration API return `402` on Free and Starter.
+- The **Pro plan or higher**. A webhook trigger needs a workspace on Pro or higher. The Webhook Registration API checks the plan of your own account. Both return `402` on Free and Starter.
 - For the Webhook Registration API, an account with a verified email address and a personal access token from [taskade.com/settings/api](https://www.taskade.com/settings/api).
 - An HTTPS endpoint that you control, if you receive events.
 - `curl` in a terminal.
@@ -59,7 +59,7 @@ Use an inbound webhook to start a Taskade automation with data from an external 
 
 1. **Create a webhook trigger** in an automation.
 2. Copy the URL from the **Webhook URL** field in the trigger panel.
-3. In **Verify requests**, choose how Taskade checks each call: a Bearer token, a Stripe signature, or an HMAC-SHA256 signature. See [Authentication](#authentication).
+3. In **Verify requests**, choose how Taskade checks each call: a Bearer token, a Stripe signature, a PayPal signature, or an HMAC-SHA256 signature. See [Authentication](#authentication).
 4. Enable the automation. If you chose a Bearer token, Taskade generates the token at this step.
 5. Configure your external service to **POST JSON data** to the URL, with the token or the signature that you chose.
 6. Use the webhook payload as **dynamic data** in the actions that follow.
@@ -102,6 +102,7 @@ The **Verify requests** setting in the webhook trigger panel decides which calls
 | **None** | Nothing | A test, or a sender that cannot authenticate |
 | **Bearer token** | `Authorization: Bearer <token>` | Your own code, a form tool, or any sender that can set a header |
 | **Stripe signature** | The `Stripe-Signature` header | A Stripe webhook endpoint |
+| **PayPal signature** | The `paypal-transmission-*` headers, with an RSA signature from PayPal | A PayPal webhook |
 | **HMAC-SHA256 signature** | A hex HMAC-SHA256 of `<timestamp>.<raw body>`, and the timestamp, in two headers | A Taskade signed webhook, or another sender that signs the same way |
 
 With **None**, the panel shows this message:
@@ -110,7 +111,7 @@ With **None**, the panel shows this message:
 This webhook is public. Anyone with the URL can trigger this flow.
 ```
 
-The URL does not change. Thus only the token or the signing secret protects the automation.
+The URL does not change. Thus only the token, the signing secret, or the PayPal signature check protects the automation. The PayPal Webhook ID is not a secret. The protection is the RSA signature that Taskade checks against that ID.
 
 #### Use a Bearer token
 
@@ -193,6 +194,19 @@ curl -s -X POST "$WEBHOOK_URL" \
 
 A Taskade [signed webhook](#webhook-registration-api) sends these two headers on every delivery. Thus you can send a signed webhook from one Taskade account to an automation URL. Use the webhook secret as the signing secret.
 
+### Verify PayPal webhook calls
+
+With a PayPal signature check, a PayPal webhook can start an automation. Taskade checks the RSA signature that PayPal puts in the `paypal-transmission-*` headers of each call. The check replaces the Bearer token check for that automation.
+
+1. Open the webhook trigger panel in your automation.
+2. In **Verify requests**, select **PayPal signature**.
+3. Copy the **Webhook URL**.
+4. In the PayPal Developer Dashboard, open **Apps & Credentials** and your app. Add the Webhook URL under **Webhooks**.
+5. Paste the Webhook ID that PayPal shows into **PayPal Webhook ID**.
+6. Enable the automation.
+
+This mode has no 5-minute window. A copy of a genuine delivery still starts the automation. The signature covers the body only through a CRC32 checksum. Thus confirm each payment with the PayPal API before the automation acts on it. For the full list of checks, see [Verify PayPal webhook calls](https://www.taskade.com/docs/guides/webhooks#verify-paypal-webhook-calls) on taskade.com.
+
 #### Return a response to the caller
 
 The URL ends in `/sync`. If the automation defines a **Webhook Response** output, the call waits for the run and returns that response. Otherwise, Taskade returns `200` with an empty body as soon as it accepts the call.
@@ -207,7 +221,7 @@ Each run keeps the request method, the query parameters, the request headers, an
 | `Cookie`, `Set-Cookie` | They contain session cookies |
 | `X-Api-Key`, `X-Auth-Token` | They contain an API key of the sender |
 
-Taskade also removes its own internal headers. Signature headers stay, for example `Stripe-Signature`, `X-Taskade-Signature-V2`, and `X-Taskade-Timestamp`. A custom header that you choose stays too, for example `X-Status-Secret`.
+Taskade also removes its own internal headers. For a PayPal signature check, Taskade also removes `paypal-transmission-sig`. Other signature headers stay, for example `Stripe-Signature`, `X-Taskade-Signature-V2`, and `X-Taskade-Timestamp`. A custom header that you choose stays too, for example `X-Status-Secret`.
 
 Thus a step cannot check an `X-Api-Key` value that a sender puts on the call. To protect the automation, use a Bearer token or a signature check in **Verify requests**.
 
@@ -222,7 +236,7 @@ A member who can view automations but cannot edit them does not see the webhook 
 | What you see | Cause | Fix |
 | --- | --- | --- |
 | `Invalid or missing webhook authorization token` | The `Authorization` header is missing, or the token is wrong | Send `Authorization: Bearer $WEBHOOK_TOKEN` with the token from the trigger panel. |
-| `Webhook authorization required but not yet configured` | Bearer token: the automation is not enabled, so Taskade has not generated the token yet. Signature: no signing secret is saved | Enable the automation, then copy the token. For a signature check, paste the signing secret. |
+| `Webhook authorization required but not yet configured` | Bearer token: the automation is not enabled, so Taskade has not generated the token yet. Stripe or HMAC: no signing secret is saved. PayPal: no Webhook ID is saved, or the ID is `WEBHOOK_ID` | Enable the automation, then copy the token. For a signature check, paste the signing secret or the PayPal Webhook ID. |
 | `Invalid or missing webhook signature` | The signature header is missing, or it does not match the signing secret | Sign `<timestamp>.<raw body>` with the signing secret. Sign the raw bytes, not a re-serialized JSON object. |
 | `Webhook signature timestamp is more than 5 minutes old or ahead` | The signed timestamp is more than 5 minutes from the Taskade clock, or the call is a copy of a call older than 5 minutes | Send the current time in unix seconds, and sign each call again. Make sure that the sender clock is correct. |
 | `Signed webhook body exceeds the 1 MB limit` | A signed call has a raw body larger than 1 MB | Send a smaller body, or send a link to the data instead. |

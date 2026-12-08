@@ -403,7 +403,7 @@ const apiKey = process.env.TASKADE_API_KEY;
 
 // Implement proper error handling
 try {
-  const response = await api.get('/projects');
+  const response = await api.get('/me/projects');
   // Process response
 } catch (error) {
   if (error.status === 401) {
@@ -426,7 +426,7 @@ class RateLimitedAPI {
   constructor(client = api) {
     this.api = client;
     this.requests = [];
-    this.rateLimit = 40; // requests per 60 seconds, the published budget per IP address
+    this.rateLimit = 40; // requests per 60 seconds, the published budget. Read the RateLimit-* headers for the live values
   }
 
   async request(method, path, options = {}) {

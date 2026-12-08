@@ -118,7 +118,7 @@ You can use integrations for these tasks:
 | **Pushover** | — | Send a push notification | Every plan |
 | **Forms** | Form submitted | — | Every plan |
 
-> **Related developer docs:** To build an integration in code, read the [Developer Hub](../../apis-living-system-development/developer-home.md) and [Webhooks](../../apis-living-system-development/webhooks.md). You can also add to the open-source [Integration Kit](https://github.com/taskade/integrations) (Zapier & n8n actions and triggers).
+> **Related developer docs:** To build an integration in code, read the [Developer Hub](../../apis-living-system-development/developer-home.md) and [Webhooks](../../apis-living-system-development/webhooks.md). You can also add to the open-source [Integration Kit](https://github.com/taskade/integrations). It holds the code of the Taskade app on [Zapier](https://zapier.com/apps/taskade/integrations) and the n8n node (`n8n-nodes-taskade` on npm). It also holds a Make app that is not listed on Make yet. [Activepieces](https://www.activepieces.com/pieces/taskade) also has a Taskade app.
 
 ## Connect and Test an Integration
 
