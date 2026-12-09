@@ -21,7 +21,7 @@ Each AI request in Taskade uses credits. An AI request can be a prompt to an age
 
 ## Free Credits
 
-A Free workspace starts with 0 AI credits. On Free, you earn free AI credits with referrals and invites, and you can upgrade any time.
+On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time. AI credits are earned, not granted at signup.
 
 * **Referrals:** You earn credits when a person signs up for Taskade through your referral link and verifies their email, up to a limit. Your link is in [Settings → Earn credits](https://www.taskade.com/settings/credits).
 * **Paid plans:** Each paid plan includes a monthly AI credit allowance. See the [plan table](README.md#current-plans).
@@ -34,15 +34,15 @@ The current plans are on the [pricing page](https://www.taskade.com/pricing).
 
 ## Paid Plan Credits
 
-Paid plans include Monthly Credits. Monthly Credits reset on each billing cycle.
+Paid plans include Monthly Credits. Monthly Credits reset each month on your billing date, on monthly and yearly plans.
 
 | Plan tier  | Monthly credits                                            | Key benefit                   |
 | ---------- | ---------------------------------------------------------- | ----------------------------- |
 | Starter    | 10,000                                                     | Individuals and small teams (up to 3 members) |
 | Pro        | 50,000                                                     | Personal productivity         |
 | Business   | 150,000                                                    | Team use, complex AI tasks    |
-| Max        | 400,000                                                    | Heavy generation, large teams |
-| Enterprise | 1,100,000                                                  | Organization-wide deployments |
+| Max        | 600,000                                                    | Heavy generation, large teams |
+| Enterprise | 1,500,000                                                  | Organization-wide deployments |
 
 {% hint style="info" %}
 The credit amounts for each tier can change. The [pricing page](https://www.taskade.com/pricing) shows the current amounts.
@@ -56,7 +56,7 @@ Max and Enterprise plans have credit limits for large bursts of work. Taskade do
 
 Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
-If you build and operate an app on Taskade Genesis, the important question is which parts of the app use credits. The second question is how that use grows with your app. Use this section to decide on a plan. For the current cost of each request, look at the model picker in the app. Published numbers change when models and prices change.
+If you build and operate an app on Taskade Genesis, the important question is which parts of the app use credits. The second question is how that use grows with your app. Use this section to decide on a plan. Deeper model tiers use more credits. The model menu marks TSK-Thinking and TSK-Reasoning with **Uses more credits**. Published numbers change when models and prices change.
 
 ### What uses your credits
 
@@ -148,7 +148,7 @@ Auto Top-Up is available on every paid plan. The mobile apps and the app-store d
 
 Each AI model has its own credit cost for each request. Taskade changes these prices from time to time to match the costs of the providers.
 
-* The model picker shows the current credit cost of each model before you select it.
+* The model menu shows no credit number. It marks the tiers that use more credits with **Uses more credits**.
 * Auto mode picks a model for each request.
 * The model picker in the app always has the current list.
 
@@ -198,7 +198,7 @@ If you build with the API, read the [REST API guide](../apis-living-system-devel
 
 <summary>Do credits expire?</summary>
 
-On paid plans, purchased credit packs do not expire. Monthly Credits reset each billing cycle. A Free workspace has no monthly allowance. The pricing page shows the current policy.
+On paid plans, purchased credit packs do not expire. Monthly Credits reset each month on your billing date. A Free workspace has no monthly allowance. The pricing page shows the current policy.
 
 </details>
 
@@ -222,7 +222,7 @@ Yes. Auto Top-Up buys a maximum of 5 times in 24 hours. If you set a monthly spe
 
 <summary>Which models use the fewest credits?</summary>
 
-Lightweight models have the lowest cost for each request. The model picker shows the current price of each model.
+Lightweight models have the lowest cost for each request. The model menu shows no credit number, and it marks the deeper tiers with **Uses more credits**.
 
 </details>
 

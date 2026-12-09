@@ -8,7 +8,7 @@ description: >-
 Connect Claude, Codex, Cursor, VS Code, ChatGPT, or any MCP client to your Taskade workspace through the hosted server at `https://www.taskade.com/mcp`. You install nothing: add the URL, sign in, and your client can work with projects, tasks, agents, automations, App Kits, and Taskade Genesis app source. It can also ask Taskade EVE to build an app.
 
 {% hint style="info" %}
-**TL;DR:** Add `https://www.taskade.com/mcp` to your MCP client and sign in with Taskade. The workspace must be on a paid plan (Starter and above). For a local server that wraps REST API v1 in legacy mode, see [Workspace MCP](workspace-mcp.md).
+**TL;DR:** Add `https://www.taskade.com/mcp` to your MCP client and sign in with Taskade. It works on every plan, Free included, with a daily limit on tool calls. For a local server that wraps REST API v1 in legacy mode, see [Workspace MCP](workspace-mcp.md).
 {% endhint %}
 
 ```text
@@ -25,7 +25,7 @@ Connect Claude, Codex, Cursor, VS Code, ChatGPT, or any MCP client to your Taska
                │  2. Call list_spaces
                ▼
 ┌──────────────────────────────┐
-│  Your paid workspaces        │
+│  Your workspaces             │
 │  projects · tasks · agents   │
 │  automations · app/ source   │
 └──────────────────────────────┘
@@ -39,7 +39,7 @@ Check the plan, your role, and your client before you connect.
 
 | Requirement | Details |
 | --- | --- |
-| Plan | Every paid plan: Starter, Pro, Business, Max, and Enterprise. The plan of each workspace sets its access. A Free workspace does not show in `list_spaces`, and the response adds `hiddenForPlan` and a `hint` to show the user. |
+| Plan | Every plan, Free included. The plan of each workspace sets a daily limit on tool calls for each person: Free 100, Starter 1,000, Pro 2,000, Business 5,000, Max and Enterprise 10,000. The limit resets at your local midnight. At the limit, write tools stop, and read tools go on to twice the limit. On Free, you need a verified email. `list_spaces` leaves out a workspace whose plan has no MCP access. When it leaves out every workspace on the last page, the response adds `hiddenForPlan` and a `hint` to show the user. |
 | Client | Any client that supports remote MCP servers over HTTP. The setup for common clients is below. |
 | Credential | Nothing to prepare for OAuth clients. For a client that only takes headers, a [personal access token](developers/personal-tokens.md). |
 
@@ -305,7 +305,7 @@ An interactive client signs in once, then keeps the token. The client does the O
   sign-in                    page                        allow access
                     ◀──────  Access token with
                              the mcp scope
-  Call list_spaces  ──────▶  Your paid workspaces
+  Call list_spaces  ──────▶  Your workspaces
   with the token
 ```
 
@@ -325,7 +325,7 @@ Ask your client for a first read. A good first prompt:
 Use the Taskade tools to list my workspaces. For each one, show the name and my role. Do not change anything.
 ```
 
-You are done when the client calls `list_spaces` and shows your paid workspaces. The list comes in pages, and a page can be empty while more pages remain. If no page lists a workspace, no workspace of this account has MCP access.
+You are done when the client calls `list_spaces` and shows your workspaces. The list comes in pages, and a page can be empty while more pages remain. If no page lists a workspace, no workspace of this account has MCP access.
 
 {% hint style="info" %}
 **Note:** A `HEAD` request or `curl -I` to `https://www.taskade.com/mcp` returns `401` with `content-type: application/json` and a `WWW-Authenticate: Bearer` header. This response is normal, because the probe sends no token. Do not change the server URL.
@@ -630,7 +630,9 @@ Match the message that your client shows to a fix.
 
 | What you see | Cause | Fix |
 | --- | --- | --- |
-| `MCP access is not available on this workspace's current plan.` | The workspace is on the Free plan | Upgrade the workspace to a paid plan, or pick a paid workspace. |
+| `MCP access is not available on this workspace's current plan.` | The plan of the workspace has no MCP access | Pick another workspace, or check the plan of the workspace in Taskade. |
+| `MCP on a Free workspace needs a verified email address. …` | The workspace is on the Free plan, and your email is not verified | Open the link in the email from Taskade, or send a new link from **Settings** in Taskade. Then try again. |
+| `You reached the daily limit of … MCP calls on the plan of this workspace, …` | You used the daily limit of tool calls of the plan | Wait until your local midnight, or upgrade the plan. An upgrade raises the limit at once. |
 | `Access denied: you are not a member of this space.` | Your account is not a member of the workspace | Make sure that the workspace ID is correct, or ask for an invitation. |
 | `Access denied: your role "…" does not have write access. Requires collaborator or above.` | `write_file` needs the Editor role or above | Ask the workspace owner for the Editor role. A read-only role can still browse. |
 | `list_spaces` returns an empty page | The list comes in pages, and it hides workspaces without MCP access | Request the next page until `hasNextPage` is `false`. |
@@ -686,7 +688,7 @@ An error with no `structuredContent.error` is a general failure. Read its text.
 Paste this block into your coding agent to connect it.
 
 ```text
-Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Streamable HTTP. If you support interactive sign-in, use OAuth 2.0 with PKCE and dynamic client registration. If you can only send headers, send "Authorization: Bearer <token>" with a personal access token from https://www.taskade.com/settings/api. The workspace must be on a paid Taskade plan. First call list_spaces and page until hasNextPage is false. Then call inspect_space on one workspace and report what you can see. Do not write anything until I confirm.
+Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Streamable HTTP. If you support interactive sign-in, use OAuth 2.0 with PKCE and dynamic client registration. If you can only send headers, send "Authorization: Bearer <token>" with a personal access token from https://www.taskade.com/settings/api. Any Taskade plan works, Free included, with a daily limit on tool calls. First call list_spaces and page until hasNextPage is false. Then call inspect_space on one workspace and report what you can see. Do not write anything until I confirm.
 ```
 
 ## Next steps

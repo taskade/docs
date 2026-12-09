@@ -13,7 +13,7 @@ Manage your Taskade account, team, billing, and security settings.
 
 ### Profile & Settings
 
-- **Update your profile**: Click your avatar (bottom-left) > Settings > Profile. Change your name, avatar, and display preferences.
+- **Update your profile**: Click your avatar (top-right) > Settings > Profile. Change your name, avatar, and display preferences.
 - **Change your email**: Open Settings, enter the new address in the **Email** field, and click **Save**. The change is active after you click the confirmation link sent to the new address.
 - **Change your password**: Settings > Password. Enter your current password, then set a new one.
 - **Language & region**: Settings > Preferences. Choose your display language, date format, and time zone.
@@ -59,17 +59,17 @@ Settings > Members > click the **✕** icon next to the member.
 
 | Plan | Price | AI Credits/mo |
 |------|-------|--------------|
-| **Free** | $0 | 0 (earn credits with referrals and invites) |
+| **Free** | $0 | Earned: clone your first app, invite a teammate, refer a friend |
 | **Starter** | $6/mo, billed annually (yearly only) | 10,000 |
 | **Pro** | $10/mo billed annually, or $20 monthly | 50,000 |
 | **Business** | $25/mo billed annually, or $50 monthly | 150,000 |
-| **Max** | $100/mo billed annually, or $200 monthly | 400,000 |
-| **Enterprise** | Custom (contact sales) | 1,100,000 |
+| **Max** | $100/mo billed annually, or $200 monthly | 600,000 |
+| **Enterprise** | Custom (contact sales) | 1,500,000 |
 
 Key features of each plan:
 
 - **Free**: 2 members, 3 Taskade Genesis apps, 1 AI agent, 10 automation runs a billing period.
-- **Starter**: 3 members, unlimited apps, premium integrations, hosted MCP access.
+- **Starter**: 3 members, unlimited apps, premium integrations, 1,000 hosted MCP calls a day (100 on Free).
 - **Pro**: 10 members, custom domains (up to 10), webhooks, your own AI key (BYOK), app bundle export.
 - **Business**: Unlimited members, unlimited custom domains, SSO/SAML, app analytics, custom branding.
 - **Max**: Everything in Business, with higher AI limits. Business allows 80,000 AI requests a day, and Max allows 320,000.
@@ -88,7 +88,7 @@ Full details: [taskade.com/pricing](https://www.taskade.com/pricing)
 
 ### AI Credits
 
-AI credits are consumed when you use AI features (agents, chat, automations with AI steps, Taskade Genesis app generation). The Monthly Credits of a paid plan reset each billing cycle. Extra Credits that you buy or earn do not expire. Check your usage on the [Credits page](https://www.taskade.com/settings/usage).
+AI credits are consumed when you use AI features (agents, chat, automations with AI steps, Taskade Genesis app generation). The Monthly Credits of a paid plan reset each month on your billing date. Extra Credits that you buy or earn do not expire. Check your usage on the [Credits page](https://www.taskade.com/settings/usage).
 
 ## Security
 

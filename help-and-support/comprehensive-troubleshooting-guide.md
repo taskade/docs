@@ -599,35 +599,35 @@ A general-purpose VPN can also bypass the block, but coordinating an allowlist w
 
 ### Video or Audio Not Working in Calls
 
-Taskade includes built-in video calling you can start from any project. If your camera or microphone isn't working:
+Taskade has no built-in video or audio calls now. Taskade removed them on January 19, 2026, so a camera or microphone problem in a Taskade call no longer applies. Use these steps to keep your meetings next to your work:
 
 {% stepper %}
 {% step %}
-#### Grant browser permissions
+#### Start the call in your video call app
 
-Allow camera and microphone access for Taskade in your browser's site settings, then reload the page.
+Start the meeting in the video call app of your team. You set camera and microphone access in that app and in your browser or system settings, not in Taskade.
 {% endstep %}
 
 {% step %}
-#### Confirm you're on HTTPS
+#### Share the meeting link in the project
 
-Browsers only allow camera and microphone on a secure connection. Make sure the address bar shows `https://taskade.com`.
+Paste the meeting link into a task or a comment in the project. Your team then finds the link next to the work that the meeting is about.
 {% endstep %}
 
 {% step %}
-#### Check the hardware and other apps
+#### Write the notes and the action items in Taskade
 
-Close other apps that can hold the camera or microphone (other video tools, recording software). Then make sure that the device works in your system settings.
+After the call, write the notes in the project. Make each action item a task, assign it, and give it a due date. You can also add the project to an AI agent as knowledge.
 {% endstep %}
 
 {% step %}
-#### Use a supported browser and stable connection
+#### Replace an old call link
 
-Video calls work best in Chrome, Edge, or Safari on a stable connection. A wired connection and closing other streaming apps help with quality.
+A call link that Taskade made before January 19, 2026 does not start a call now. Start a new meeting in your video call app and share its link.
 {% endstep %}
 {% endstepper %}
 
-On a company network, your IT team can have to allow Taskade through the firewall before video works. See [Collaboration](../genesis-living-system-builder/workspaces/collaboration.md) for video call features.
+To talk with your team inside Taskade, add comments to tasks and mention people with @. See [Collaboration](../genesis-living-system-builder/workspaces/collaboration.md) for the collaboration features of Taskade.
 
 These login scenarios go beyond standard email, password, and 2FA issues.
 
