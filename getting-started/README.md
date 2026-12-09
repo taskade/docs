@@ -47,7 +47,7 @@ Taskade calls these three parts Workspace DNA. Read more in [Workspace DNA](http
 
 Your workspace home shows a prompt box. You describe what you want to build in that box.
 
-A Free workspace has 2 members, 3 Taskade Genesis apps, and 1 agent. A new Free account starts with 0 AI credits. On Free, you earn free AI credits with referrals and invites. You can upgrade at any time.
+A Free workspace has 2 members, 3 Taskade Genesis apps, and 1 agent. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time. AI credits are earned, not granted at signup.
 
 ## Build Your First App with Taskade Genesis (5 minutes)
 

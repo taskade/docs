@@ -43,7 +43,7 @@ The form is the trigger. The AI work occurs in the steps after the trigger:
 
 #### **Option A: AI Generation (Recommended)**
 
-1. In the Automations tab, click **Add automation → Generate With AI**.
+1. In the Automations tab, click **Generate**. On a narrow window, click **New → Generate with AI**.
 2. Select **Form** mode.
 3. Describe the form and the actions after a submission:
 
@@ -59,7 +59,7 @@ The form is the trigger. The AI work occurs in the steps after the trigger:
 #### **Option B: Form Builder Interface**
 
 1. Open the **Automations** tab of your workspace.
-2. Click **Add automation**. Then select a template, or click **Create** to start with an empty automation.
+2. Click **Templates** to select a template, or click **Create** to start with an empty automation.
 3. Click **➕ Add Trigger → Form**.
 4. Configure the form settings and the fields in the sidebar.
 5. Add the automation actions that process the answers.

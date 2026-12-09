@@ -33,7 +33,7 @@ With the Workflow Generator, you describe an automation in plain English. The AI
 
 ### Step-by-Step Tutorial
 
-1. Open the **Automations** tab. Click **Add automation**, then click **Generate With AI**. You can also go to `taskade.com/create/flow`.
+1. Open the **Automations** tab. Click **Generate**. On a narrow window, click **New** → **Generate with AI**. You can also go to `taskade.com/create/flow`.
 2. Describe the workflow that you want.
 3. Select a mode: Auto, Agent Tool, Workflow, or Form. Then press **Enter**.
 4. Wait until the Workflow Generator finishes the flow.
