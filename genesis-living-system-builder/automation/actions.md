@@ -1,9 +1,11 @@
 ---
 description: >-
-  Complete Taskade automation action reference: create tasks, run AI agents, send HTTP requests, connect Slack and GitHub, and chain steps into workflows.
+  Taskade automation actions run after a trigger. They create tasks, ask AI agents, send HTTP requests, post to Slack or GitHub, wait for approval and branch.
 ---
 
 # Action & Trigger Reference
+
+This reference lists the Taskade automation actions: the task, AI agent, integration, logic and file steps that run after a trigger.
 
 Actions are the steps that an automation does. Each action connects to a service or to your workspace. It creates, updates, or reads data. You can put actions one after the other to make a workflow.
 
@@ -21,7 +23,7 @@ You can connect actions in a chain. Add a condition to choose a path, and transf
 
 | Action | Description | Parameters |
 | --- | --- | --- |
-| **Create Project** | Creates a new project in your workspace or folder | `name`, `folderId`, `template`, `defaultView` |
+| **Create Project** | Creates a new project in your workspace or app | `name`, `folderId`, `template`, `defaultView` |
 | **Add Task** | Adds a new task to a project | `projectId`, `title`, `content`, `assignee`, `dueDate` |
 | **Mark Task as Completed** | Marks a task as done | `taskId`, `completedBy`, `completionNote` |
 | **Create Project From Template** | Creates a project from a Taskade template or your own template | `templateId`, `name`, `folderId` |
@@ -66,6 +68,7 @@ You can connect actions in a chain. Add a condition to choose a path, and transf
 | **Branch** | Makes different paths in your workflow. Each path has a condition | `condition`, `truePath`, `falsePath` |
 | **Transform Array to String** | Changes the output of Find Task(s) and Find Row(s) into text | `arrayInput`, `template`, `separator` |
 | **Run Automation** | Runs a saved automation as a subflow. A depth limit stops an endless chain | `flowId`, `input` |
+| **Wait for approval** | Stops the run until a person approves or rejects it. See [Approvals](#approvals) | `approverUserIds`, `timeout`, `onTimeout`, `onReject` |
 
 ### Advanced Actions
 
@@ -81,7 +84,7 @@ You can connect actions in a chain. Add a condition to choose a path, and transf
 
 | Action | Description | Parameters |
 | --- | --- | --- |
-| **Create Project** | Creates a new project in your workspace or folder. Example: Create a "Customer Feedback" project from a template | `name`, `folderId`, `template`, `defaultView` |
+| **Create Project** | Creates a new project in your workspace or app. Example: Create a "Customer Feedback" project from a template | `name`, `folderId`, `template`, `defaultView` |
 | **Create Project From Template** | Creates a project from a Taskade template or your own template. Example: Create a project from the "Support Workflow" template | `templateId`, `name`, `folderId` |
 | **Add Task** | Adds a new task to a project. Example: Add the task "Review feedback #123" | `projectId`, `title`, `content`, `assignee`, `dueDate` |
 | **Mark Task as Completed** | Marks a task as done. Example: Mark a task as done with a resolution note | `taskId`, `completedBy`, `completionNote` |
@@ -1128,6 +1131,24 @@ These actions change data in the flow. They do not call AI and use no credits.
 | **Loop**                     | Runs the steps inside it once for each item in a list             | Process each item                   |
 | **Delay**                    | Stops the automation for a set time or until a date               | Wait 5 minutes before the next step |
 | **Run Automation**           | Starts another automation from this one                           | Use a shared subflow again          |
+| **Wait for approval**        | Stops the run until a person approves or rejects it               | Approve each reminder before it goes out |
+
+### Approvals
+
+The **Wait for approval** step stops a run until a person approves or rejects it. Find it under **Approvals** in the step picker.
+
+| Setting | What it does |
+| --- | --- |
+| **Who approves** | The teammates who can decide. The first answer counts |
+| **What they see** and **Details** | A short line and the details of the request. Add values from earlier steps |
+| **If no one answers** | Wait for 1 day, 3 days or 7 days, then **Reject** or **Approve** |
+| **If they reject** | **Stop the flow** or **Go on to the next step** |
+
+The approver gets an email and can decide in Taskade. To act on a reject, select **Go on to the next step**, then add a **Branch** on the approval result.
+
+The **Approvals** group also has request steps that ask in Gmail, Outlook, Slack, Microsoft Teams, Telegram, Discord, WhatsApp or by SMS. The run waits for the answer in the same way.
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1110-approve-flow-v3.gif" alt="Example automation: Write with AI drafts payment reminders, Wait for approval holds the run, then Gmail sends the emails"><figcaption><p>In this example flow, a schedule starts the run, and Gmail sends the reminders only after a person approves them.</p></figcaption></figure>
 
 ## Error Handling
 
@@ -1215,6 +1236,10 @@ A form can start an automation that creates tasks. Taskade then matches the form
 * **Type match**: A date field goes to a date custom field
 * **Dropdown options**: The dropdown values match the options of the custom field
 
+To build the form itself, see [AI Forms](ai-forms.md).
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-05-22-other-improvements-3.gif" alt="Form automation that adds each submission as a task, then the form settings where a field type changes to Phone"><figcaption><p>A form submission starts the automation, and the Add Task step puts the form answers into a new task. The screen can look different in the current app.</p></figcaption></figure>
+
 ### **Example Use Cases**
 
 **Document Approval Workflow:**
@@ -1244,6 +1269,55 @@ Automations can process these file types:
 * **Spreadsheets**: CSV, XLS, XLSX
 * **Archives**: ZIP, RAR, 7Z
 * **Media**: MP4, MP3, WAV, MOV
+
+***
+
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. It builds the automations with the app.
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+
+To describe one automation in plain words, use the [Workflow Generator](workflow-generator.md).
+
+## Clone a ready app
+
+Clone an App Kit from the Taskade App Factory, then change it to fit your work.
+
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Do automation actions work on the Free plan?
+
+Yes. Automations run on every plan, Free included, with 10 runs per billing period. Most third-party connectors are premium integrations, so they need a paid plan.
+
+### Which automation steps need Pro or above?
+
+The Webhook trigger and the Pro integrations, for example Figma, Attio and Pipedrive, need Pro or above. Premium integrations, such as Slack, HubSpot and Gmail, need a paid plan.
+
+### What happens when an action fails?
+
+On a step with the **Error Behavior** setting, select **Continue** or **Fail**. To end a run on purpose, add **Stop and mark as failed**. The **Runs** tab shows the input and the output of each step.
+
+### Do automation actions use AI credits?
+
+AI steps, such as **Ask AI** and **Ask an agent**, use AI credits. The Utilities actions do not call AI and use no credits.
+
+## Learn more
+
+* [Automations Overview](README.md): how triggers and actions work together
+* [Integrations by App](comprehensive-integrations.md): the actions of each connected app
+* [Automation Actions](https://help.taskade.com/en/articles/8958470-automation-actions) and [Automation Triggers](https://help.taskade.com/en/articles/8958469-automation-triggers) on the help center
+* [Taskade automations](https://www.taskade.com/automate) and [100+ integrations](https://www.taskade.com/integrations) on taskade.com
 
 ***
 

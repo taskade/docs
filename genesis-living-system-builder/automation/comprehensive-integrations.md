@@ -5,6 +5,8 @@ description: >-
 
 # Comprehensive Integrations
 
+Comprehensive Integrations lists the Taskade automation triggers and actions of popular apps, with the step ID and the properties of each step.
+
 This page lists popular integrations with their triggers and actions. Each row gives the step ID, the step name, and its properties. The list does not show every connector or every action.
 
 To see the full, current list, open the step picker in the automation editor. For step-by-step guides, read the [Taskade Automation learn center](https://www.taskade.com/learn/automation). Each integration below also has a setup page in the [Taskade Integrations directory](https://www.taskade.com/integrations).
@@ -45,6 +47,8 @@ Premium integrations (for example Slack, Gmail, Google Sheets, HubSpot, GitHub, 
 | `project.completed` — Project Completed (Instant) | - |
 | `spaceAgent.convo.public.ended` — Agent Public Chat Ended (after 5 minutes of inactivity) | `spaceAgentId`, `conversationExportTimezone` |
 | `mailhook` — Mailhook (Instant) | - |
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-03-06-other-improvements-4.gif" alt="The trigger picker with the Tasks triggers, then a Task Added trigger set to a project before Google Sheets and Slack steps"><figcaption><p>Pick the Task Added trigger and a project, and the flow runs after someone adds a task to that project. The screen can look different in the current app.</p></figcaption></figure>
 
 ### Taskade AI
 
@@ -96,6 +100,8 @@ Premium integrations (for example Slack, Gmail, Google Sheets, HubSpot, GitHub, 
 | Action | Properties |
 | --- | --- |
 | `transform.arrayIntoString` — Transform Array to String | `transformEachItemIntoString`, `joinMechanism` |
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-02-08-transform-array-to-string.gif" alt="Schedule trigger, Find Task(s) step and a step that joins the ID, content and link of each found task with a new line"><figcaption><p>This step, now named Join a list into text, turns a list of found tasks into one block of text for the next step. The screen can look different in the current app.</p></figcaption></figure>
 
 ## Communication & Collaboration
 
@@ -512,6 +518,51 @@ For more about how to connect and use these integrations, read these pages:
 1. [**Getting Started with Automation**](https://www.taskade.com/learn/automation): a guide for new users
 2. [**AI Automation Collection**](https://www.taskade.com/learn/automation): all automation guides
 3. [**Developer API**](../../apis-living-system-development/developers/api.md): build your own integrations
+
+***
+
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+
+## Clone a ready app
+
+Clone a ready app from the Taskade App Factory, then connect your own integrations to it.
+
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2): a shared page that keeps your clients up to date on invoices, project milestones and weekly status.
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m): add line items, tax and a discount, see the total at once, and print the invoice or save it as a PDF.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Which integrations work on the Free plan?
+
+The Free plan runs the built-in Taskade steps and the standard connectors, such as HTTP Request, RSS, Pushover and MCP Client. Premium integrations, such as Slack, Gmail and Google Sheets, need a paid plan.
+
+### Which integrations need the Pro plan?
+
+Some integrations, such as Figma, Attio and Pipedrive, need Pro and up. The step picker shows the plan badge on each action and trigger.
+
+### How do I connect a service that is not on this page?
+
+Add a **Send HTTP Request** step to call the API of the service. To start a flow from another service, use a **Webhook** trigger (Pro and up). To call the tools of an outside MCP server, add the [MCP Client](../genesis/mcp-connectors.md) step, which works on every plan.
+
+### Where is the full list of integrations?
+
+Open the step picker in the automation editor, or browse the [Taskade Integrations directory](https://www.taskade.com/integrations). This page lists popular integrations only.
+
+## Related pages
+
+* [Action & Trigger Reference](./actions.md): the actions and triggers of Taskade, with their properties
+* [Supported Integrations](./integrations.md): the integrations that automations and AI agents can use
+* [Advanced Automation Actions](./advanced-actions.md): loops, WhatsApp Business messages, HTTP response schemas and error handling
+* [AI Forms](./ai-forms.md): forms that start an automation on each submission
+* Help center: [Automation Actions](https://help.taskade.com/en/articles/8958470-automation-actions) and [Automation Triggers](https://help.taskade.com/en/articles/8958469-automation-triggers)
+* Automation templates: [taskade.com/automate](https://www.taskade.com/automate)
 
 ***
 

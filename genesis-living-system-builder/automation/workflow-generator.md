@@ -5,6 +5,8 @@ description: >-
 
 # Workflow Generator
 
+The Taskade Workflow Generator builds a full automation, with triggers, branches, loops and integration steps, from one plain-English description.
+
 ---
 
 ## Overview
@@ -97,6 +99,10 @@ After the generator makes a workflow, you can change it with plain-English reque
 | **AI Step** | Lets an agent do the work | An agent sorts a ticket and writes a reply |
 | **Variable** | Carries data between steps | `{{trigger.email}}`, `{{step1.output}}` |
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-20-workflows-connected.gif" alt="The Taskade automation editor: pick a trigger, then route each new project down a different branch."><figcaption><p>The Route by Project Name step sends each new project from the Project Created trigger down one of three branches.</p></figcaption></figure>
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/delay-automation-action.gif" alt="Automation with a Delay step between two Gmail Send Email steps, and the Delay For setting with a unit list from seconds to months"><figcaption><p>Add a Delay step to make the automation wait for a set time before the next step runs. The screen can look different in the current app.</p></figcaption></figure>
+
 ---
 
 ## Example Prompts
@@ -120,12 +126,52 @@ You can add a custom AI agent to a flow that the generator made:
 
 ---
 
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+
+## Clone a ready app
+
+Clone a full app with its agents and automations from the Taskade App Factory. Then change its automations to fit your work.
+
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+* [Taskade App Factory](https://www.taskade.com/apps): browse more App Kits.
+
+## Frequently asked questions
+
+### Can I edit a generated workflow by hand?
+
+Yes. After you click **Create Automation**, change each trigger, action and condition in the automation editor. You can also ask for a change in plain English.
+
+### When does a generated workflow start to run?
+
+A generated workflow starts to run after you set the automation to **On**. Examine the flow before you turn it on.
+
+### Do generated workflows run on the Free plan?
+
+Yes. Automations run on every plan, and the Free plan includes 10 automation runs in each billing period. A step for a premium integration, such as Slack or Gmail, needs a paid plan.
+
+---
+
 ## What's Next
 
 | Guide | What You Learn |
 |---|---|
 | [Automation Triggers](./README.md) | The triggers that you can use in your workflows |
 | [Taskade Autopilot](../ai-features/autopilot.md) | Generate a full workspace from a prompt |
+| [Action & Trigger Reference](./actions.md) | Every trigger and action that a generated flow can use |
+| [Advanced Automation Actions](./advanced-actions.md) | Loops, branches, error handling and agent steps |
+| [AI Forms](./ai-forms.md) | Forms that start an automation, as in Form Mode |
+| [Integration Overview](./comprehensive-integration-guide.md) | Connect the apps that your flows use |
+
+In the help center, read [AI Workflow Generator](https://help.taskade.com/en/articles/9994539-ai-workflow-generator). To see what automations can do, visit [Taskade automations](https://www.taskade.com/automate).
 
 ---
 

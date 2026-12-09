@@ -5,6 +5,8 @@ description: >-
 
 # TSK-1 Model Tiers
 
+TSK-1, the Taskade System Kernel, sends each AI request to one of four tiers, and **Auto** (TSK-Auto), the default, picks the tier for each request.
+
 TSK-1 is not one model. It is the layer that controls how AI models, memory, agents and workflows work together in your workspace. When you pick a tier, TSK-1 sends your request to the best model that is available for that tier.
 
 {% hint style="success" %}
@@ -20,6 +22,8 @@ Taskade → Taskade Genesis → Taskade EVE → TSK-1 → Workspace DNA → Runn
 ```
 
 TSK-1 is between **Taskade EVE** and **Workspace DNA**. TSK-1 decides *how* to do each request. It works across Memory (projects), Intelligence (agents) and Execution (automations), and across the Taskade Genesis apps that use them.
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 ***
 
@@ -87,6 +91,42 @@ For the full architecture, read [How Taskade Genesis Works](../genesis/how-genes
 
 ***
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+
+## Clone a ready app
+
+Clone a ready app from the Taskade App Factory, then make it yours.
+
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r): pipeline value, weighted value, win rate and deals by stage on one screen.
+* [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7): business income, expenses and monthly budgets by category, with a status for unpaid invoices.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Which AI model runs behind each TSK-1 tier?
+
+Taskade does not name a model for a tier. Each tier runs on frontier models from top AI labs, and Taskade can change those models with no change to your settings.
+
+### Can I use TSK-1 on the Free plan?
+
+Yes. **Auto** (TSK-Auto) and TSK-Instant work on every plan, Free included. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend.
+
+### Do deeper tiers use more AI credits?
+
+Yes. Deeper tiers use more credits. The model menu marks the tiers that use more, and Auto bills at the rate of the tier that it picks.
+
+### Which tier does a new agent use?
+
+A new agent uses **Auto** on every plan. To pin a tier, pick it in the model picker of the agent. Read [AI Agents Getting Started](ai-agents-getting-started.md).
+
+***
+
 ## What's next
 
 | Guide | What you learn |
@@ -95,6 +135,10 @@ For the full architecture, read [How Taskade Genesis Works](../genesis/how-genes
 | [Agent Knowledge & Memory](agent-knowledge.md) | Give agents context from your projects |
 | [Multi-Agent Collaboration](multi-agents.md) | Make agents work together with TSK-1 Reasoning |
 | [Credits & Billing](../../account-management/credits-and-billing.md) | The credit cost of each tier |
+| [AI Agent Teams](agent-teams.md) | Build a team of agents for complex work |
+| [Automations Overview](../automation/README.md) | Use AI steps in automations |
+
+Read [AI Models & Credit Costs](https://help.taskade.com/en/articles/13930559-ai-models-credit-costs) in the Taskade help center. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ---
 

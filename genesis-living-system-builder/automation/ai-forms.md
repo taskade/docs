@@ -5,6 +5,8 @@ description: >-
 
 # AI Forms: Intelligent Data Collection
 
+Taskade AI Forms are forms that start an automation on each submission, so AI steps can read, sort and route every answer.
+
 With AI Forms, you can collect answers and act on them at once. Each submission starts an automation. The AI steps in that automation read each answer, sort it, and run the follow-up actions.
 
 {% hint style="success" %}
@@ -403,6 +405,50 @@ Steps:
 * **Documentation**: [Taskade Developer API](../../apis-living-system-development/developer-home.md)
 * **Support**: Contact support for help with advanced configuration.
 * **Templates**: Find ready-made AI form templates in your workspace.
+
+***
+
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
+
+## Clone a ready app
+
+Clone a ready app from the Taskade App Factory, then make it yours.
+
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x): a booking page where patients pick a service, a dentist, a date and a time, and see their upcoming visits.
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni): clients and deals in one place, filtered by stage from lead to closed, with follow-ups and pipeline value.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Does each form submission count as an automation run?
+
+Yes. Each submission starts one automation run. Each run counts toward the runs of your plan for each billing period, and the Free plan includes 10.
+
+### Do AI Forms use AI credits?
+
+Each AI step after the form trigger, such as **Categorize with AI** or **Ask an agent**, uses AI credits of the workspace. To use fewer credits, put a **Filter Data** step before the AI steps.
+
+### Where can I see the answers to my form?
+
+Open the form automation and click the **Runs** tab. Each submission shows as a run, with the input and the output of each step.
+
+### Can I read form submissions with the Taskade API?
+
+No. API v1 has no endpoint for form submissions. To send each submission to your own server, add a **Send HTTP Request** step after the form trigger.
+
+## Related pages
+
+* [Workflow Generator](./workflow-generator.md): build an automation from a plain-English description
+* [Automation Recipes](./recipes.md): ready flows that you can copy
+* [Comprehensive Integrations](./comprehensive-integrations.md): the step IDs and properties of popular integrations
+* Help center: [AI Forms (Automation Trigger)](https://help.taskade.com/en/articles/9711589-ai-forms-automation-trigger)
+* Automation templates: [taskade.com/automate](https://www.taskade.com/automate)
 
 ***
 

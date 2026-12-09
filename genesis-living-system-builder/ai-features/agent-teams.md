@@ -6,6 +6,8 @@ description: >-
 
 # AI Agent Teams
 
+Taskade AI Teams group several custom AI agents in one chat, and the Pro, Business, Max and Enterprise plans include them.
+
 An AI Team puts several specialized agents in one chat. You send one message, and the mode that you pick decides which agents reply. In **Auto** mode, Taskade sends each message to the agent that fits it best.
 
 {% hint style="info" %}
@@ -127,12 +129,51 @@ Put a lead research agent, a qualification agent, and an outreach agent in one t
 * **Do a test of each agent first.** Make sure that each agent works well alone before you add it to a team.
 * **Use clear team names.** "Customer Success Team" is better than "Team 1." Clear names help you and your teammates pick the correct team.
 
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+
+## Clone a ready app
+
+Clone a full app with its agents and automations from the Taskade App Factory. Then change it to fit your work.
+
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r)
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+* [Taskade App Factory](https://www.taskade.com/apps): browse more App Kits.
+
+## Frequently asked questions
+
+### Which plans include AI Teams?
+
+The Pro, Business, Max and Enterprise plans include AI Teams. Free and Starter workspaces can use single custom agents, but not AI Teams.
+
+### Do AI Teams use more AI credits than one agent?
+
+Each agent that replies uses AI credits. An **Everyone** turn, where every agent replies, uses more credits than an **Auto** turn, where one agent replies.
+
+### Can an AI Team run inside an automation?
+
+Yes. The **Ask an agent team** action sends a question to a team of agents, and the next steps can use the replies. Read [Advanced Automation Actions](../automation/advanced-actions.md) for the details.
+
+### Can a team include agents from another workspace?
+
+No. All agents in a team must be in the same workspace.
+
 ## Next Steps
 
 * [AI Agent Tools](agent-tools.md): let each agent take action.
 * [Agent Knowledge & Memory](agent-knowledge.md): give agents your business data.
 * [AI Agents Getting Started](ai-agents-getting-started.md): create single agents before you build teams.
 * [Automation Recipes](../automation/recipes.md): connect teams to automations.
+* [Multi-Agents](multi-agents.md): see how several agents work together in a project, a chat or an AI Team.
+* Help center: [AI Teams](https://help.taskade.com/en/articles/9586050-ai-teams), [AI Team Generator](https://help.taskade.com/en/articles/11761479-ai-team-generator) and [Ask Agent Team (Automation Action)](https://help.taskade.com/en/articles/11702371-ask-agent-team-automation-action).
+* [Taskade AI agents](https://www.taskade.com/ai/agents): see what AI agents and AI Teams can do.
 
 ---
 

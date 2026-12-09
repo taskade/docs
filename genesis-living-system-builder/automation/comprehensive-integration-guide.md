@@ -5,6 +5,8 @@ description: >-
 
 # Integration Overview
 
+Taskade integrations connect your workspace to other apps, such as Slack, Gmail and Google Sheets, through the triggers and actions of automations.
+
 **Connect Taskade to the tools that you use, and let your automations do the work between them.**
 
 {% hint style="success" %}
@@ -56,6 +58,8 @@ Premium integrations (for example Slack, Gmail, Google Sheets, HubSpot, and Sale
 
 For the full list and the setup details, read [Integration Options](integrations.md).
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-04-05-other-improvements-4.gif" alt="Search the trigger picker for RSS, pick New Item In RSS Feeds and add two feed URLs in the trigger settings"><figcaption><p>The New Item In RSS Feeds trigger starts a flow when one of your feeds posts something new. The screen can look different in the current app.</p></figcaption></figure>
+
 ## Files and Agent Knowledge
 
 You can also bring outside content into Taskade without an automation. Drop a file into a project, into the knowledge of an agent, or into **Media Files**. Taskade reads the text, and it can read the text in scans and images. Agent knowledge accepts every supported file format except images.
@@ -69,6 +73,8 @@ Common patterns:
 * Form submission → qualify → create CRM record → notify Slack
 * Support email or webhook → categorize → create ticket → assign owner
 * Schedule trigger → write report → send digest
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-20-workflows-connected.gif" alt="The Taskade automation editor: pick a trigger, then route each new project down a different branch."><figcaption><p>Route by Project Name sends each new project from the Project Created trigger down one of three branches.</p></figcaption></figure>
 
 For all the building blocks, read:
 
@@ -110,6 +116,42 @@ Keep it simple:
 * ✅ Test with real data
 * ✅ Add notifications for failed runs
 
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+
+## Clone a ready app
+
+Clone a full app with its agents and automations from the Taskade App Factory. Then connect your own accounts.
+
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+* [Taskade App Factory](https://www.taskade.com/apps): browse more App Kits.
+
+## Frequently asked questions
+
+### Which integrations work on the Free plan?
+
+The Free plan runs the built-in steps and the standard connectors, such as HTTP Request, RSS, Pushover and MCP Client. Premium integrations, such as Slack, Gmail, Google Sheets, HubSpot and Salesforce, need a paid plan.
+
+### Do some integrations need the Pro plan?
+
+Yes. Some newer integrations, such as Figma, Attio and Pipedrive, need Pro or a higher plan. The trigger and action pickers show a plan badge on a gated integration.
+
+### How many automation runs does the Free plan include?
+
+The Free plan includes 10 automation runs in each billing period. Paid plans include more runs. See [taskade.com/pricing](https://www.taskade.com/pricing) for the runs of each plan.
+
+### What can I use if my tool is not in the list?
+
+Use an HTTP request to call the API of the tool, or start an automation from a webhook. Incoming webhooks need Pro or a higher plan.
+
 ## Support and Resources
 
 Use these pages when you need help:
@@ -117,6 +159,10 @@ Use these pages when you need help:
 * Full integration list: [Integration Options](integrations.md)
 * Workflow basics: [Automation Getting Started](./)
 * Troubleshooting: [Living System Troubleshooting](../community-and-sharing/troubleshooting.md)
+* Build a flow from one sentence: [Workflow Generator](workflow-generator.md)
+* Branches, loops and agent steps: [Advanced Automation Actions](advanced-actions.md)
+* Help center: [Automations: The Execution Pillar](https://help.taskade.com/en/articles/8958467-automations-the-execution-pillar)
+* On taskade.com: [Taskade integrations](https://www.taskade.com/integrations) and [Taskade automations](https://www.taskade.com/automate)
 
 {% hint style="info" %}
 **Enterprise Integration Support**: For integration support on the Enterprise plan, contact sales.
