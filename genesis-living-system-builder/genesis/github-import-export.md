@@ -1,9 +1,11 @@
 ---
 description: >-
-  Import Taskade Genesis apps from GitHub repos, and export them back with a branch and a pull request. Keep each app in version control.
+  Taskade Genesis imports an app from a GitHub repo on every plan. Export to GitHub, as a new repo or as a pull request, needs Pro and above.
 ---
 
 # GitHub Import & Export
+
+This guide shows how to import a Taskade Genesis app from GitHub and export it as a new repo or a pull request. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 You can import Taskade Genesis apps from GitHub repositories. You can also send your apps back to GitHub on a new branch with a pull request. With this two-way sync, each Genesis app becomes a kit that you can move and keep in version control.
 
@@ -127,6 +129,45 @@ Each new export makes a new branch and a new pull request against the default br
 {% hint style="warning" %}
 **The pull request did not open automatically**: Look at the pending authorizations of your GitHub account. Make sure that the Taskade app has write access to the target repository.
 {% endhint %}
+
+***
+
+## Frequently asked questions
+
+### Which plan do I need to export an app to GitHub?
+
+Export to GitHub needs Pro or above, the same as the [`.tsk` download](https://www.taskade.com/learn/genesis/tsk-export). Import from GitHub works on every plan, within the app, agent and automation limits of your plan.
+
+### Can I import an app on the Free plan?
+
+Yes, within the Free limits of 1 agent and 3 apps in each workspace. On Free, Taskade stops the import of an app that holds automations, because automations in an import need a paid plan.
+
+### Does the export include my API keys or connected accounts?
+
+No. An export leaves out API tokens, app secrets and the credentials of connected accounts. After an import, connect your own accounts and turn on each automation that needs one.
+
+### Does an export change the default branch of my repo?
+
+No. Each export to an existing repo makes a new branch and opens a pull request against the default branch. You review and merge it in GitHub.
+
+To go back to an earlier design of the app inside Taskade, use [Version History](version-history.md). To publish the app after an import, read [Publish and Clone Your Apps](../community-and-sharing/publish-and-clone.md).
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+
+## Clone a ready app
+
+An App Kit is a ready Taskade Genesis app that you copy into your workspace and change by chat with Taskade EVE.
+
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r)
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni)
+
+Find more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
 
 ***
 

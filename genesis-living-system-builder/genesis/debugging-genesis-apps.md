@@ -1,9 +1,11 @@
 ---
 description: >-
-  Debug Taskade Genesis apps: classify failures, diagnose import, routing, schema, and namespace bugs, and prevent them with better prompts.
+  To debug a Taskade Genesis app, click Fix with AI first, then sort the bug by type, check imports, routes and data, and record the root cause.
 ---
 
 # Debugging Genesis Apps
+
+This guide explains how to fix a broken Taskade Genesis app, first with **Fix with AI** and then with a step-by-step debugging method. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 ---
 
@@ -243,6 +245,45 @@ If you find a bug in an app, do these steps:
 5. **Prevent** — Use the GPP rules in your next builds.
 
 Over time, your bug records become your own knowledge base. With them, you debug faster and write better prompts from the start.
+
+---
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+
+A prompt that names the data, the users and the result gives Taskade EVE a clear plan. Then add one part at a time, in the build order above. For the full loop from prompt to app, see [Getting Started with Taskade Genesis](./getting-started.md).
+
+## Clone a ready app
+
+An App Kit is a working Taskade Genesis app with its projects, AI agents and automations. Clone one to start from an app that works, then change it one part at a time.
+
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+
+Find more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### What does Fix with AI do in a Taskade Genesis app?
+
+**Fix with AI** asks Taskade EVE to try a targeted repair of the app error that the preview shows. A repair can need a second attempt. Test the same action again after each repair.
+
+### Which bugs occur most often in Taskade Genesis apps?
+
+The four most common types are import graph failures, routing registry drift, UI-to-API schema mismatch and namespace collisions. Start the Layer 2 checklist with these four types.
+
+### How do I undo a change that broke my app?
+
+Open **Version history** and click **Restore Version** on a version that works. A restore brings back the design and code of the app. Your project data stays as it is. See [Version History](./version-history.md).
+
+### What do I send to support when an app error continues?
+
+Copy the Error ID from the error card. Send it with the page, the button and the result that you expected. For more fixes, read [Troubleshooting Your App](https://help.taskade.com/en/articles/11972868-troubleshooting-your-app) in the help center.
 
 ---
 

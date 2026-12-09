@@ -1,10 +1,12 @@
 ---
 description: >-
-  Understand the three-pillar architecture that powers every Taskade workspace
-  and Taskade Genesis app: Memory, Intelligence, and Execution.
+  Workspace DNA is the structure of every Taskade workspace and Taskade Genesis
+  app: Memory (projects), Intelligence (AI agents) and Execution (automations).
 ---
 
 # Workspace DNA
+
+Workspace DNA is the structure of every Taskade workspace and Taskade Genesis app: Memory (projects), Intelligence (AI agents) and Execution (automations). Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 Each Taskade workspace runs on three pillars that work together in a cycle. When you know this structure, you can build better apps, smarter agents, and more reliable automations.
 
@@ -85,6 +87,8 @@ When you describe an app to Taskade Genesis, it makes all three pillars at the s
 - **Automation workflows** that connect your tools (Execution)
 
 The app runs on your workspace, not on a separate backend. As a result, each Taskade Genesis app uses the same knowledge, agents, and automations as the rest of your workspace.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-08-client-portal-dashboard.gif" alt="Client portal app on a phone beside its workspace with Invoices, Messages and Client Projects, an assistant agent and automations"><figcaption><p>A client portal built with Taskade Genesis keeps its data in projects and runs its own agent and automations (sample data). The screen can look different in the current app.</p></figcaption></figure>
 
 {% hint style="info" %}
 **The more you build, the more your workspace knows.** Each project, agent, and automation adds to your Workspace DNA. Future apps can then do more.
@@ -194,12 +198,46 @@ A project can work as a database with custom fields. Custom fields turn a simple
 **Example:** Track sales leads with these fields: Status (Select: New / Contacted / Won / Lost), Deal Amount (Number: currency), Close Date (Date), and Priority (Select: High / Medium / Low). Send automatic follow-ups when Status changes.
 {% endhint %}
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work. Each prompt asks for all three pillars: data, an AI agent and an automation.
+
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+
+## Clone a ready app
+
+Clone an App Kit into your workspace, then change it by chat.
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq)
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r)
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps). To learn how a clone works, read [Publish & Clone](../community-and-sharing/publish-and-clone.md).
+
+## Frequently asked questions
+
+### What is Workspace DNA in Taskade?
+
+Workspace DNA is the structure that every Taskade workspace runs on. Projects hold the data (Memory), AI agents think about it (Intelligence), and automations act on it (Execution).
+
+### Can Taskade AI agents learn from my own data?
+
+Yes. A custom AI agent answers from the knowledge that you add to it: documents, links, projects and media. A Free workspace can add one knowledge source to each agent, and each paid plan holds up to 50. Read [Agent Knowledge & Memory](../ai-features/agent-knowledge.md).
+
+### Does Workspace DNA need any setup?
+
+No. Taskade builds the DNA Map from the projects, AI agents and automations that you already have. Each new project, agent or automation adds to your Workspace DNA.
+
 ## Next Steps
 
 - **Build your first app:** [Your First Living System in 5 Minutes](getting-started.md)
 - **Add AI agents:** [AI Agents Getting Started](../ai-features/ai-agents-getting-started.md)
 - **Build automations:** [Automations Overview](../automation/README.md)
 - **Browse examples:** [Living System Examples & Templates](examples-and-templates.md)
+- **Read the help center guide:** [How Taskade Genesis Works: Workspace DNA](https://help.taskade.com/en/articles/12578949-how-taskade-genesis-works-workspace-dna)
+- **Build from one prompt:** [Create an app with Taskade Genesis](https://www.taskade.com/create)
 
 ---
 

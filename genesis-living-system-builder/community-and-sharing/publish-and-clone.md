@@ -1,9 +1,11 @@
 ---
 description: >-
-  Publish, clone, and sell Taskade Genesis apps with live URLs, password protection, custom domains, SEO, white-label branding, and paid copies.
+  Taskade Genesis publishes your app at a live link. This guide shows who can open it, how others clone or buy it, and how to add a custom domain.
 ---
 
 # Publish and Clone Your Apps
+
+This guide shows how to publish a Taskade Genesis app, choose who can open it, and let other people clone or buy it. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 ---
 
@@ -169,6 +171,18 @@ After you publish an app that you built, the dialog that says your app is live c
 | **Analytics data** | No | Your copy starts with new metrics |
 | **Passwords** | No | Set your own password |
 
+### Clone a ready app
+
+These App Kits are free to clone. Each one is a ready Taskade Genesis app that you can change by chat with Taskade EVE after you clone it.
+
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+
+Find more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/app-kit-layout-sidepanel-horizontal-16-9-2026-04-10.gif" alt="Recipe Planner Studio App Kit page with the live app, a Workspace panel of projects, agents and automations, and a Clone App Kit button"><figcaption><p>An App Kit page shows the app and every project, agent and automation that comes with it before you clone it.</p></figcaption></figure>
+
 ---
 
 ## Prefilled Taskade Genesis Links
@@ -186,6 +200,14 @@ The link opens Taskade Genesis with the description in the prompt box. The recip
 {% hint style="info" %}
 A specific description gives better results. "Create a restaurant reservation system with table availability, guest preferences, and confirmation emails" works much better than "Build a booking app." A very long description can go over the URL length limit of a browser.
 {% endhint %}
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
 
 ---
 
@@ -336,6 +358,8 @@ White-label settings apply to the published app only. Workspace members still se
 
 App sign-in uses OpenID Connect (OIDC), with Taskade as the identity provider. It is available on every plan. Turn it on so that visitors must have an account before they use the app. Read [GenesisAuth](genesis-auth.md).
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-13-app-users-signin-lite.gif" alt="App sign-in screen on a phone where a visitor creates an account, and the App Users list in the app settings"><figcaption><p>Visitors can create an account in your app, and each one shows in the App Users list (sample data). The screen can look different in the current app.</p></figcaption></figure>
+
 Sign-in confirms who a visitor is. It does not hide other people's records by itself. To give each user only their own rows, turn on **Private entries** under **Publish → More options**. **Private entries** (private per-user data) is off by default. Read [Add Login & Roles](../run-your-business/add-login-and-roles.md#give-each-user-only-their-own-rows).
 
 For your own team, workspace SSO/SAML is available on Business and up. Read [Account Management](../../account-management/README.md).
@@ -372,6 +396,28 @@ These rules apply to each method:
 * **Custom domain**: Pro and up. An embed does not use a custom domain.
 * **Password**: Optional, on Pro and up.
 * **Analytics**: Business and up.
+
+---
+
+## Frequently asked questions
+
+### Which plan do I need to publish a Taskade Genesis app?
+
+You can publish an app on every plan, Free included, and App User sign-in also works on every plan. A password and a custom domain need Pro and up. App Analytics, SEO settings and custom colors need Business and up: compare plans on [taskade.com/pricing](https://www.taskade.com/pricing).
+
+### How do I stop people from cloning my app?
+
+Open **Publish** > **Let others clone** and pick **Off**. Off stops new clones. A copy that someone cloned before stays in their workspace.
+
+### Do visitors of my app use my AI credits?
+
+Page visits and form submissions on a published app use no AI credits. An AI agent chat or an AI automation step that a visitor starts uses the credits of the workspace that owns the app.
+
+### Does a clone copy my connected accounts and secrets?
+
+No. Taskade copies the automation steps, but connected accounts and secrets stay with the creator. The person who clones the app connects their own accounts.
+
+To move an app to another workspace without a public listing, read [GitHub Import & Export](../genesis/github-import-export.md). For the same steps in the help center, read [Publish and Clone Your Apps](https://help.taskade.com/en/articles/12165353-publish-and-clone-your-apps) and [Builder Community & App Kits](https://help.taskade.com/en/articles/13930561-builder-community-app-kits).
 
 ---
 

@@ -1,10 +1,14 @@
 ---
 description: >-
-  Build a client or member portal with no code. Each client signs in, and with
-  Private entries on, sees only their own records.
+  Build a client portal with Taskade Genesis and no code: each client signs in,
+  and with Private entries on, sees only their own records.
 ---
 
 # Build a client or member portal in 10 minutes
+
+This guide shows how to build a client portal with Taskade Genesis, where each client signs in and sees only their own records.
+
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 **You describe the portal that you want, and Taskade Genesis builds it. Each client signs in. When you turn on Private entries, each client sees only their own records: their projects, their files, and their status.**
 
@@ -84,6 +88,9 @@ Always test the isolation before you go live. Sign in as a test client, and make
 A portal at `portal.yourbrand.com` looks like your own software, not a generic link. When you connect your domain, clients sign in and work under your brand. They do not see Taskade in the URL.
 
 To connect a subdomain such as `portal.yourbrand.com` (Pro and up), follow [Custom Domains & Branding](../space-apps-guide/custom-domains.md). The same page shows how to add your logo and colors (custom colors need Business and up) and how to turn on automatic HTTPS.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/custom-open-graph-split-horizontal-16-9-2026-04-10.gif" alt="App Branding settings for a client portal: page title, description, Open Graph image, and the Google and Facebook link previews"><figcaption><p>Set the title, description and social preview image of your app in the Branding settings. The screen can look different in the current app.</p></figcaption></figure>
+
 {% endstep %}
 
 {% step %}
@@ -101,6 +108,38 @@ The client gets a link, sets a password, and goes directly to their own dashboar
 
 ***
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+
+## Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps). Then follow steps 2 to 5 above to add sign-in, **Private entries** and your domain.
+
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+
+## Frequently asked questions
+
+### Does a client portal need a paid plan?
+
+No. App User sign-in and **Private entries** work on every plan, Free included. A custom domain such as `portal.yourbrand.com` needs Pro or above, and custom colors need Business or above.
+
+### Do my clients need a Taskade account?
+
+No. Each client signs in with an app account that you add on the **App Users** tab. A Taskade workspace account does not open an app account.
+
+### Do client visits use my AI credits?
+
+Page visits and form submissions on a published portal use no AI credits. An AI agent chat that a client starts uses the AI credits of the workspace that owns the portal.
+
+***
+
 ## Next steps
 
 * [Add login & roles](./add-login-and-roles.md) — add sign-in and decide who can see and do what.
@@ -108,6 +147,8 @@ The client gets a link, sets a password, and goes directly to their own dashboar
 * [GenesisAuth](../community-and-sharing/genesis-auth.md) — manage clients on the App Users tab.
 * [Custom Domains & Branding](../space-apps-guide/custom-domains.md) — put the portal at `portal.yourbrand.com`.
 * [Getting Started with Taskade Genesis](../genesis/getting-started.md) — how a description becomes a working app.
+* [Taskade Genesis FAQ](../community-and-sharing/faq.md) — answers on publishing, sign-in, data and plans.
+* [Publish and Clone Your Apps](https://help.taskade.com/en/articles/12165353-publish-and-clone-your-apps) — the publish and sign-in settings on the help center.
 
 ---
 

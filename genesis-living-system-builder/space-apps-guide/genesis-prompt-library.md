@@ -1,11 +1,21 @@
 ---
 description: >-
-  Copy Taskade Genesis prompts for each business function: CRM, operations, sales, scheduling. Get tips on style and prompt structure for better apps.
+  The Taskade Genesis prompt library has tested app prompts for CRM, operations, sales and scheduling, plus tips on prompt structure and style.
 ---
 
 # Intelligent Prompt Library
 
+The Taskade Genesis prompt library gives tested prompts, sorted by business function, that turn one description into a working app. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 Use these tested Taskade Genesis prompts, sorted by business function. Copy a prompt, paste it and change it. You can build your app in minutes.
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
 
 ## The Complete Guide to Writing Effective Genesis Prompts
 
@@ -82,6 +92,8 @@ Tell Genesis which tools you use. Then it can connect them:
 * **"Connect to WhatsApp Business for client communication. Integrate with our existing project database for customer records."**
 * **"Pull inventory data from Google Sheets, connect to our accounting project for cost tracking, and send low-stock alerts to our Slack channel."**
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/airtable-integration-content-calendar.gif" alt="Content calendar app with a pipeline dashboard, plus its project, assistant agent and Airtable sync automation"><figcaption><p>A content calendar app made with Taskade Genesis can pull records from Airtable and sort them with AI. The screen can look different in the current app.</p></figcaption></figure>
+
 ### 6. Define the Communication Tone
 
 Make your app sound like your business. Tell Genesis which tone to use:
@@ -113,6 +125,8 @@ You can always change your app. Improve it with short follow-up requests:
 * **"The form works great—can you add file upload after the description and make the submit button bigger?"**
 * **"Love the dashboard, but can you move the notifications to the top right and make the charts more colorful?"**
 * **"The booking system is perfect, but can you add a text reminder 24 hours before appointments and let customers reschedule themselves?"**
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-02-08-click-to-edit-apps-visually.gif" alt="App preview where the hero heading is selected and a prompt adds a gradient animation to only that heading"><figcaption><p>Select one part of your app and describe the change, and only that part updates. The screen can look different in the current app.</p></figcaption></figure>
 
 ### 10. Reference Similar Apps
 
@@ -474,6 +488,30 @@ Copy these full prompts to get an app fast:
 "Create conference registration system showing agenda, speaker bios, and ticket options. Handle payments, dietary restrictions, and accessibility needs. Send confirmation emails with QR codes, reminder emails with parking info, and post-event surveys. Manage waitlists with automatic notifications when spots open. Generate attendee reports for organizers."
 ```
 
+## Clone a ready app
+
+Clone an App Kit, then change it with a short follow-up prompt.
+
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni)
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Is there a starter prompt for a QA checklist for a feature release?
+
+Yes. Use the **Quality Assurance Tracker** prompt under [Project Management](#project-management). It builds a QA system for test cases, bug reports, feature approvals and release readiness. Add the items of your own checklist to the prompt.
+
+### Can Taskade build projects, AI agents and automations from one prompt?
+
+Yes. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The data of the app lives in projects in your workspace. Read [Workspace DNA](../genesis/workspace-dna.md).
+
+### How do I change an app after the first prompt?
+
+Send a short follow-up request in the chat, or select one part of the preview and describe the change. To go back to an earlier design, use [Version History](../genesis/version-history.md).
+
 ***
 
 **🚀 Pro Tips:**
@@ -485,6 +523,8 @@ Copy these full prompts to get an app fast:
 * **Test First:** Start simple. Then add more from the results.
 
 **Do you need help to change these prompts?** Read the [Genesis Getting Started Guide](../genesis/getting-started.md) for detailed instructions.
+
+**More prompt help:** Read the [Prompt Guide](../genesis/prompt-guide.md) and the help center article [Prompt Library for Taskade Genesis Apps](https://help.taskade.com/en/articles/12344701-prompt-library-for-taskade-genesis-apps). To start a new app, open [taskade.com/create](https://www.taskade.com/create).
 
 ---
 

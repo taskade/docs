@@ -1,9 +1,11 @@
 ---
 description: >-
-  Copy tested Taskade Genesis prompts to build CRM dashboards, booking systems, forms and landing pages in minutes. Clone live apps to start fast.
+  This page lists Taskade Genesis examples and templates: tested prompts for CRMs, booking, forms and landing pages, plus live apps to try or clone.
 ---
 
 # Examples & Templates
+
+This page lists Taskade Genesis app examples and templates: tested prompts and live apps for CRMs, booking, finance, events and more. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 **Copy these tested prompts and build business apps that work, in minutes.**
 
@@ -12,6 +14,16 @@ Each example gives the exact prompt and tells what the app does.
 {% hint style="success" %}
 **Do you want more examples?** Find kits by category at [**taskade.com/apps/categories**](https://www.taskade.com/apps/categories), or clone an app from [**taskade.com/apps**](https://www.taskade.com/apps).
 {% endhint %}
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+
+For more prompts, read the [Prompt Guide](prompt-guide.md) and the [App Starter Prompts](https://help.taskade.com/en/articles/12037677-app-starter-prompts) article in the help center.
 
 ## Taskade Genesis App Gallery
 
@@ -97,6 +109,18 @@ Try these live apps. Each one was built with Taskade Genesis, and we tested each
 {% hint style="success" %}
 **These are only a sample**, from CRM dashboards to games that you can play. Each app came from one prompt in Taskade Genesis. [**Browse all categories →**](https://www.taskade.com/apps/categories)
 {% endhint %}
+
+### Clone a ready app
+
+An App Kit is a ready Taskade Genesis app that you copy into your workspace and change by chat with Taskade EVE. These kits are free to clone:
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq)
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79)
+
+Find more App Kits in the [Taskade App Factory](https://www.taskade.com/apps). To learn what a clone copies, read [Publish and Clone Your Apps](../community-and-sharing/publish-and-clone.md#clone-and-remix-apps).
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/app-kit-layout-sidepanel-horizontal-16-9-2026-04-10.gif" alt="Recipe Planner Studio App Kit page with the live app, a Workspace panel of projects, agents and automations, and a Clone App Kit button"><figcaption><p>An App Kit page shows the app and every project, agent and automation that comes with it before you clone it.</p></figcaption></figure>
 
 ### **📚 Template Gallery**
 
@@ -320,6 +344,28 @@ I want to [HOW YOU'LL USE THE DATA] so I can [BUSINESS OUTCOME].
 
 ❌ **Missing Context:** "Track inventory"\
 ✅ **Perfect:** "Track inventory for a clothing store with seasonal items and automatic supplier reordering"
+
+***
+
+## Frequently asked questions
+
+### Can Taskade Genesis build an app for event management?
+
+Yes. The Event Management Portal on this page tracks registrations, prep workflows and confirmations, and the Event Registration form collects attendee details. For more event apps, read [Events & Hospitality Apps](https://help.taskade.com/en/articles/13930143-events-hospitality-apps-taskade-genesis-templates) in the help center.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-30-availability-heatmap-scheduler.gif" alt="Availability scheduler app on a phone with a Create New Event form, beside its Events Registry project"><figcaption><p>A scheduling app made with Taskade Genesis saves each new event to a project and comes with a scheduling agent. The screen can look different in the current app.</p></figcaption></figure>
+
+### Can I clone the apps on this page?
+
+You can clone an app when its creator turned on **Let others clone**. A kit with a **PRO** badge needs a paid plan to clone. The **Try It** links open the live app.
+
+### Do these prompts work on the Free plan?
+
+Yes. Taskade Genesis works on every plan, and Free holds 3 apps in each workspace. Automations run on every plan, with 10 runs in each billing period on Free, and premium integrations need a paid plan.
+
+### How do I change an app after Taskade Genesis builds it?
+
+Ask Taskade EVE for the change in chat, or click a part of the live preview and describe the edit. If a change goes wrong, restore an earlier version from [Version History](version-history.md).
 
 ***
 

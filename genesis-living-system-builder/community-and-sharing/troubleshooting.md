@@ -5,6 +5,10 @@ description: >-
 
 # Troubleshooting Your Genesis App
 
+To fix a Taskade Genesis app, add business details to your prompt, ask for one change at a time, or restore a working version.
+
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 Your first app does not have to be perfect. Taskade Genesis builds from what you tell it. If the result is not correct, give it more details about your business. Each new detail makes the next version better.
 
 ## Why Things Go Sideways
@@ -212,6 +216,23 @@ Sometimes a new build is faster than more fixes. Start again in these cases:
 
 **A new start is not a failure.** You use what you learned to build a better app.
 
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+These prompts name the data, the timing and the result, as the formula above asks.
+
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
+
+### Clone a ready app
+
+If a new build is not what you want, clone a working app from the [Taskade App Factory](https://www.taskade.com/apps). Then change it by chat.
+
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni)
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
+
 ## Common Error Messages
 
 ### "Context Limit Exceeded"
@@ -263,6 +284,8 @@ Sometimes a new build is faster than more fixes. Start again in these cases:
 3. **Connect the service by hand** first, and test the connection.
 4. **Make the integration simpler**, then add steps one at a time.
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/workspace-dna-integrations.gif" alt="The Integrations tab of an app workspace, then the Connect Apps and Automations dialog with categories and use cases for each app"><figcaption><p>Open Integrations in your app workspace to connect an app and see what you can automate with it (sample data). The screen can look different in the current app.</p></figcaption></figure>
+
 ### A Button That Runs an Automation Says Wait
 
 A button or form in your app can start an automation. Two messages tell you that the automation works and only needs time:
@@ -298,6 +321,8 @@ See [Version History](../genesis/version-history.md).
 
 "What integrations would be most useful for a restaurant feedback app?"
 ```
+
+For more fixes, read [Debugging Genesis Apps](../genesis/debugging-genesis-apps.md) and [A Maker's Guide to AI Prompts](../genesis/prompt-guide.md). On the help center, read [Troubleshooting Your App](https://help.taskade.com/en/articles/11972868-troubleshooting-your-app).
 
 ### Contact Support
 
@@ -336,6 +361,20 @@ If your app does not work as you expect, answer these questions:
 - [ ] **Do I ask for too many changes at the same time?** (Make one change at a time)
 
 **Remember:** Each attempt that misses the mark teaches Taskade Genesis more about your business. Use what you learn in your next prompt.
+
+## Frequently asked questions
+
+### Does fixing my app use AI credits?
+
+Yes. Each change that Taskade Genesis makes in the builder uses AI credits. Page visits and form submissions on the published app use no AI credits.
+
+### Why does my published app not show my latest fix?
+
+On a new app, Taskade saves each change as a draft. If the publish status says **Changes not live yet**, click **Update** to make the fix live.
+
+### Why can each signed-in user see every record?
+
+Sign-in confirms who a visitor is, but it does not hide the records of other people. Turn on **Private entries** in the **Publish** menu, and pick the owner field of each private project. Then test with a second account. The steps are in [Give each user only their own rows](../run-your-business/add-login-and-roles.md#give-each-user-only-their-own-rows).
 
 ---
 

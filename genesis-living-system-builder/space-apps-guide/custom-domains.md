@@ -1,8 +1,10 @@
 ---
-description: Connect your own branded domain to a published Taskade Genesis app — set up DNS, enable SSL, and go live on your own URL in minutes.
+description: Connect a custom domain to a published Taskade Genesis app on Pro and up. Add a CNAME and an SSL record, and Taskade turns on HTTPS for you.
 ---
 
 # Put Your App on Your Own Domain
+
+A custom domain puts a published Taskade Genesis app at your own web address, such as `app.yourcompany.com`, in place of a `taskade.app` link. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 **Put a published Taskade Genesis app on your own domain. Add a CNAME record at your DNS provider, and add the SSL record that Taskade shows you. Taskade then turns on SSL automatically. Your customers see your brand, not the Taskade brand.**
 
@@ -279,6 +281,8 @@ When your app is on a custom domain, add your brand to it.
 * Add custom CSS for more styles.
 * Add error pages with your brand.
 * Use the same fonts as your website.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-14-custom-open-graph-settings-lite.gif" alt="App Settings for a client portal: the General tab, then the Branding tab with page title, description and Google and Facebook previews"><figcaption><p>Set the title, description and social preview image of your app in the Branding settings. The screen can look different in the current app.</p></figcaption></figure>
 
 ### Content Customization
 
@@ -587,12 +591,52 @@ People often use custom domains for these purposes:
 
 ***
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work. Publish the app, then connect your domain in **Launch > Domains**.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+
+## Clone a ready app
+
+Clone an App Kit, publish your copy, and put it on your own domain.
+
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Which Taskade plans include custom domains?
+
+Custom domains work on Pro (up to 10 for each workspace) and on Business and up (unlimited). Buying a domain inside Taskade needs a paid plan, and a bought domain does not count toward the limit. See [taskade.com/pricing](https://www.taskade.com/pricing).
+
+### What DNS record does a Taskade custom domain need?
+
+A custom domain needs a CNAME record that points your subdomain to `external.taskade.com`, plus the SSL Validation record that the **Domains** panel shows. A domain that you buy inside Taskade needs no record.
+
+### How long does a custom domain take to go live?
+
+The verification usually takes a few minutes, but DNS can take up to 48 hours. Taskade emails the workspace when the domain is live.
+
+### Do app users sign in on my custom domain?
+
+Yes. GenesisAuth sign-in works on apps at your own web address, with no more settings. Read [Add Login & Roles](../run-your-business/add-login-and-roles.md).
+
+***
+
 ### Support Resources
 
 * [**Custom Domain Setup Guide**](https://www.taskade.com/learn/genesis/custom-domains): step-by-step instructions
 * [**DNS Configuration Examples**](https://www.taskade.com/learn/genesis/custom-domains): guides for each registrar
 * [**Branding Best Practices**](https://www.taskade.com/learn/genesis/publishing): tips for a professional app
 * [**Troubleshooting Guide**](https://www.taskade.com/learn/genesis/custom-domains): common problems and solutions
+* [**CNAME / Custom Domain**](https://help.taskade.com/en/articles/10443706-cname-custom-domain): the help center guide
+* [**Publish & Clone**](../community-and-sharing/publish-and-clone.md): publish the app before you connect a domain
+* [**Go-Live Checklist**](../run-your-business/go-live-checklist.md): the checks to do before launch
 
 ***
 

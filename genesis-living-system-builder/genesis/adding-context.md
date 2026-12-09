@@ -5,6 +5,10 @@ description: >-
 
 # Adding Genesis Context
 
+Adding context means that you attach files, such as brand guides, spreadsheets and screenshots, so that Taskade Genesis builds an app that fits your business.
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 ---
 
 ## Overview
@@ -113,6 +117,25 @@ Context files teach Taskade Genesis about your business. Uploads from your users
 
 These files arrive with the submission. They go to the same Media tab as your context files. A **Turn a file into text** step in an automation can then read the words, also from a scan or a phone photo. Each file that a person sends through a published app can be up to 10 MB.
 
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
+
+To add context, attach your files to the prompt before you send it. New to Taskade Genesis? Read [Getting Started](getting-started.md).
+
+### Clone a ready app
+
+To see how an app uses its data, clone a free App Kit. Then attach your own files and ask for the changes:
+
+* [Inventory Management Dashboard](https://www.taskade.com/apps/all/inventory-management-dashboard-94o8cjl33yz7z8ke)
+* [Team Capacity Planner](https://www.taskade.com/apps/all/team-capacity-planner-qttq6maivthotsm4)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
 ---
 
 ## Context Best Practices
@@ -152,6 +175,22 @@ Each file that you upload becomes part of the memory of your workspace:
 | [Advanced Features](../space-apps-guide/advanced-features.md) | Use your brand context to change the look of an app |
 | [Agent Knowledge & Memory](../ai-features/agent-knowledge.md) | Train AI agents on your uploaded files |
 | [Projects & Databases](../workspaces/projects-databases.md) | How uploaded data becomes structured databases |
+
+The help center has the same steps: [Add Context to Taskade Genesis Apps](https://help.taskade.com/en/articles/12269139-add-context-to-taskade-genesis-apps).
+
+## Frequently asked questions
+
+### Can I upload context files on the Free plan?
+
+Yes, but only images. PDFs, documents, spreadsheets and other files that are not images need a paid plan, and the largest file size grows with the plan. Compare plans at [taskade.com/pricing](https://www.taskade.com/pricing).
+
+### Where do my context files go?
+
+Taskade adds each uploaded file to the Media tab of your workspace. The file becomes part of your Workspace DNA, so future builds and AI agents can use it. Read [Workspace DNA](workspace-dna.md).
+
+### Can I add context after Taskade Genesis builds the app?
+
+Yes. Open the app, drag the files into the chat with Taskade EVE, and describe the change that you want.
 
 ---
 

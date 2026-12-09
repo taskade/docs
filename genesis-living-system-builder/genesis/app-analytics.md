@@ -5,6 +5,10 @@ description: >-
 
 # App Analytics
 
+App Analytics is the built-in visitor dashboard of a published Taskade Genesis app, on Business plans and up.
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 ---
 
 ## Overview
@@ -131,6 +135,43 @@ The data updates in real time.
 
 ---
 
+## Frequently asked questions
+
+### Which plans include App Analytics?
+
+App Analytics is on the Business, Max and Enterprise plans. On Free, Starter and Pro, the Analytics tab shows sample data and an upgrade prompt. Compare plans at [taskade.com/pricing](https://www.taskade.com/pricing).
+
+### Do I need to add a tracking script?
+
+No. App Analytics is built into Taskade Genesis, so you add no tracking code or tags to your app.
+
+### Do visits to my app use AI credits?
+
+Page visits and form submissions on a published app use no AI credits. An AI agent chat or AI automation step that a visitor starts uses the AI credits of the workspace that owns the app. Read [Credits & Billing](../../account-management/credits-and-billing.md).
+
+---
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+
+New to Taskade Genesis? Read [Getting Started](getting-started.md).
+
+## Clone a ready app
+
+Clone a free App Kit and publish it. On Business and up, App Analytics then shows who visits it:
+
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r)
+* [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+---
+
 ## What's Next
 
 | Guide | What You Learn |
@@ -139,6 +180,8 @@ The data updates in real time.
 | [A Maker's Guide to AI Prompts](./prompt-guide.md) | Use analytics results to write better prompts for changes |
 | [Custom AI Agents](../ai-features/ai-agents-getting-started.md) | Add AI agents that keep users interested |
 | [Automations](../automation/README.md) | Start automatic actions from what visitors do |
+
+The help center has the same steps: [App Analytics](https://help.taskade.com/en/articles/13177345-app-analytics).
 
 ---
 

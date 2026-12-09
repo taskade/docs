@@ -6,6 +6,8 @@ keywords: ops dashboard, internal tool, CRM, pipeline, no-code
 
 # Build an internal ops dashboard your team runs on
 
+This guide shows how to build an internal ops dashboard with Taskade Genesis: live project data, sign-in for your team and a daily digest. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 You do not need a developer to give your team one place to run the day. Describe the board, pipeline, or tracker that you want. Taskade Genesis builds it on top of the live data in your workspace. Your team signs in with their own app accounts and sees the same current data as you. Each morning, they get a summary in Slack or by email. Nobody keeps a separate spreadsheet.
 
 This guide is the **internal** version of a client portal. The people who sign in are your own crew, dispatchers, project managers, or coordinators. They are not your customers.
@@ -37,6 +39,9 @@ Start with one workflow that you run today on a whiteboard or in a spreadsheet. 
 The board that Taskade Genesis builds is not a static mockup. A real project database holds the data, and it is your **system of record**. Each job, lead, or shipment is a live record. Your team reads and updates it in real time. The same data goes to your dashboards, agents, and automations.
 
 As a result, you have no separate spreadsheet to keep in sync. When a manager moves a job to "Inspection", the dashboard counts change at once for everyone. To learn how projects work as live databases, read [Projects & Databases](../workspaces/projects-databases.md). That page explains fields, views, relationships, and permissions.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-08-crm-for-sales-teams.gif" alt="CRM app dashboard on a phone and desktop, then the activity log table, a sales coach agent and deal automations"><figcaption><p>A CRM built with Taskade Genesis keeps deals and contacts in projects, with an agent and automations that work on them (sample data). The screen can look different in the current app.</p></figcaption></figure>
+
 {% endstep %}
 
 {% step %}
@@ -73,6 +78,38 @@ To bring in numbers from outside Taskade, add an action such as **Send HTTP Requ
 
 Both models use the same Taskade Genesis app and the same sign-in. Choose who can sign up and what each person sees.
 {% endhint %}
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
+
+## Clone a ready app
+
+An App Kit is a working Taskade Genesis app with its projects, AI agents and automations. Clone one, then change the stages and the fields to fit your team.
+
+* [Team Capacity Planner](https://www.taskade.com/apps/all/team-capacity-planner-qttq6maivthotsm4)
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r)
+* [Inventory Management Dashboard](https://www.taskade.com/apps/all/inventory-management-dashboard-94o8cjl33yz7z8ke)
+
+Find more App Kits in the [Taskade App Factory](https://www.taskade.com/apps). For more ideas, read [Business and Operations Apps](https://help.taskade.com/en/articles/13930136-business-operations-apps-taskade-genesis-templates) in the help center.
+
+## Frequently asked questions
+
+### Which plan do I need for an internal ops dashboard?
+
+You can build the dashboard and add team sign-in on every plan, Free included. The Free plan includes 3 [Taskade Genesis](../genesis/README.md) apps per workspace, and paid plans have no app limit. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
+
+### How many automation runs does a daily digest use?
+
+A daily digest uses one automation run each day. Automations run on every plan, and the Free plan includes 10 automation runs per billing period. Read more on [taskade.com/automate](https://www.taskade.com/automate).
+
+### What if a change breaks the dashboard?
+
+Open **Version history** and restore a version that works. A restore brings back the design and code of the app. Your project data stays as it is. See [Version History](../genesis/version-history.md).
 
 ## Next steps
 
