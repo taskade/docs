@@ -1,9 +1,11 @@
 ---
 description: >-
-  Organize everything in Taskade workspaces — projects, tasks, members, and billing — the structured-data foundation that powers apps, agents, and automations.
+  A Taskade workspace holds your projects, apps, AI agents, automations and members. Create a workspace, give each member a role and manage apps, SSO and plans.
 ---
 
 # Workspaces: Living DNA Control
+
+A Taskade workspace is the top-level container for your projects, apps, AI agents, automations and members. This page shows how to create and manage one. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 Workspaces are the containers that organize your teams, projects, and resources in Taskade. Each workspace creates an isolated collaborative environment with dedicated members, customizable settings, granular permission controls, and advanced enterprise capabilities. To see how workspaces fit alongside the full set of [Taskade features](https://www.taskade.com/features), explore the complete product overview.
 
@@ -41,7 +43,7 @@ Workspaces are the containers that organize your teams, projects, and resources 
    * Set initial roles and permissions
    * Create welcome message for new members
 4. **Workspace Structure**
-   * Plan folder organization for different teams/projects
+   * Plan app organization for different teams/projects
    * Set up initial project templates
    * Configure workspace-wide settings
 
@@ -58,7 +60,11 @@ The plan on a workspace sets how many members it includes:
 | **Max** (larger teams) | Unlimited | SSO/SAML, more AI credits |
 | **Enterprise** (large organizations) | Unlimited | SCIM provisioning, SSO/SAML |
 
-## Workspaces vs. Team Folders (Formerly Teams)
+## Workspaces vs. Apps (Formerly Team Folders)
+
+{% hint style="info" %}
+Taskade replaced team folders with apps. Each app has its own members, access level, projects, AI agents and automations. In the diagrams on this page, each 📁 entry is an app. To make one, click **➕ New app** in the sidebar.
+{% endhint %}
 
 ### Understanding the Hierarchy
 
@@ -82,14 +88,14 @@ Organization Level
 
 ### Key Differences
 
-| Aspect          | Workspace                          | Team Folder (Team)                     |
+| Aspect          | Workspace                          | App (formerly Team Folder)             |
 | --------------- | ---------------------------------- | -------------------------------------- |
 | **Purpose**     | Top-level organizational container | Specialized sub-group within workspace |
 | **Creation**    | Main organizational unit           | Sub-unit for focused collaboration     |
-| **Members**     | Separate member list per workspace | Separate member list per folder        |
+| **Members**     | Separate member list per workspace | Separate member list per app           |
 | **Permissions** | Independent access control         | Independent access control             |
-| **Templates**   | Workspace-wide templates           | Folder-specific templates              |
-| **AI Agents**   | Workspace-shared agents            | Folder-specific agents                 |
+| **Templates**   | Workspace-wide templates           | App-specific templates                 |
+| **AI Agents**   | Workspace-shared agents            | App-specific agents                    |
 | **Billing**     | Associated with subscription       | Covered under workspace plan           |
 | **Deletion**    | Cannot delete if it has Home space | Can be deleted individually            |
 
@@ -102,12 +108,12 @@ Organization Level
 * **Full Administrative Control**: Separate admins and billing managers
 * **Distinct Branding**: Different visual identity and settings
 
-#### Choose Team Folders When You Need:
+#### Choose Apps When You Need:
 
 * **Client Separation**: Keep client work isolated within shared workspace
 * **Team Organization**: Group related projects without separate billing
 * **Flexible Collaboration**: Mix internal and external teams
-* **Cost Efficiency**: Share premium features across all folders
+* **Cost Efficiency**: Share premium features across all apps
 
 ### Practical Examples
 
@@ -153,27 +159,27 @@ Organization Level
 
 #### Workspace-Level Permissions
 
-* **Owner**: Full control over workspace, billing, and all folders
-* **Admin**: Manage workspace settings and all folder permissions
+* **Owner**: Full control over workspace, billing, and all apps
+* **Admin**: Manage workspace settings and all app permissions
 * **Editor**: Edit content across workspace (subject to folder permissions)
 * **Checker**: Complete assigned tasks and comment, without editing content (paid plans)
 * **Viewer**: Read access to workspace content, plus comments
 
-#### Folder-Level Permissions
+#### App-Level Permissions
 
-* **Independent Control**: Each folder can have its own permission settings
-* **Granular Access**: Invite external collaborators to specific folders only
+* **Independent Control**: Each app can have its own permission settings
+* **Granular Access**: Invite external collaborators to specific apps only
 * **Client Isolation**: Keep client work separate from internal operations
-* **Team Autonomy**: Allow team leads to manage their own folder permissions
+* **Team Autonomy**: Allow team leads to manage their own app permissions
 
 ### Best Practices
 
 #### Workspace Organization
 
 * **Business Units**: Use separate workspaces for different business units
-* **Client Work**: Use folders to separate client projects within shared workspaces
+* **Client Work**: Use apps to separate client projects within shared workspaces
 * **Security Boundaries**: Use workspaces for strict security separation requirements
-* **Cost Optimization**: Use folders to maximize value from workspace subscriptions
+* **Cost Optimization**: Use apps to maximize value from workspace subscriptions
 
 #### Permission Management
 
@@ -184,12 +190,12 @@ Organization Level
 
 #### Migration Strategies
 
-* **Start Simple**: Begin with one workspace and add folders as needed
+* **Start Simple**: Begin with one workspace and add apps as needed
 * **Plan Growth**: Anticipate organizational changes and plan workspace structure
 * **Data Migration**: Use export/import tools when restructuring workspaces
 * **Communication**: Inform team members of organizational changes
 
-## Team Folders (Teams)
+## Apps (Formerly Team Folders)
 
 **Organizational Structure**
 
@@ -198,77 +204,77 @@ Organization Level
 * **Client Teams**: Dedicated spaces for client collaboration
 * **Resource Teams**: Templates, assets, knowledge bases
 
-### Folder Management
+### App Management
 
-**Creating Team Folders**
+**Creating Apps**
 
 * Open a workspace
-* Click **➕ New Team** in the menu on the left
-* Name and configure folder settings
+* Click **➕ New app** in the menu on the left
+* Name and configure app settings
 * Set initial permissions and members
 
-**Folder Features**
+**App Features**
 
 * **Nested Organization**: Create sub-folders for detailed organization
 * **Bulk Operations**: Move, copy, or delete multiple projects at once
-* **Shared Resources**: Templates and assets available to folder members
-* **Activity Tracking**: Monitor folder-level activity and changes
+* **Shared Resources**: Templates and assets available to app members
+* **Activity Tracking**: Monitor app-level activity and changes
 
-### Folder Permissions
+### App Permissions
 
 {% hint style="success" %}
-Team folder permissions provide granular control over who can access and modify content within specific folders, enabling secure collaboration while maintaining data privacy.
+App permissions provide granular control over who can access and modify content within specific apps, enabling secure collaboration while maintaining data privacy.
 {% endhint %}
 
 #### Permission Levels
 
 | Permission Level       | Description                                                        | Use Case                                     |
 | ---------------------- | ------------------------------------------------------------------ | -------------------------------------------- |
-| **Invite Only**        | Only explicitly invited members can access folder content          | Sensitive client work, confidential projects |
-| **Full Edit**          | All workspace members can view and edit folder projects            | Open collaboration within trusted teams      |
+| **Invite Only**        | Only explicitly invited members can access app content             | Sensitive client work, confidential projects |
+| **Full Edit**          | All workspace members can view and edit app projects               | Open collaboration within trusted teams      |
 | **Check Tasks**        | All workspace members can view and check tasks (read-only editing) | Stakeholder reviews, progress tracking       |
-| **View Only**          | All workspace members can view folder content (read-only)          | Knowledge sharing, documentation access      |
+| **View Only**          | All workspace members can view app content (read-only)             | Knowledge sharing, documentation access      |
 
-#### Setting Folder Permissions (Desktop)
+#### Setting App Permissions (Desktop)
 
-**During Folder Creation:**
+**During App Creation:**
 
-1. Create a new team/folder within a workspace
-2. Set folder name, logo, and color theme
+1. Create a new app within a workspace
+2. Set app name, logo, and color theme
 3. Choose permission level from dropdown menu
-4. Complete folder creation
+4. Complete app creation
 
 **Modifying Existing Permissions:**
 
-1. Click the arrow (▽) next to folder name in sidebar
+1. Click the arrow (▽) next to app name in sidebar
 2. Select "Edit" from dropdown menu
 3. Choose new permission level
 4. Save changes
 
-#### Setting Folder Permissions (Mobile)
+#### Setting App Permissions (Mobile)
 
-**During Folder Creation:**
+**During App Creation:**
 
-1. Create new team/folder within workspace
+1. Create new app within workspace
 2. Set name and color theme
 3. Use "Team Access" dropdown to select permission level
-4. Complete folder setup
+4. Complete app setup
 
 **Modifying Existing Permissions:**
 
-1. Open folder and tap three dots (⋯) in top-right
+1. Open app and tap three dots (⋯) in top-right
 2. Select "Edit" (✏️) option
 3. Choose new permission level from dropdown
 4. Save changes
 
 #### Permission Inheritance
 
-* **Workspace Level**: Base permissions apply to all folders
-* **Folder Level**: Override workspace permissions for specific folders
-* **Project Level**: Further restrict access within folders
+* **Workspace Level**: Base permissions apply to all apps
+* **App Level**: Override workspace permissions for specific apps
+* **Project Level**: Further restrict access within apps
 * **Task Level**: Individual task permissions (where applicable)
 
-#### Best Practices for Folder Permissions
+#### Best Practices for App Permissions
 
 {% hint style="info" %}
 Proper permission management balances collaboration with security and prevents accidental data exposure.
@@ -277,7 +283,7 @@ Proper permission management balances collaboration with security and prevents a
 **Security-First Approach:**
 
 * Default to "Invite Only" for sensitive content
-* Regularly audit folder permissions (quarterly reviews)
+* Regularly audit app permissions (quarterly reviews)
 * Remove access promptly when team members change roles
 
 **Collaboration Optimization:**
@@ -311,7 +317,7 @@ Proper permission management balances collaboration with security and prevents a
 **Bulk Invitations**
 
 * Import member lists from CSV files
-* Assign roles and folders in batch operations
+* Assign roles and apps in batch operations
 * Send coordinated onboarding sequences
 
 ### Member Roles & Permissions
@@ -326,13 +332,13 @@ Proper permission management balances collaboration with security and prevents a
 **Admin**
 
 * Manage members and permissions
-* Create and configure folders/teams
+* Create and configure apps
 * Access workspace settings, including billing
 * Moderate content and communications
 
 **Editor**
 
-* Create and edit projects within assigned folders
+* Create and edit projects within assigned apps
 * Participate in all collaboration features
 * Use AI agents and automations
 * Invite members, but cannot change roles
@@ -362,7 +368,7 @@ Proper permission management balances collaboration with security and prevents a
 **Guest Access**
 
 * Temporary access for external collaborators
-* Limited to specific projects or folders
+* Limited to specific projects or apps
 * Automatic expiration dates
 * No access to workspace-wide resources
 
@@ -385,7 +391,7 @@ Proper permission management balances collaboration with security and prevents a
 ### Search & Discovery
 
 * **Global Search**: Find content across all workspace projects
-* **Scoped Search**: Search within specific folders or teams
+* **Scoped Search**: Search within specific apps
 * **Filter Options**: Search by content type, author, date, or tags
 * **Saved Searches**: Store frequently used search queries
 
@@ -398,20 +404,20 @@ Proper permission management balances collaboration with security and prevents a
 
 ### Workspace Navigation Tabs
 
-**Workspace tabs provide quick access to different sections of your workspace**, located at the top of every workspace and folder. These tabs create a structured navigation system for managing your workspace content efficiently.
+**Workspace tabs provide quick access to different sections of your workspace**, located at the top of every workspace and app. These tabs create a structured navigation system for managing your workspace content efficiently.
 
 #### Available Navigation Tabs
 
 **📝 Projects Tab**
 
-* **Central Hub**: Aggregates all projects within the workspace/folder
+* **Central Hub**: Aggregates all projects within the workspace/app
 * **Quick Access**: Instant access to all your project work
 * **Organization**: View projects by creation date, modification, or custom sorting
 * **Collaboration**: See active collaborators and recent activity
 
 **🤖 AI Agents Tab**
 
-* **Agent Management**: Access all AI agents created within the workspace/folder
+* **Agent Management**: Access all AI agents created within the workspace/app
 * **Customization**: Configure agent personalities, knowledge bases, and behaviors
 * **Performance**: Monitor agent usage and effectiveness
 * **Sharing**: Share agents across workspace members
@@ -425,7 +431,7 @@ Proper permission management balances collaboration with security and prevents a
 
 **🔄 Automations Tab**
 
-* **Workflow Management**: Access all automations within the workspace/folder
+* **Workflow Management**: Access all automations within the workspace/app
 * **Trigger Configuration**: Set up automated actions and responses
 * **Integration Control**: Manage external service connections
 * **Performance Monitoring**: Track automation effectiveness and usage
@@ -439,7 +445,7 @@ Proper permission management balances collaboration with security and prevents a
 
 **✅ Tasks Tab**
 
-* **Workspace Overview**: View all tasks within the workspace or folder
+* **Workspace Overview**: View all tasks within the workspace or app
 * **Task Filtering**: Filter by assigned user and due date status
 * **Quick Actions**: Check off tasks directly or navigate to project details
 * **Progress Tracking**: Monitor task completion across all projects
@@ -501,17 +507,17 @@ Proper permission management balances collaboration with security and prevents a
 
 ## Workspace Tasks Tab
 
-**The Tasks Tab provides a comprehensive overview of all tasks within your workspace or folder**, offering powerful filtering and management capabilities to keep your team organized and on track.
+**The Tasks Tab provides a comprehensive overview of all tasks within your workspace or app**, offering powerful filtering and management capabilities to keep your team organized and on track.
 
 {% hint style="success" %}
-Unlike the My Tasks dashboard which shows tasks assigned to you across all workspaces, the Workspace Tasks Tab displays all tasks within a specific workspace or folder, giving workspace admins and managers complete visibility into team progress.
+Unlike the My Tasks dashboard which shows tasks assigned to you across all workspaces, the Workspace Tasks Tab displays all tasks within a specific workspace or app, giving workspace admins and managers complete visibility into team progress.
 {% endhint %}
 
 ### Tasks Tab Overview
 
 **Key Features:**
 
-* **Complete Task Visibility**: See all tasks within the workspace/folder hierarchy
+* **Complete Task Visibility**: See all tasks within the workspace/app hierarchy
 * **Advanced Filtering**: Filter by assignee, due date status, and project
 * **Quick Task Management**: Complete tasks directly from the tab interface
 * **Progress Monitoring**: Track completion rates and identify bottlenecks
@@ -644,7 +650,7 @@ Unlike the My Tasks dashboard which shows tasks assigned to you across all works
 
 **Tasks Not Appearing:**
 
-* Verify tasks are within the current workspace/folder scope
+* Verify tasks are within the current workspace/app scope
 * Check that tasks have appropriate due dates or assignments
 * Ensure proper project permissions and access rights
 
@@ -857,7 +863,7 @@ See the [Taskade Security page](https://www.taskade.com/security) for current de
 ### Organization Strategy
 
 * **Clear Naming**: Use descriptive, consistent naming conventions
-* **Logical Structure**: Organize folders by function, not just projects
+* **Logical Structure**: Organize apps by function, not just projects
 * **Regular Cleanup**: Archive completed projects and remove inactive members
 * **Documentation**: Maintain workspace guidelines and onboarding docs
 
@@ -930,6 +936,44 @@ See the [Taskade Security page](https://www.taskade.com/security) for current de
 * **Team Structure**: Organize by team or department importance
 * **Personal vs Work**: Separate personal and professional workspaces strategically
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
+
+Taskade Genesis builds each app inside a workspace. The app keeps its data in projects that you can open and edit in that workspace.
+
+## Clone a ready app
+
+Clone an App Kit into your workspace, then change it to fit your team. Browse more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
+* [Team Capacity Planner](https://www.taskade.com/apps/all/team-capacity-planner-qttq6maivthotsm4)
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-11-05-explore-community-apps.gif" alt="Workspace home with an apps grid, then the Clone this App dialog for a class booking app and its cloned copy"><figcaption><p>Open an app, click Clone, and pick the workspace that gets the copy (sample data). The screen can look different in the current app.</p></figcaption></figure>
+
+## Frequently asked questions
+
+### Does Taskade have role-based permissions for AI agents and apps?
+
+Yes. Each member of a Taskade workspace gets a role, with role-based access from Owner to Viewer: Owner, Admin, Editor, Checker and Viewer. Only Owners and Admins manage members, and the Checker role needs a paid plan.
+
+### What is a space in Taskade?
+
+A space is a container inside a Taskade workspace. Each workspace has a Home space that you cannot delete. Each app (formerly a team folder) is a space with its own members, projects, AI agents and automations.
+
+### Can one Taskade workspace hold projects, AI agents and automations together?
+
+Yes. One Taskade workspace keeps your projects, AI agents, automations, apps and members in one place. Each workspace has its own plan and its own member list.
+
+### What happened to team folders in Taskade?
+
+Taskade replaced team folders with apps. To create an app, click **➕ New app** in the sidebar. Each app has an access level for workspace members: **Invite Only**, **Full Edit**, **Check Tasks** or **View Only**.
+
 ***
 
 **Related Features:**
@@ -938,6 +982,12 @@ See the [Taskade Security page](https://www.taskade.com/security) for current de
 * [AI Agents](../ai-features/ai-agents-getting-started.md) - Workspace-wide AI assistance
 * [Project Views](./project-views.md) - Organizing and visualizing work
 * [Mobile Optimization](mobile-optimization.md) - Mobile workspace management
+* [Taskade for Teams](teams.md) - Organize people and work in workspaces, apps and projects
+* [Workspace DNA](../genesis/workspace-dna.md) - How projects, AI agents and automations work together
+* [Add Login & Roles](../run-your-business/add-login-and-roles.md) - Sign-in and roles for the users of an app
+* [What is a Workspace?](https://help.taskade.com/en/articles/8958652-what-is-a-workspace) - Help center article
+* [What is the difference between a workspace and an app?](https://help.taskade.com/en/articles/8958655-what-is-the-difference-between-a-workspace-and-an-app-folder) - Help center article
+* [Taskade pricing](https://www.taskade.com/pricing) - Members and features of each plan
 
 ---
 

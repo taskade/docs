@@ -5,6 +5,8 @@ description: >-
 
 # Knowledge Organization
 
+Taskade AI agent knowledge management covers how to add, organize, refresh and review the files, links, videos and projects that each agent answers from.
+
 This page shows how to add, sort, and maintain the knowledge that your AI agents answer from. Knowledge is the set of files, links, and projects on the **Knowledge** tab of an agent.
 
 {% hint style="success" %}
@@ -576,11 +578,56 @@ Team Responsibilities:
 
 ***
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The app keeps its data in projects, and you can add those projects to the knowledge of an agent.
+
+## Clone a ready app
+
+Clone an App Kit with an AI agent, then add your files and projects to its knowledge. Browse more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq)
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni)
+
+## Frequently asked questions
+
+### How many knowledge sources can a Taskade AI agent have?
+
+On the Free plan, each AI agent can have one knowledge source. On every paid plan, each AI agent can have up to 50 knowledge sources.
+
+### Which knowledge sources need a paid plan?
+
+Web sources, such as a website URL, a YouTube video or an RSS feed, need a paid plan. Cloud imports from Google Drive, Dropbox, OneDrive or Box also need a paid plan. An uploaded file, a project or custom text works on every plan.
+
+### Does an AI agent see changes in a connected project?
+
+Yes. The agent reads the text, custom fields, due dates and assignees of a connected project. It gets each change on its next reply, so you do not retrain it.
+
+### How do I refresh a web page in agent knowledge?
+
+Click **Retrain** to read the page again after it changes. To refresh the page on a schedule, open **Knowledge > Automation** and pick the **Web scraping** or **Scheduled updates** recipe.
+
+***
+
 **🧠 Start small.** Add the documents that your team uses most. Then add more sources topic by topic.
 
 _For more about agents, read the_ [_AI Agents Guide_](../ai-features/ai-agents-getting-started.md)_. To automate knowledge updates, read_ [_Advanced Automation Actions_](../automation/advanced-actions.md)_._
 
 _To add knowledge from code, read the_ [_Developer Hub_](../../apis-living-system-development/developer-home.md) _and the_ [_REST API Guide_](../../apis-living-system-development/comprehensive-api-guide/README.md)_._
+
+**Related guides:**
+
+* [Agent Knowledge & Memory](../ai-features/agent-knowledge.md) - What an agent remembers and how it reads its knowledge
+* [Tools for AI Agents](../ai-features/agent-tools.md) - The built-in tools that an agent can use
+* [Projects & Databases](projects-databases.md) - Projects that agents read as live knowledge
+* [Agent Knowledge & Memory (help center)](https://help.taskade.com/en/articles/9495190-agent-knowledge-memory) - The help center guide to agent knowledge
+* [AI agents on taskade.com](https://www.taskade.com/ai/agents) - Build and share custom AI agents
 
 ---
 

@@ -1,9 +1,11 @@
 ---
 description: >-
-  Use Taskade on iOS and Android with home-screen widgets, Quick Add, and voice input. Build Taskade Genesis apps that work well on phones.
+  Taskade has mobile apps for iOS and Android with home-screen widgets, Quick Add and voice input, and Taskade Genesis builds apps that work on phones.
 ---
 
 # Mobile Living Experience
+
+Taskade has mobile apps for iOS and Android with widgets, Quick Add, and voice input, and Taskade Genesis builds apps that work on phones.
 
 **Use the Taskade mobile apps on your phone or tablet. Build Taskade Genesis apps that work well on a desktop computer, a tablet, and a phone.**
 
@@ -37,7 +39,7 @@ description: >-
 
 ### **Enhanced Breadcrumb Navigation**
 
-Breadcrumb navigation shows where you are in your workspace. A breadcrumb is the path of folders and projects that lead to the page that you see. Tooltips give short hints.
+Breadcrumb navigation shows where you are in your workspace. A breadcrumb is the path of apps and projects that lead to the page that you see. Tooltips give short hints.
 
 **Navigation Improvements:**
 
@@ -162,7 +164,7 @@ Touch Interface Elements:
 
 #### **Mobile-Optimized Prompts**
 
-Tell Taskade Genesis in your prompt that the app is for phones. Describe the controls that you want. The example that follows shows a good prompt:
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Tell Taskade Genesis in your prompt that the app is for phones. Describe the controls that you want. The example that follows shows a good prompt:
 
 ```
 Good Mobile App Prompt:
@@ -174,6 +176,10 @@ Good Mobile App Prompt:
 - Create a Thank you screen that fits phone screens
 - Automatic keyboard optimization for each field type"
 ```
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-12-30-the-taskade-genesis-loop.gif" alt="A meeting cost calculator app on a phone and in a desktop browser, with the same saved history on both screens"><figcaption><p>An app built with Taskade Genesis runs in the browser on a desktop and on a phone (sample data).</p></figcaption></figure>
+
+For more prompt patterns, read the [Taskade Genesis prompt guide](../genesis/prompt-guide.md).
 
 #### **Responsive Layout Strategies**
 
@@ -646,6 +652,47 @@ Taskade is cloud-based and needs a live internet connection. There is no offline
 * **Progressive Loading** - Taskade loads content when you need it
 * **Memory Cleanup** - Automatic release of unused memory (garbage collection)
 * **Resource Optimization** - Efficient use of images and data
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
+
+To get a layout for small screens, add "for phones" to the prompt.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-29-availability-heatmap-scheduler-v2.gif" alt="A scheduling app on a phone where a new event is created, and the event shows in the Events Registry project table"><figcaption><p>A scheduling app built with Taskade Genesis saves each new event to a project in your workspace (sample data). The screen can look different in the current app.</p></figcaption></figure>
+
+## Clone a ready app
+
+Clone an App Kit, open it on your phone, then change it to fit your work:
+
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79)
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+
+Find more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Is there a Taskade app for iPhone and Android?
+
+Yes. Taskade has apps for iOS and Android, and you can also install Taskade from the browser as a Progressive Web App. Get the apps on [taskade.com/downloads](https://www.taskade.com/downloads).
+
+### Does the Taskade mobile app work offline?
+
+No. Taskade needs a live internet connection, and there is no offline editing mode on mobile. Quick Add cannot send a task while your phone is offline.
+
+### What does the Taskade mobile app show after I sign in?
+
+After sign-in, the mobile app shows the same home and workspace screens as the web app. A project in List view opens in the native editor of the app, where the chat has a **Chat** tab and an **Ask Project** tab.
+
+### Do Taskade Genesis apps work on phones?
+
+Yes. A published Taskade Genesis app opens in the browser of a phone, a tablet, or a desktop computer. To get a layout for small screens, say in your prompt that the app is for phones.
+
+Related pages: [Project Views](./project-views.md), [Collaboration](./collaboration.md). Help center: [Guide to Taskade Mobile](https://help.taskade.com/en/articles/8958558-guide-to-taskade-mobile), [Mobile Widgets](https://help.taskade.com/en/articles/8958577-mobile-widgets).
 
 ***
 

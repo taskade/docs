@@ -5,6 +5,8 @@ description: >-
 
 # Markdown Support
 
+Taskade reads Markdown in the project editor, chat, comments, AI agent chat, import and export, Taskade Genesis context and the Quick Add widget.
+
 ---
 
 ## Overview
@@ -24,6 +26,8 @@ Markdown is a simple way to format text with characters such as `*`, `#`, and `-
 | **Chat & Comments** | Formats team messages and task comments |
 | **Quick Add widget** | Adds formatted notes and tasks from the desktop or browser widget |
 | **Taskade Genesis Context** | Gives `.md` files to Taskade Genesis as context when it builds an app |
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. A `.md` file that you upload with the prompt gives it more context for the build.
 
 ---
 
@@ -158,12 +162,58 @@ You can write Markdown knowledge for an agent in the agent itself:
 
 ---
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+
+To give Taskade Genesis more context, upload a `.md` file with your notes or requirements before you send the prompt.
+
+---
+
+## Clone a ready app
+
+Clone an App Kit, then export any of its projects as a `.md` file. Browse more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
+* [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7)
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
+
+---
+
+## Frequently asked questions
+
+### Can I import a Markdown file as a Taskade project?
+
+Yes. Open the **Projects** tab, click **Import** and drag your `.md` files into the dropzone. To paste Markdown, select **Paste Text & Markdown**.
+
+### How do I export a Taskade project as Markdown?
+
+Click the three dots (⋯) at the top right of the project. Select **Export** > **Markdown**, then download the `.md` file.
+
+### Can I give Markdown files to Taskade Genesis?
+
+Yes. Upload `.md` files as context when you build an app, and Taskade Genesis uses them for the build. [Adding Context](../genesis/adding-context.md) lists the other file types.
+
+### Can I add Markdown to the knowledge of an AI agent?
+
+Yes. On the **Knowledge** tab of the agent, turn on **Enable knowledge**. Open **Sources**, then select **Write Markdown** under **Custom Text**.
+
+---
+
 ## What's Next
 
 | Guide | What you learn |
 |---|---|
 | [Import](./import.md) | All the steps to import content |
 | [Editing & Formatting](./editing-formatting.md) | All the format options |
+| [Adding Context](../genesis/adding-context.md) | Upload `.md` and other files as context for an app build |
+| [Knowledge Organization](./knowledge-management.md) | Add and sort the knowledge of AI agents |
+| [Markdown Support (help center)](https://help.taskade.com/en/articles/8958515-markdown-support) | The help center guide to Markdown in Taskade |
+| [Import Markdown (help center)](https://help.taskade.com/en/articles/8958588-import-markdown) | Import `.md` files as projects |
+| [Create an app on taskade.com](https://www.taskade.com/create) | Describe an app and Taskade Genesis builds it |
 
 ---
 

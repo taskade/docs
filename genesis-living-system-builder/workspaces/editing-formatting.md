@@ -5,13 +5,15 @@ description: >-
 
 # Editing & Formatting
 
+Editing and formatting in Taskade covers task formats such as headings, checkboxes and numbered items, text styles, add-ons, the slash command menu and keyboard shortcuts.
+
 ---
 
 ## Overview
 
 A Taskade project is a list of **tasks**. Each task is a line, like a bullet point, and you can put tasks inside other tasks as sub-tasks. You can change the format of a task, add style to its text, move it, and add add-ons such as due dates, assignees, comments, timers, and custom fields.
 
-> **Taskade Genesis hint:** Taskade Genesis apps keep their data in projects with the same formats. If you know these formats, you can build better apps.
+> **Taskade Genesis hint:** Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Taskade Genesis apps keep their data in projects with the same formats. If you know these formats, you can build better apps.
 
 ---
 
@@ -182,6 +184,47 @@ The timer has presets of 15 minutes, 25 minutes, 30 minutes, 1 hour, and 2 hours
 
 ---
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+
+Taskade Genesis keeps the data of each app in projects. You edit those projects with the formats on this page.
+
+---
+
+## Clone a ready app
+
+Clone an App Kit, then open its projects and edit the tasks with the same formats. Browse more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r)
+
+---
+
+## Frequently asked questions
+
+### Which project views need a paid plan?
+
+Gantt Chart, Actionsheet and Org Chart need a paid plan. List, Board, Table, Mind Map, Docs and Calendar work on every plan, Free included.
+
+### How do I make a sub-task in Taskade?
+
+Press **Tab** on a task to make it a sub-task of the task above. Press **Shift + Tab** to move it up one level. You can also drag the task below another task and a bit to the right.
+
+### Do AI slash commands use AI credits?
+
+Yes. Each AI command in the slash command menu, such as `/rewrite` or `/summarize`, uses AI credits.
+
+### Can I type Markdown shortcuts in a Taskade project?
+
+Yes. At the start of a line, type `# ` for a Heading 1, `- ` for a bullet, `1. ` for a numbered item or `[] ` for a checkbox. [Markdown Support](./markdown.md) lists all the syntax.
+
+---
+
 ## What's Next
 
 | Guide | What you learn |
@@ -190,6 +233,11 @@ The timer has presets of 15 minutes, 25 minutes, 30 minutes, 1 hour, and 2 hours
 | [Import](./import.md) | Import .md and PDF files as projects |
 | [Version History](../genesis/version-history.md) | Restore an earlier version of a Taskade Genesis app |
 | [Embed Taskade](./embed.md) | Embed projects on your website |
+| [Project Views](./project-views.md) | Show the same project as a list, board, table, mind map and more |
+| [Getting Started with Taskade Genesis](../genesis/getting-started.md) | Build your first app from one prompt |
+| [Editing & Formatting (help center)](https://help.taskade.com/en/articles/8958501-editing-formatting) | The help center guide to task formats and styles |
+| [Slash Commands (help center)](https://help.taskade.com/en/articles/8958374-slash-commands) | Each command in the slash command menu |
+| [Create an app on taskade.com](https://www.taskade.com/create) | Describe an app and Taskade Genesis builds it |
 
 ---
 
