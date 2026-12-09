@@ -242,7 +242,7 @@ See [taskade.com/pricing](https://taskade.com/pricing) for current prices.
 * **App creation** with Taskade Genesis (up to 3 apps)
 * **Free cloning** of app kits from Taskade App Factory
 * **Automations** with standard connectors (10 runs per billing period). Premium integrations need a paid plan.
-* **AI credits** that you earn with referrals and invites (a Free workspace starts with 0)
+* **AI credits** that you earn when you clone your first app, invite a teammate or refer a friend (earned, not granted at signup)
 * **Standard support** in the help center
 * **Community access** for questions and ideas
 

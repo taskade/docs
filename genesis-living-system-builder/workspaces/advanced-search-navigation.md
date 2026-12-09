@@ -21,7 +21,7 @@ When your workspace grows, it holds more projects, documents, and comments. Task
 
 * **🔍 Global Search**: Search your apps, projects, tasks, comments, agents, and files at the same time
 * **🎯 Smart Filters**: Narrow the results by type, status, location, and assignee
-* **🧠 Semantic Search**: Find results by meaning, not only by exact keywords
+* **🧠 Ranked Results**: A project whose title holds your words ranks first
 * **📱 Cross-Platform**: Search works the same way on web, desktop, and mobile
 * **⚡ Real-Time Results**: See results while you type
 * **🔗 Contextual Navigation**: Each result links to the matching content
@@ -74,7 +74,7 @@ Type plain keywords. To narrow the list, pick a result tab (**Apps**, **All**, *
 
 ### Content Type Filters
 
-Each tab above the results shows one type of content. **Apps** is the default tab.
+Each tab above the results shows one type of content. **All** is the default tab.
 
 | Tab | What it returns |
 | --- | --- |
@@ -198,7 +198,7 @@ Taskade opens the selected item.
 
 ## AI-Powered Search Intelligence
 
-Taskade search uses semantic matching. It finds results by meaning, not only by exact keywords. It also finds text inside your uploaded files.
+A project whose title holds your words ranks first. Next come results that contain each word in full, then results that only start with your last word. Search also finds text inside your uploaded files.
 
 Search does not answer questions. To ask a question about your work in plain language, ask an [AI agent](../ai-features/ai-agents-getting-started.md) instead. For example, ask "Which tasks are overdue in the marketing project?"
 
