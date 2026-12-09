@@ -1,9 +1,11 @@
 ---
 description: >-
-  Import files, webpages, and data from other tools into Taskade, and export your projects. A step-by-step guide to import, migration, and export.
+  Taskade imports files, webpages, videos and CSV spreadsheets as projects, and exports each project as Markdown, CSV, PDF, text, a mind map or an image.
 ---
 
 # Import & Export
+
+Taskade imports files, webpages, videos and spreadsheets from other tools as projects, and exports each project to share it or keep a backup.
 
 ## Import Your Content into Taskade
 
@@ -204,12 +206,55 @@ You can also print a project:
 
 ***
 
+## Build an App With Taskade Genesis
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. You can also import a whole app from a GitHub repo or a `.tsk` bundle.
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+
+### Clone a ready app
+
+If you start fresh, clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps):
+
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+* [Inventory Management Dashboard](https://www.taskade.com/apps/all/inventory-management-dashboard-94o8cjl33yz7z8ke)
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+
+***
+
+## Frequently asked questions
+
+### Can I import files on the Free plan?
+
+Yes, for CSV files. CSV import works on every plan, Free included, for files up to 5 MB and 5,000 rows. A PDF or another document needs a paid plan.
+
+### Which export formats work on the Free plan?
+
+Markdown, CSV and Mind Map exports work on every plan, Free included. Image, Text and PDF exports need a paid plan.
+
+### Can I export a whole Taskade Genesis app?
+
+Yes, on Pro and above: download the app as a `.tsk` bundle, or export it to a GitHub repo. Every plan can import a `.tsk` bundle or a GitHub repo, with the item limits of the plan. On Free, an import that holds automations stops and asks you to upgrade.
+
+***
+
 ## Related Guides
 
 * [Getting Started with Taskade](../getting-started/)
 * [AI Agents Getting Started](../genesis-living-system-builder/ai-features/ai-agents-getting-started.md)
 * [Features Overview](../genesis-living-system-builder/genesis/README.md)
 * [Developer Hub](../apis-living-system-development/developer-home.md) — for programmatic and bulk migration via the API
+* [Import](../genesis-living-system-builder/workspaces/import.md): each import format in detail.
+* [Bundles & App Kits](../apis-living-system-development/bundles.md): export and import a whole app as a bundle.
+* [GitHub Import & Export](../genesis-living-system-builder/genesis/github-import-export.md): move an app to and from a GitHub repo.
+* [How do I import from other platforms?](https://help.taskade.com/en/articles/8958647-how-do-i-import-from-other-platforms) in the Taskade help center.
+* [Export & Print Projects](https://help.taskade.com/en/articles/8958610-export-print-projects) in the Taskade help center.
 
 ---
 

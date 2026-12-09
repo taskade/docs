@@ -5,6 +5,10 @@ description: >-
 
 # Tutorial: Taskade - The Living DNA Productivity Platform
 
+This Taskade tutorial teaches the basics in eight chapters: workspaces, projects, AI agents, automations, Taskade Genesis, integrations, the API, and mobile and desktop apps.
+
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 **Taskade** is an AI workspace. Your projects, AI agents, and automations work together in one place. Taskade Genesis builds a live app from one plain-English prompt.
 
 **Start here:**
@@ -41,6 +45,8 @@ flowchart TD
 ```
 
 Taskade Genesis uses all three parts to build an app. The API gives developers access to workspaces, projects, AI agents, and automations. The mobile and desktop apps show your workspaces, projects, and apps on every device.
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-loop-film-v4.gif" alt="Workspace DNA as a loop: memory feeds AI agents, agents start automations, and each run adds new memory."><figcaption><p>Projects feed your AI agents, agents start automations, and each automation run adds new data to your projects.</p></figcaption></figure>
 
 ## How This Tutorial Works
 
@@ -80,6 +86,43 @@ This tutorial is for beginners. Each chapter uses what you learned in the chapte
 
 ### Chapter 8: [Mobile & Desktop - Cross-Platform Productivity](08_mobile_desktop.md)
 *Use Taskade with the native apps and the web app*
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+
+## Clone a ready app
+
+Clone a ready App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then make it yours:
+
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo): a client portal where an agency shares project status, files and messages
+* [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7): business income, expenses and monthly budgets by category
+
+## Frequently asked questions
+
+### What is the difference between this tutorial and the Quick Start Guide?
+
+The [Quick Start Guide](../../getting-started/README.md) takes you to a first app in about 5 minutes. This tutorial explains each part of Taskade in eight chapters, from workspaces to mobile and desktop apps.
+
+### Can I follow this tutorial on the Free plan?
+
+Yes, with the limits of the Free plan: 3 Taskade Genesis apps, 1 AI agent and 10 automation runs per billing period. Premium integrations, such as Slack, need a paid plan. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
+
+### Does Taskade have an API?
+
+Yes. The Taskade REST API v1 works on every plan, and you call it with a personal access token. Read [Chapter 7: API](07_api.md) or the [Developer Platform](../../apis-living-system-development/developer-home.md).
+
+## Related guides
+
+* [Workspace DNA](../../genesis-living-system-builder/genesis/workspace-dna.md): how projects, AI agents and automations work as one loop
+* [Taskade Genesis Overview](../../genesis-living-system-builder/genesis/README.md): what you can build from one prompt
+* [Help Center](../../help-center/README.md): find a guide by topic
+* Help center articles: [Start Here](https://help.taskade.com/en/articles/8958369-start-here) and [What is Taskade?](https://help.taskade.com/en/articles/8958642-what-is-taskade)
+* Build your first app now: [taskade.com/create](https://www.taskade.com/create)
 
 ---
 

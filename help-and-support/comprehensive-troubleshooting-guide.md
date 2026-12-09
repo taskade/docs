@@ -1,9 +1,11 @@
 ---
 description: >-
-  Fix common Taskade issues: login and 2FA, sync, slow performance, AI agents, automations, mobile, integrations, and network blocks, step by step.
+  The Taskade troubleshooting guide fixes login, 2FA, sync, slow loading, AI agent, automation, mobile, integration and network problems step by step.
 ---
 
 # Troubleshooting Guide
+
+The Taskade Troubleshooting Guide gives step-by-step fixes for login, sync, performance, AI agent, automation, mobile, integration and network problems.
 
 Use this guide to correct frequent Taskade problems, from connection problems to errors in workflows.
 
@@ -301,6 +303,33 @@ Verify the agent's knowledge base is properly loaded and accessible.
 * **Data Mapping**: Check if data is properly mapped between automation steps
 * **Run Logs**: Open the automation's **Runs** tab to see the data and the error for each step
 * **Dependency Issues**: Ensure all required data and resources are available
+
+## When Taskade Organizes Your Work but Does Not Do It
+
+If Taskade only holds your lists, add AI agents and automations that do the work. You can also build an app with Taskade Genesis.
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
+* **AI agents** answer questions and write drafts from the projects and files that you add as knowledge. Read [AI Agents Getting Started](../genesis-living-system-builder/ai-features/ai-agents-getting-started.md).
+* **Automations** run the next steps for you when a trigger fires, for example a schedule or a new task. Read [Chapter 4: Automation](index/04_automation.md).
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1110-prompt-demo.gif" alt="Taskade Genesis turns a one-sentence prompt into a live CRM app with leads, deals and follow-up dates."><figcaption><p>Taskade Genesis turns the prompt "Build a CRM for my business with leads, deals and follow-up dates." into a live CRM app (sample data).</p></figcaption></figure>
+
+### Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then ask Taskade EVE to change it:
+
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni)
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r)
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
 
 ## Mobile App Issues
 
@@ -622,7 +651,7 @@ See [Account Management](../account-management/README.md) for SSO/SAML setup det
 
 ### What Works Offline
 
-Taskade is cloud-based and needs a live connection to open your workspaces, folders, and projects. There is no offline editing mode. If your connection drops, Taskade holds the changes from the moments before the drop in memory and tries to sync them when you reconnect.
+Taskade is cloud-based and needs a live connection to open your workspaces, apps, and projects. There is no offline editing mode. If your connection drops, Taskade holds the changes from the moments before the drop in memory and tries to sync them when you reconnect.
 
 {% hint style="info" %}
 If you see "Looks like an error occurred processing your request, please try again later", check your connection and click **Retry**. If that does not help, restart the app and flush your DNS cache.
@@ -728,6 +757,22 @@ Update any other accounts that shared the same password, then report the activit
 * **Media Management**: Optimize file sizes and remove unnecessary attachments
 * **Automation Efficiency**: Design efficient automation workflows to reduce resource usage
 * **Team Training**: Ensure team members follow best practices for collaboration
+
+## Frequently asked questions
+
+### How do I fix a Taskade Genesis app that stopped working?
+
+If a Taskade Genesis build stops on a temporary error, click **Try again**. If the preview shows an app error, click **Fix with AI**, and Taskade EVE tries a repair. To go back, open **Version history** and click **Restore Version** on a version that works ([Debugging Genesis Apps](../genesis-living-system-builder/genesis/debugging-genesis-apps.md)).
+
+### Why did my AI agent stop with a credits message?
+
+An AI request stops when the workspace has too few AI credits, and Taskade shows a message. On a paid plan, buy a credit pack, upgrade, or turn on Auto Top-Up ([Credits & Billing](../account-management/credits-and-billing.md)). On Free, Taskade asks you to upgrade.
+
+## Related Pages
+
+* [Stability Issues](https://help.taskade.com/en/articles/8958636-stability-issues) in the Taskade help center.
+* [Troubleshooting Your App](https://help.taskade.com/en/articles/11972868-troubleshooting-your-app) in the Taskade help center, for Taskade Genesis apps.
+* [Build an app with Taskade Genesis](https://www.taskade.com/create) on taskade.com.
 
 ---
 

@@ -1,11 +1,13 @@
 ---
 description: >-
-  Describe your business in plain English and get a real, running app — CRM, client portal, or ops dashboard. No code, plus a full developer API.
+  Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app. These docs cover apps, AI agents, automations, the API and MCP.
 cover: .gitbook/assets/ss-api3.png
 coverY: 0
 ---
 
 # Build on Taskade
+
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. These docs show how to build apps, run AI agents and automations, and connect your code through the API and MCP.
 
 Describe your business in plain English, and Taskade builds a running app for it. You can add logins, put the app on your own domain, and connect your own code or AI agent. Pick where to start:
 
@@ -42,6 +44,14 @@ Taskade puts four parts in one workspace: an AI app builder ([Taskade Genesis](h
 
 [**Start Building →**](https://www.taskade.com/create) | [**Browse Taskade App Factory →**](https://www.taskade.com/apps)
 
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+
 ### How Taskade fits together
 
 Taskade works best when three parts stay connected. **Memory** stores knowledge. **Intelligence** reasons with that knowledge. **Execution** runs workflows from it.
@@ -61,6 +71,8 @@ Use this as the canonical overview: [Workspace DNA](genesis-living-system-builde
 1. [**Getting Started**](genesis-living-system-builder/genesis/getting-started.md) - build your first app, step by step
 2. [**Examples & Templates**](genesis-living-system-builder/genesis/examples-and-templates.md) - prompts you can copy
 3. [**Taskade App Factory**](https://www.taskade.com/apps) - App Kits you can clone
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/1793096727.gif" alt="An App Kit page in the Taskade App Factory with its projects, agent and automations, and a Clone app button"><figcaption><p>Clone an App Kit from the Taskade App Factory, and the app opens ready to use (sample data).</p></figcaption></figure>
 
 #### Create AI agents (10 minutes)
 
@@ -91,3 +103,13 @@ Use this as the canonical overview: [Workspace DNA](genesis-living-system-builde
 ### Explore docs
 
 <table data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Run a business on Taskade Genesis</td><td><a href="genesis-living-system-builder/run-your-business/README.md">Run Your Business</a></td></tr><tr><td>Workspace DNA (canonical)</td><td><a href="genesis-living-system-builder/genesis/workspace-dna.md">Workspace DNA</a></td></tr><tr><td>Taskade Genesis (build apps)</td><td><a href="genesis-living-system-builder/genesis/">Taskade Genesis</a></td></tr><tr><td>AI Agents</td><td><a href="genesis-living-system-builder/ai-features/ai-agents-getting-started.md">AI Agents: Getting Started</a></td></tr><tr><td>Automations</td><td><a href="genesis-living-system-builder/automation/">Automations</a></td></tr><tr><td>Connect an AI agent</td><td><a href="getting-started/ai-agents.md">Connect an AI Agent</a></td></tr><tr><td>Developers</td><td><a href="apis-living-system-development/developer-home.md">Developer Platform</a></td></tr><tr><td>Help &#x26; Support</td><td><a href="help-center/">Help &#x26; Support</a></td></tr></tbody></table>
+
+## Frequently asked questions
+
+### Is Taskade free?
+
+Yes, the [Free plan](https://www.taskade.com/pricing) includes 3 Taskade Genesis apps, 1 AI agent and 2 workspace members. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+
+### Does Taskade connect project management to development and communication tools?
+
+Yes. Taskade automations connect your projects to [100+ integrations](genesis-living-system-builder/automation/integrations.md), for example Slack, Gmail and GitHub, and premium integrations need a paid plan. AI tools such as ChatGPT, Codex and VS Code work in your workspace through the [hosted Taskade MCP server](getting-started/ai-agents.md).

@@ -1,9 +1,11 @@
 ---
 description: >-
-  Manage your Taskade account: update profile, invite members and set roles, handle billing and plans, AI credits, 2FA, SSO/SAML, and data export.
+  You manage your Taskade account in Settings: profile, members and roles, plans and AI credits, 2FA, SSO/SAML, data export and account deletion.
 ---
 
 # Account Management
+
+Taskade account management covers your profile, workspaces, members and roles, plans and AI credits, security, data export and account deletion.
 
 Manage your Taskade account, team, billing, and security settings.
 
@@ -119,6 +121,52 @@ Automate user provisioning and deprovisioning through your identity provider. SC
 {% hint style="warning" %}
 Account deletion is irreversible. Export any data you need before deleting your account.
 {% endhint %}
+
+## Build an App for Your Team
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. You can build apps on every plan, Free included.
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+
+### Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then change it to fit your team:
+
+* [Team Capacity Planner](https://www.taskade.com/apps/all/team-capacity-planner-qttq6maivthotsm4)
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+
+## Frequently asked questions
+
+### How do I delete my Taskade account?
+
+Cancel any paid plan first. Then open Settings, type your email in **Confirm Email**, and click **Delete Account**. The deletion is permanent, so export the data that you need before you delete the account.
+
+### What does the Taskade Pro plan include?
+
+The Pro plan includes up to 10 workspace members, unlimited Taskade Genesis apps and AI agents, and 50,000 Monthly Credits. It also includes up to 10 custom domains, automation webhooks and your own AI key (BYOK).
+
+### Who can manage members and billing?
+
+The Owner and the Admins of a workspace invite and remove members, change roles and manage billing. Editors, Checkers and Viewers do not manage members.
+
+### What happens when I cancel my subscription?
+
+You keep your paid features until the end of the paid period. To cancel, open Settings > Billing > Cancel Subscription.
+
+## Related Pages
+
+* [Credits & Billing](credits-and-billing.md): how AI credits, credit packs and Auto Top-Up work.
+* [Import & Export](../help-center/import-and-export.md): the export formats of each plan.
+* [Put Your App on Your Own Domain](../genesis-living-system-builder/space-apps-guide/custom-domains.md): custom domains on Pro and up.
+* [User Roles & Permissions](https://help.taskade.com/en/articles/8958434-user-roles-permissions) in the Taskade help center.
+* [Account Deletion & Data Export](https://help.taskade.com/en/articles/13919913-account-deletion-data-export) in the Taskade help center.
 
 ## Need Help?
 
