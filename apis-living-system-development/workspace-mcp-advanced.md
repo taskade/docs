@@ -1,6 +1,6 @@
 ---
 description: >-
-  Rate limits, multi-client setup, troubleshooting, and security guidance for Workspace MCP.
+  Workspace MCP is the local Taskade MCP server that runs over stdio. This guide covers token scope, rate limits, access rules, troubleshooting and security.
 ---
 
 # Workspace MCP: Advanced
@@ -211,12 +211,32 @@ Start the local Taskade MCP server with "npx -y @taskade/mcp-server" over stdio.
 ```
 {% endcode %}
 
+## Frequently asked questions
+
+### Can I limit a personal access token to one workspace?
+
+No. A [personal access token](developers/personal-tokens.md) has no scope and no workspace limit. For a workspace boundary, use a separate Taskade account that is a member of that workspace only. Create the token from that account.
+
+### What does `--legacy` change?
+
+With `--legacy`, the local server serves the REST API v1 tools of version 0.2 and calls the public API. It follows the access rules of each API operation, and it cannot edit app source.
+
+### Can Workspace MCP edit a Taskade Genesis app?
+
+Yes, in the default mode. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The default mode forwards each request to the hosted server, which can edit app source. With `--legacy`, the local server cannot edit app source.
+
+### How do I revoke a leaked token?
+
+Revoke the token at [taskade.com/settings/api](https://www.taskade.com/settings/api) at once, because a leaked token exposes every workspace that its account can reach. Then create a new token, and update each client configuration.
+
 ## Next steps
 
 - [Workspace MCP](workspace-mcp.md): install the local server and configure your client.
 - [Hosted Taskade MCP](genesis-app-mcp.md): the no-install server with OAuth.
 - [Action API guide](api-v2-reference.md): the API behind the v2 tools.
 - [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration): call another MCP server from an automation.
+- [Run your live app with an AI client](run-your-app-with-ai.md): read and update the data of a Taskade Genesis app from chat.
+- [MCP Connectors (Model Context Protocol)](https://help.taskade.com/en/articles/13929698-mcp-connectors-model-context-protocol): the help center article on both MCP directions.
 
 ---
 

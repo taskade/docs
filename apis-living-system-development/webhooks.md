@@ -5,6 +5,8 @@ description: >-
 
 # Taskade Webhooks
 
+Taskade webhooks move data between Taskade and other services. An inbound webhook starts an automation, and a signed webhook sends Taskade events to your HTTPS endpoint.
+
 Use webhooks to connect Taskade to other services. Start an automation from another service, call another API from an automation, or get a signed `POST` when something changes in Taskade.
 
 {% hint style="info" %}
@@ -63,6 +65,8 @@ Use an inbound webhook to start a Taskade automation with data from an external 
 4. Enable the automation. If you chose a Bearer token, Taskade generates the token at this step.
 5. Configure your external service to **POST JSON data** to the URL, with the token or the signature that you chose.
 6. Use the webhook payload as **dynamic data** in the actions that follow.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-13-schedule-flows.gif" alt="Automation trigger list with webhook options on a phone, and a desktop flow that starts from a webhook and routes each event by status"><figcaption><p>A webhook trigger starts the flow, and each event takes the path that matches its status. The screen can look different in the current app.</p></figcaption></figure>
 
 
 {% hint style="info" %}
@@ -592,12 +596,34 @@ If a sender makes too many inbound webhook calls, Taskade can throttle them. If 
 
 ***
 
+## Frequently asked questions
+
+### What does `FST_ERR_VALIDATION` mean?
+
+`FST_ERR_VALIDATION` is a `400` error for a request body that fails the schema check. In the Webhook Registration API, an event name is not in [Supported events](#supported-events), or a field is missing. Read `message`, fix each field that it names, then send the request again.
+
+### Why does my webhook return `402`?
+
+The webhook trigger and the Webhook Registration API need the Pro plan or higher ([pricing](https://www.taskade.com/pricing)). A webhook trigger checks the plan of the workspace, and the Webhook Registration API checks the plan of your account. On Free and Starter, both return `402` with `code: "PAYMENT_REQUIRED"`.
+
+### Why does my webhook return `401`?
+
+The call failed the check in **Verify requests**. The token or the signature is missing or wrong, the signed timestamp is more than 5 minutes off, or no secret is set yet. The [inbound webhook errors](#inbound-webhook-errors) table gives the fix for each message.
+
+### Can a Taskade Genesis app use webhooks?
+
+Yes. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. An automation of the app can start from a webhook trigger, and the same Pro plan rule applies.
+
+***
+
 ## Next steps
 
 * [Authentication](developers/authentication.md): set up API tokens for the Webhook Registration API.
 * [Action API guide](api-v2-reference.md): the rest of the v2 operations.
 * [Native integrations](https://www.taskade.com/integrations): use a built-in connector for supported services.
 * [Outbound MCP](workspace-mcp-advanced.md#outbound-mcp-the-mcp-client-connector): use an MCP Client connector for another MCP server.
+* [Autonomous Agents](autonomous-agents.md): let an AI agent act on each webhook call.
+* [Webhooks (Automation Trigger)](https://help.taskade.com/en/articles/9494976-webhooks-automation-trigger): the help center article on the webhook trigger.
 
 ---
 

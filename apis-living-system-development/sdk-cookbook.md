@@ -1,9 +1,11 @@
 ---
 description: >-
-  Copy code patterns for a Taskade integration: agents, automations, projects, bundles, webhooks, errors, and pagination.
+  The Taskade SDK Cookbook gives copy-ready TypeScript recipes for the Taskade API: agents, automations, projects, webhooks, bundles, errors and pagination.
 ---
 
 # SDK Cookbook
+
+The Taskade SDK Cookbook is a set of TypeScript recipes that call the Taskade API with plain `fetch`.
 
 Copy working patterns for a Taskade integration: agents, automations, projects, webhooks, bundles, errors, pagination, and tests. Each recipe uses plain `fetch` and one small helper.
 
@@ -248,6 +250,8 @@ To send outside data **into** an automation, use an inbound [Webhook trigger](we
 - If the trigger has **Verify requests** set to **Bearer token**, send that token in the `Authorization` header.
 - The **Webhook Received** trigger needs the Pro plan or above.
 
+The [Webhooks (Automation Trigger)](https://help.taskade.com/en/articles/9494976-webhooks-automation-trigger) help article shows how to set up the inbound trigger in the app.
+
 ## Projects & Tasks
 
 Create a project from Markdown, add tasks to it, and mark a task complete.
@@ -403,7 +407,7 @@ The `projectId` and `nodeId` keys come from the body that you set in the automat
 
 ## Bundles (Import/Export)
 
-Export a Taskade Genesis app as a portable bundle, then import it into another workspace. See [Bundles & App Kits](bundles.md) for the full schema.
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Export a Taskade Genesis app as a portable bundle, then import it into another workspace. See [Bundles & App Kits](bundles.md) for the full schema.
 
 | Operation | Plan gate |
 | --- | --- |
@@ -557,6 +561,24 @@ Run live tests against a workspace that has no production data:
 
 A personal access token has no workspace scope. It can open every workspace that its account can open. Thus the separate account keeps the CI pipeline away from production workspaces.
 
+## Frequently asked questions
+
+### Is `@taskade/sdk` on npm?
+
+No. `@taskade/sdk` is a preview and is not on the public npm registry. The recipes on this page use plain `fetch`, so they work today with no package. See [TypeScript SDK](sdk-quickstart.md).
+
+### Can the Taskade API run an automation directly?
+
+No. No API operation runs an automation directly. Change the data that its trigger watches, for example create a task. Or send a `POST` to the URL of an inbound **Webhook** trigger, which needs Pro or above.
+
+### Which runtime do the recipes need?
+
+The recipes need Node.js 18 or later, or another runtime with the built-in `fetch`. Each recipe reads a personal access token from `TASKADE_TOKEN`, as [Personal access tokens](developers/personal-tokens.md) explains.
+
+### Can I export a bundle on the Free plan?
+
+No. `exportBundle` needs Pro or above, and a lower plan gets `402` with `"featureId": "space.bundle.export"`. `importBundle` has no bundle gate, but each item counts against the limits of the target plan. See [Bundles & App Kits](bundles.md).
+
 ## Next steps
 
 - [TypeScript SDK](sdk-quickstart.md): the preview client and a typed `fetch` wrapper.
@@ -564,6 +586,8 @@ A personal access token has no workspace scope. It can open every workspace that
 - [Webhooks](webhooks.md): signed events, inbound triggers, and signature checks.
 - [Bundles & App Kits](bundles.md): the full bundle schema and the `.tsk` format.
 - [Autonomous Agents](autonomous-agents.md): run agents from automations and teams.
+- [Developer Platform](developer-home.md): every Taskade API surface, and the page for each task.
+- [Taskade automations](https://www.taskade.com/automate): build an automation with no code, then start it from the API.
 
 ---
 

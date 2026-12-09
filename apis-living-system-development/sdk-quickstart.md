@@ -1,9 +1,11 @@
 ---
 description: >-
-  The TypeScript SDK for Taskade is in preview. This page shows how to call the API today, with no SDK.
+  The Taskade TypeScript SDK (@taskade/sdk) is not on npm, so call the Taskade API from TypeScript with the built-in fetch and a typed wrapper.
 ---
 
 # TypeScript SDK
+
+The Taskade TypeScript SDK (`@taskade/sdk`) is in preview and is not on the public npm registry.
 
 Call the Taskade API from TypeScript with the built-in `fetch`. You do not need to install a package.
 
@@ -217,6 +219,20 @@ Match what you see to a fix.
 | `"code": "TOO_MANY_REQUESTS"` | You sent too many requests | Wait for the number of seconds in the `Retry-After` header, then retry |
 | `ReferenceError: fetch is not defined` | The Node.js version is older than 18 | Upgrade to Node.js 18 or later |
 
+## Frequently asked questions
+
+### Is it safe to use a personal access token in browser code?
+
+No. A personal access token can do everything that your account can do, so keep it on a server and out of the browser. When your app acts for other users, use [OAuth 2.0](developers/authentication.md).
+
+### How do I retry after a rate limit?
+
+If a call returns `TOO_MANY_REQUESTS`, wait the number of seconds in the `Retry-After` header, then send the call again. The [SDK Cookbook](sdk-cookbook.md#handle-rate-limits-with-retry) shows a retry helper that waits for that header.
+
+### Can I read the data of a Taskade Genesis app from TypeScript?
+
+Yes. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The app keeps its data in Taskade projects, so the REST API v1 project and task calls read and change it.
+
 ## Next steps
 
 - [REST API v1 guide](comprehensive-api-guide/README.md): full task create, update, and complete calls.
@@ -224,6 +240,7 @@ Match what you see to a fix.
 - [Authentication](developers/authentication.md): personal access tokens and OAuth 2.0.
 - [SDK Cookbook](sdk-cookbook.md): retries, pagination, webhooks, and tests.
 - [Workspace MCP](workspace-mcp.md): connect AI tools to your workspace.
+- [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api): the help center guide to API tokens and the REST API.
 
 ---
 

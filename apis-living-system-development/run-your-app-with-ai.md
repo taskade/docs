@@ -7,6 +7,8 @@ description: >-
 
 Run the daily work of a live Taskade Genesis app from Claude or another AI client. You can read records, update fields, and complete work. You can also ask the client to show what needs your attention.
 
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The app keeps its data in projects, so an MCP client can read and change that data.
+
 ## Before you start
 
 You need one MCP connection and the link to your app.
@@ -55,6 +57,8 @@ List this week's new client intakes.
 ## 3. Update records and fields
 
 Ask for the change. The assistant updates tasks, dates, and field values.
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-mcp-hero-v3.gif" alt="An AI tool connects through the Taskade MCP server and adds follow-up tasks to a Taskade project"><figcaption><p>The AI client adds a follow-up task for each deal that went quiet, and the tasks appear in the project.</p></figcaption></figure>
 
 {% code overflow="wrap" %}
 ```text
@@ -108,6 +112,24 @@ Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Str
 ```
 {% endcode %}
 
+## Frequently asked questions
+
+### Can the AI client change the design of my app?
+
+Only hosted Taskade MCP can change the design. It writes the source of the app in the `app/` folder with `write_file`. Workspace MCP changes the data of the app, not its design.
+
+### Do I need to copy IDs from the app URL?
+
+No. The assistant calls `list_spaces` and `list_projects` to find the project from your app link or the workspace name.
+
+### Can the AI client add a new field to my app?
+
+Yes, with hosted Taskade MCP: `set_field` adds or renames a custom field and never deletes one. Workspace MCP cannot add a field, so add it in Taskade first.
+
+### What if I do not have a Taskade Genesis app yet?
+
+Build one from a prompt at [taskade.com/create](https://www.taskade.com/create), or clone a ready app from the [Taskade App Factory](https://www.taskade.com/apps). Then start at step 1 of this page.
+
 ## Next steps
 
 - [Hosted Taskade MCP](genesis-app-mcp.md): set up a remote connection with OAuth. The server has its own setup page at [taskade.com/mcp](https://www.taskade.com/mcp).
@@ -115,6 +137,9 @@ Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Str
 - [Workspace MCP](workspace-mcp.md): run the local npm server.
 - [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration): call another MCP server from an automation. An agent can trigger that automation.
 - [Integrations](https://www.taskade.com/integrations): connect Slack, Notion, or Gmail to an automation.
+- [Which Taskade MCP do I want?](mcp-overview.md): compare the MCP paths before you connect.
+- [Workspace MCP: Advanced](workspace-mcp-advanced.md): token scope, rate limits, and troubleshooting.
+- [MCP Connectors (Model Context Protocol)](https://help.taskade.com/en/articles/13929698-mcp-connectors-model-context-protocol): the help center article on both MCP directions.
 
 ---
 

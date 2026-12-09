@@ -1,9 +1,11 @@
 ---
 description: >-
-  Taskade REST API v1 reference - authenticate, then manage workspaces, projects, tasks, agents, folders, and media with full task CRUD and copy-paste code examples.
+  Taskade API guide for REST API v1: send a Bearer token and manage workspaces, projects, tasks, AI agents and media with curl, JavaScript and Python.
 ---
 
 # REST API Guide
+
+The Taskade REST API v1 is the RESTful HTTP API at `https://www.taskade.com/api/v1` for Taskade workspaces, folders, projects, tasks, AI agents and media.
 
 Build integrations with the Taskade REST API v1. Access projects, tasks, agents, and media through HTTP. Tasks support full CRUD.
 
@@ -80,7 +82,7 @@ export TASK_ID="your_task_id"
 
 
 {% hint style="info" %}
-**Need bundle export or import?** The four `/bundles/*` endpoints (export or import a Taskade Genesis app as a portable bundle) are documented on the [Bundles & App Kits](../bundles.md) page.
+**Need bundle export or import?** The four `/bundles/*` endpoints (export or import a Taskade Genesis app as a portable bundle) are documented on the [Bundles & App Kits](../bundles.md) page. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 {% endhint %}
 
 
@@ -1025,6 +1027,24 @@ print(f"Found {len(workspaces['items'])} workspaces")
 **Note:** For API integration or enterprise API requirements, email support@taskade.com.
 {% endhint %}
 
+## Frequently asked questions
+
+### What is the Taskade API?
+
+The Taskade API is the public HTTP interface to Taskade. It has two versions, and both accept the same token. REST API v1 at `https://www.taskade.com/api/v1` uses resources and HTTP verbs. [Action API v2](../api-v2-reference.md) at `https://www.taskade.com/api/v2` uses action-style `POST /{operation}` calls.
+
+### Which Taskade plans can use the REST API?
+
+Every plan can call REST API v1, Free included. A plan limit can still stop one call, for example a bundle export on a plan below Pro. The API then returns `402` with `PAYMENT_REQUIRED` and, for some calls, a `featureId`.
+
+### Can REST API v1 rename or delete a project?
+
+No. REST API v1 reads, creates, completes, restores and copies projects, and it turns on share links. Action API v2 renames, archives and exports a project with `renameProject`, `archiveProject` and `exportProject`. Neither version deletes a project.
+
+### Is there an official Taskade SDK?
+
+No package is on npm today. The [TypeScript SDK](../sdk-quickstart.md) is a preview, and `@taskade/sdk` is not on the public npm registry. Call the API with the built-in `fetch`, as the examples on this page do, or copy a recipe from the [SDK Cookbook](../sdk-cookbook.md).
+
 ## Next steps
 
 - [REST API reference](https://www.taskade.com/docs/rest): every v1 endpoint, with its parameters and responses.
@@ -1032,6 +1052,8 @@ print(f"Found {len(workspaces['items'])} workspaces")
 - [Action API guide](../api-v2-reference.md): the v2 API, with `promptAgent` and signed webhooks.
 - [Authentication](../developers/authentication.md): OAuth 2.0 for apps that act for other users.
 - [Bundles and App Kits](../bundles.md): export and import a Taskade Genesis app.
+- [Taskade API overview](../developers/api.md): every Taskade API surface, with its endpoint and access rule.
+- [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api): the help center summary of the APIs and the tokens.
 
 ---
 

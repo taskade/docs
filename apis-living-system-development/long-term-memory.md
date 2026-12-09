@@ -1,6 +1,6 @@
 ---
 description: >-
-  Taskade EVE stores long-term memory as a project in your workspace. You can open it, edit it, and read it with the API.
+  Taskade EVE keeps its long-term memory in a project in your workspace. Open it, edit it, read it with the Action API v2, or attach it to an agent.
 ---
 
 # Long-Term Memory
@@ -42,6 +42,8 @@ Taskade stores memory in a different way.
 ## How Taskade EVE uses memory
 
 Taskade EVE is the main agent in Taskade. You talk to it to build apps and to organize work.
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 - Memory **stays between sessions.** Taskade EVE keeps the work context after you close and open Taskade again.
 - Memory **belongs to one workspace.** Each workspace has its own Taskade EVE memory.
@@ -225,12 +227,33 @@ Review memory projects for sensitive content before you export a workspace. Your
 
 ---
 
+## Frequently asked questions
+
+### How do I clear Taskade EVE memory?
+
+Open the project with the **Memory** tag, and delete the entries that you do not want Taskade EVE to keep. To clear your personal preferences, go to **Settings** > **Account**, under **Taskade EVE memory**. Your edits take effect in the next conversation.
+
+### Does Taskade EVE memory carry over to other workspaces?
+
+No. Each workspace has its own Taskade EVE memory. Only the personal preferences note on your account applies in every workspace.
+
+### Does a custom agent share memory with Taskade EVE?
+
+No. Per-agent memory belongs to one agent, and Taskade EVE memory belongs to the whole workspace. To give an agent the workspace context, [attach the memory project as knowledge](#attach-memory-as-knowledge-to-another-agent), as [Agent Knowledge & Memory](../genesis-living-system-builder/ai-features/agent-knowledge.md) describes.
+
+### Does a bundle export include Taskade EVE memory?
+
+Yes, as ordinary projects. A [bundle](bundles.md) export takes every project that is not archived, but it does not keep the **Memory** tag. Your personal preferences note is never part of a bundle.
+
+---
+
 ## Next steps
 
 - [Action API guide](api-v2-reference.md): the v2 operations that these examples use.
 - [SDK Cookbook](sdk-cookbook.md): more end-to-end examples.
 - [Autonomous Agents](autonomous-agents.md): agents that run without a prompt.
 - [AI Agents in Learn Taskade](https://www.taskade.com/learn/agents): the in-app agent guide.
+- [Taskade EVE (Workspace AI Assistant)](https://help.taskade.com/en/articles/8958449-taskade-eve-workspace-ai-assistant): the help center article on Taskade EVE.
 
 ---
 

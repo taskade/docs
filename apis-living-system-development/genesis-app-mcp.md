@@ -5,6 +5,8 @@ description: >-
 
 # Hosted Taskade MCP
 
+The hosted Taskade MCP server at `https://www.taskade.com/mcp` lets an MCP client read and change your Taskade workspace and Taskade Genesis apps, with no install. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 Connect Claude, Codex, Cursor, VS Code, ChatGPT, or any MCP client to your Taskade workspace through the hosted server at `https://www.taskade.com/mcp`. You install nothing: add the URL, sign in, and your client can work with projects, tasks, agents, automations, App Kits, and Taskade Genesis app source. It can also ask Taskade EVE to build an app.
 
 {% hint style="info" %}
@@ -681,6 +683,24 @@ A tool error is a result with `isError: true`. The text block holds the message 
 
 An error with no `structuredContent.error` is a general failure. Read its text.
 
+## Frequently asked questions
+
+### Do I need to install anything to use the hosted Taskade MCP server?
+
+No, if your MCP client supports remote servers over HTTP. Add `https://www.taskade.com/mcp` to the client, then sign in with OAuth 2.0 or send a personal access token. A client that runs only local stdio servers can use the `mcp-remote` bridge.
+
+### What is the difference between hosted MCP and Workspace MCP?
+
+The hosted Taskade MCP server runs at `https://www.taskade.com/mcp`, and you install nothing. [Workspace MCP](workspace-mcp.md) (`@taskade/mcp-server`) is a local server that wraps REST API v1 in legacy mode and reads your token from `TASKADE_API_KEY`. To compare the MCP options, see [Which Taskade MCP do I want?](mcp-overview.md).
+
+### Which hosted MCP tools use AI credits?
+
+The tools `prompt_agent`, `run_flow` and `build_app` carry `taskade/billed: true` in their `_meta`. Each of these calls can use AI credits or count toward the monthly automation runs. A client can read the key and ask the user before the call.
+
+### Can an MCP client publish a Taskade Genesis app?
+
+No, the hosted server cannot publish an app that is not live yet, so use the **Publish** menu of the app in Taskade. If a live app uses **Auto Publishing**, each `write_file` edit starts a build that goes live by itself. A new app from Taskade EVE uses **Manual Publishing**, so a change stays a draft until the owner clicks **Update**.
+
 ## Set this up with your coding agent
 
 Paste this block into your coding agent to connect it.
@@ -699,6 +719,7 @@ Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Str
 - [Run your live app with AI](run-your-app-with-ai.md): run a Taskade Genesis app from a chat with Claude.
 - [Action API guide](api-v2-reference.md): the API that most hosted MCP tools mirror.
 - [Authentication](developers/authentication.md): personal tokens and OAuth 2.0 in detail.
+- [MCP Connectors (Model Context Protocol)](https://help.taskade.com/en/articles/13929698-mcp-connectors-model-context-protocol): the help center guide to both MCP directions.
 
 ---
 

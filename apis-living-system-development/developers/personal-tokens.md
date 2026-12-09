@@ -109,12 +109,27 @@ Match the message to a fix.
 | `"code": "UNAUTHORIZED"` after a password reset | The password reset revoked every personal access token of the account | Create a new token, then replace the old value everywhere that you use it. |
 | `Cannot create more than 5 personal access tokens.` | The account already has 5 tokens | Revoke a token that you do not use. |
 
+## Frequently asked questions
+
+### Does a Taskade personal access token expire?
+
+No. A personal access token works until you revoke it in the **Personal access tokens** list, or until a password reset revokes every token of the account.
+
+### Can I limit what a personal access token can do?
+
+No. A personal access token has no scopes, so it can do everything that the account of its owner can do. When your app acts for other users, use [OAuth 2.0](authentication.md), where each user approves access.
+
+### Does a personal access token work with Taskade Genesis apps?
+
+Yes. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The token reaches the data, the agents and the source of the app through REST API v1, Action API v2 and the [hosted Taskade MCP](../genesis-app-mcp.md).
+
 ## Next steps
 
 - [Quickstart](https://www.taskade.com/docs/getting-started/quickstart): use the token to create a project and add a task.
 - [Taskade API overview](api.md): every endpoint group that the token can call.
 - [Authentication](authentication.md): use OAuth 2.0 when your app acts for other users.
 - [Hosted MCP](../genesis-app-mcp.md): connect an MCP client with the token or with OAuth.
+- [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api): the help center guide to the personal API token.
 
 ---
 

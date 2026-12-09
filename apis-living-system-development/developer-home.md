@@ -1,15 +1,17 @@
 ---
 description: >-
-  Build on Taskade with REST API v1, Action API v2, OAuth 2.0, signed webhooks, agent embeds, and MCP.
+  The Taskade developer platform covers REST API v1, Action API v2, hosted MCP, OAuth 2.0, signed webhooks and agent embeds. Both APIs use one token.
 ---
 
 # Developer Platform
+
+The Taskade Developer Platform connects your code and AI tools to Taskade through two HTTP APIs, MCP servers, signed webhooks and agent embeds.
 
 Use the Taskade APIs to connect your app to Taskade. You can also build automations or connect AI tools.
 
 For the fastest start, [get a token](#get-a-token). Then [make your first call](#make-your-first-call).
 
-Many teams first build an app visually with [Taskade Genesis](https://www.taskade.com/create). Then they add to the app with the API.
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Many teams first build an app visually with [Taskade Genesis](https://www.taskade.com/create). Then they add to the app with the API.
 
 ## Before you start
 
@@ -189,6 +191,24 @@ Some `PAYMENT_REQUIRED` errors also have a `featureId` field. It names the plan 
 - **Internal tools** that connect Taskade to your company's systems
 - **Automation bots** that respond to events and keep projects in sync
 
+## Frequently asked questions
+
+### Does Taskade have a public API?
+
+Yes. Taskade has two public HTTP APIs: [REST API v1](comprehensive-api-guide/README.md) at `https://www.taskade.com/api/v1` and [Action API v2](api-v2-reference.md) at `https://www.taskade.com/api/v2`. Both APIs accept the same personal access token or OAuth 2.0 access token.
+
+### Can I use the Taskade API on the Free plan?
+
+Yes. REST API v1 and Action API v2 work on every plan, Free included. Signed webhooks and bundle export need Pro or above, and a call that the plan does not include returns `402` with `PAYMENT_REQUIRED`.
+
+### Where do I get a Taskade API key?
+
+Create a personal access token at [taskade.com/settings/api](https://www.taskade.com/settings/api), under **Personal access tokens**. The token starts with `tskdp_`, and one account can hold up to 5 tokens. See [Personal access tokens](developers/personal-tokens.md).
+
+### What is the rate limit of the Taskade API?
+
+The published limit is 40 requests per 60 seconds for each IP address. Read the `RateLimit-Remaining` and `RateLimit-Reset` headers for your live budget. After a `429`, wait for the number of seconds in `Retry-After`. See [Rate limits](comprehensive-api-guide/README.md#rate-limits).
+
 ## Next steps
 
 - [Quickstart](https://www.taskade.com/docs/getting-started/quickstart): create a project and add tasks in about five minutes.
@@ -196,6 +216,8 @@ Some `PAYMENT_REQUIRED` errors also have a `featureId` field. It names the plan 
 - [Taskade API overview](developers/api.md): the REST and Action APIs, side by side.
 - [Webhooks](webhooks.md): get an event when data changes, instead of polling.
 - [Taskade App Factory](https://www.taskade.com/apps): App Kits built with Taskade, as working examples.
+- [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api): the help center summary of the APIs, the tokens and hosted MCP.
+- [Taskade integrations](https://www.taskade.com/integrations): connect Taskade to other apps with no code.
 
 ---
 
