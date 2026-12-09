@@ -109,7 +109,7 @@ Create `.md` files directly in Taskade and use them as project sources:
 |---|---|
 | **Project editor** | Format tasks, checklists, and paragraphs inline |
 | **Import/Export** | Convert `.md` files to projects and vice versa |
-| **AI Project Studio** | Add `.md` files as context for AI-generated projects |
+| **AI Project** (AI Project Studio) | Add `.md` files as context for AI-generated projects |
 | **AI Agents** | Fine-tune agents using Markdown knowledge sources |
 | **Chat & Comments** | Format messages with Markdown syntax |
 | **Quick Add widget** | Add formatted notes and tasks |
@@ -179,7 +179,7 @@ PDFs can be processed automatically within automation flows:
 
 | Action | What It Does | Use Case |
 |---|---|---|
-| **Convert File to Text** (`pdf.convertToText`) | Converts PDF content to plain text | Extract text for AI analysis, data processing |
+| **Turn a file into text** (`pdf.convertToText`) | Converts PDF content to plain text | Extract text for AI analysis, data processing |
 | **Upload File to Media** | Saves a file from a URL to workspace Media | Archive incoming attachments |
 | **Add Knowledge to Agent** | Adds PDF content to agent knowledge | Auto-train agents on new documents |
 
@@ -187,7 +187,7 @@ PDFs can be processed automatically within automation flows:
 
 1. **Trigger:** New Email with PDF attachment (Gmail)
 2. **Action:** Loop through attachments
-3. **Action:** Convert PDF to text (`pdf.convertToText`)
+3. **Action:** Turn a file into text (`pdf.convertToText`)
 4. **Action:** AI summarizes the text (`ai.generate`)
 5. **Action:** Create task with summary in project
 6. **Action:** Notify team on Slack

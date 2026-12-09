@@ -81,7 +81,7 @@ One token works on every developer surface. The Workspace MCP server reads it fr
 | --- | --- |
 | REST API v1 | `Authorization: Bearer $TASKADE_TOKEN` |
 | Action API v2 | `Authorization: Bearer $TASKADE_TOKEN` |
-| Hosted MCP (`https://www.taskade.com/mcp`), every paid plan | `Authorization: Bearer` header, from a client that sets its own headers |
+| Hosted MCP (`https://www.taskade.com/mcp`), every plan, Free included | `Authorization: Bearer` header, from a client that sets its own headers |
 | Workspace MCP (`@taskade/mcp-server`) | The `TASKADE_API_KEY` environment variable |
 
 For OAuth 2.0 and the hosted MCP options, see [Authentication](authentication.md).
