@@ -86,7 +86,7 @@ Select one of these options:
 * **Use Template**: Start from a ready-made structure
 * **Import**: Import data from other tools
 
-The AI Project option uses AI credits. A new Free account starts with 0 AI credits. On Free, you earn free AI credits with referrals and invites, and you can upgrade any time.
+The AI Project option uses AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time. AI credits are earned, not granted at signup.
 {% endstep %}
 
 {% step %}

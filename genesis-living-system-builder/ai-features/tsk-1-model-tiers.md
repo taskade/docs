@@ -42,7 +42,7 @@ The picker shows every tier on every plan. To pin a tier, you must have the plan
 
 When you set your agent to **Auto**, TSK-1 sends each request to the right tier. A fast tier answers simple requests, and a deep tier answers hard requests. Auto is the default for new agents on every plan.
 
-**Every plan, Free included.** Auto is the default on every plan. A Free workspace starts with 0 AI credits. You earn free AI credits with referrals and invites, and you can upgrade at any time. Read [Credits & Billing](../../account-management/credits-and-billing.md).
+**Every plan, Free included.** Auto is the default on every plan. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time. AI credits are earned, not granted at signup. Read [Credits & Billing](../../account-management/credits-and-billing.md).
 
 If you pin an agent or automation **to one tier**, it stays on that tier until you change it. The tier definitions do not change. The models behind each tier can change when better models become available.
 
