@@ -90,7 +90,7 @@ These links cover the specs, examples, and support channels.
 | [Taskade API overview](api.md) | Every endpoint group, with Node.js, Python, and cURL examples |
 | [API best practices](api.md#best-practices) | Security, performance, pagination, caching, and retry with backoff. The published budget is 40 requests per 60 seconds. REST API v1 also has a limit for each account. Read the `RateLimit-*` headers for the live values |
 | [Autonomous agents guide](../autonomous-agents.md) | Agent use cases and architecture patterns |
-| [Sample app](https://github.com/taskade/taskade-sample-app) | A Taskade Genesis app example |
+| [App Kit template](https://github.com/taskade/app-kit-template) | A template for your own Taskade Genesis App Kit: projects, AI agents, automations and app UI as files that you edit and import into a workspace |
 | [Integration Kit](https://github.com/taskade/integrations) | Open-source code of the Taskade app on Zapier and the n8n node (`n8n-nodes-taskade` on npm), built on the public API. It also holds a Make app that is not listed on Make yet |
 | [Taskade App Factory](https://www.taskade.com/apps) | Taskade Genesis App Kits built by the community |
 | [GitHub repository](https://github.com/taskade/docs) | Documentation contributions and feature requests |
