@@ -9,10 +9,10 @@ This page explains Taskade MCP (Model Context Protocol) connectors: how AI tools
 
 ## Overview
 
-The **Model Context Protocol (MCP)** is an open standard that lets AI tools use the data and actions of other apps. Taskade uses MCP in two directions. Your AI tool can work in your workspace. Your automations and Taskade EVE can call other MCP servers.
+The **Model Context Protocol (MCP)** is an open standard that lets AI tools use the data and actions of other apps. Taskade uses MCP in two directions. Your AI tool can work in your workspace. Your automations, Taskade EVE, and your custom agents can call other MCP servers.
 
 {% hint style="info" %}
-**TL;DR:** With the hosted Taskade MCP server, Claude, ChatGPT, Cursor or VS Code can work in your workspace on **every paid plan**. Setup: [Taskade MCP Server](https://www.taskade.com/learn/connect/mcp-server). The other direction runs in an [automation](https://www.taskade.com/learn/automation/automations-execution), where the [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) calls a remote MCP server on every plan. Taskade EVE uses the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) of your workspace.
+**TL;DR:** With the hosted Taskade MCP server, Claude, ChatGPT, Cursor or VS Code can work in your workspace on **every plan, Free included**. Setup: [Taskade MCP Server](https://www.taskade.com/learn/connect/mcp-server). The other direction runs in an [automation](https://www.taskade.com/learn/automation/automations-execution), where the [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) calls a remote MCP server on every plan. Taskade EVE uses the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) of your workspace.
 {% endhint %}
 
 ## Keep the MCP Paths Apart
@@ -38,11 +38,11 @@ AI TOOL STARTS       TASKADE STARTS
 
 | Path | What it does | Plan |
 | --- | --- | --- |
-| Hosted MCP server | Your AI tool connects to `https://www.taskade.com/mcp` and works in your workspace | Every paid plan |
-| Open-source server | The `taskade/mcp` server runs on your computer with a personal access token | Every plan, Free included, in legacy mode (`--legacy`). The default mode needs a paid plan |
+| Hosted MCP server | Your AI tool connects to `https://www.taskade.com/mcp` and works in your workspace | Every plan, Free included, with a daily limit on tool calls |
+| Open-source server | The `taskade/mcp` server runs on your computer with a personal access token | Same as the hosted server by default. Every plan with `--legacy` |
 | Automation calls out | An automation uses the MCP Client connector to call a remote MCP server | Every plan, Free included |
 | Taskade EVE calls out | Taskade EVE uses a server from the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) tab of your workspace in chat | Every plan. Chat uses AI credits |
-| Custom agent calls out alone | A custom agent calls a remote MCP server with no automation | Not available in production |
+| Custom agent calls out | A custom agent uses its **MCP Client** tool with a server from the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) tab of your workspace | Every plan. Chat uses AI credits |
 
 ## Call Another MCP Server from Taskade
 
@@ -60,7 +60,7 @@ Add a step and pick the **MCP Client** connector. Then enter the address of the 
 
 Save the automation, then run it. The step lists the tools on that server and calls the tool that you pick.
 
-When the run shows the result of the tool, the setup is done. In production, a custom agent cannot connect to an outside MCP server alone. Let the agent decide, then give the call to an automation. Full setup: [MCP Client Integration](https://www.taskade.com/learn/connect/mcp-client-integration).
+When the run shows the result of the tool, the setup is done. A custom agent can also call a server from the MCP servers tab in chat with its **MCP Client** tool. It asks you before each call by default. Full setup: [MCP Client Integration](https://www.taskade.com/learn/connect/mcp-client-integration).
 
 ## Reach Workspace DNA and Your App
 
@@ -95,11 +95,11 @@ You must do some app jobs in Taskade. To publish an app that is not live yet, or
 
 | Path | Free | Paid plans |
 | --- | --- | --- |
-| Hosted MCP server | No | Yes |
-| Open-source server | Yes, with `--legacy` | Yes |
+| Hosted MCP server | Yes, 100 tool calls a day | Yes |
+| Open-source server | Yes | Yes |
 | Automation calls out | Yes | Yes |
 | Taskade EVE calls out | Yes | Yes |
-| Custom agent calls out alone (production) | No | No |
+| Custom agent calls out | Yes | Yes |
 
 MCP has no separate fee. If your AI tool starts an automation run, the run counts toward the monthly automation runs of your plan. Runs, agent questions, and Taskade EVE builds can use AI credits, the same as in Taskade. Read [Pricing](https://www.taskade.com/pricing).
 
@@ -108,7 +108,7 @@ MCP has no separate fee. If your AI tool starts an automation run, the run count
 <details>
 <summary>Which plans include MCP?</summary>
 
-The hosted Taskade MCP server is on every paid plan. The open-source `taskade/mcp` server on your computer works on every plan, Free included, when you start it with `--legacy`. An automation can call a remote MCP server on every plan, Free included, and so can Taskade EVE through the MCP servers tab. In production, a custom agent cannot call a remote MCP server on its own on any plan.
+The hosted Taskade MCP server is on every plan, Free included, with a daily limit on tool calls (100 a day on Free). The open-source `taskade/mcp` server on your computer works the same way, and on every plan with `--legacy`. An automation can call a remote MCP server on every plan, Free included, and so can Taskade EVE through the MCP servers tab. A custom agent can call a remote MCP server too, with its **MCP Client** tool.
 </details>
 
 <details>

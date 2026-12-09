@@ -100,13 +100,13 @@ The two inbound servers check access differently.
 
 | Server | Access check |
 | --- | --- |
-| [Hosted Taskade MCP](genesis-app-mcp.md) | Checks the plan of each workspace. Every paid plan has access. `list_spaces` leaves out workspaces without access |
+| [Hosted Taskade MCP](genesis-app-mcp.md) | Checks the plan of each workspace. Every plan has access, Free included, with a daily limit on tool calls. `list_spaces` leaves out workspaces without access |
 | `@taskade/mcp-server` (local) | By default, forwards to the hosted server and uses its plan check. In legacy mode (`--legacy`), inherits the authentication, permission, and availability rules of each API operation |
 
 An empty hosted `list_spaces` response can mean that the account has no accessible workspace with MCP enabled. In legacy mode, the local server reports access errors from the API operation it calls.
 
 
-The hosted server is on every paid plan (Starter and above). See the [pricing page](https://www.taskade.com/pricing) for the current plans.
+The hosted server is on every plan, Free included, with a daily limit on tool calls (100 a day on Free). See the [pricing page](https://www.taskade.com/pricing) for the current plans.
 
 
 
@@ -155,9 +155,9 @@ The MCP Client connector is shipped and ungated. It runs on every plan, includin
 When the remote server requires a token, add the optional bearer token.
 
 
-**An agent cannot reach an MCP server on its own.** Taskade has no per-agent MCP connector settings on any plan.
+**A custom agent can reach an MCP server with its MCP Client tool.** Add the **MCP Client** actions **List Tools** and **Call Tool** to the tools of the agent, with a server from the **MCP servers** tab. Each call waits for approval by default. Only an Owner, Admin, or Editor gets the tool in chat, and a public chat never gets it.
 
-To let an agent use a remote MCP tool, use an automation. Configure the agent to trigger an automation that has the MCP Client step. The automation gives the result back.
+An agent can also trigger an automation that has the MCP Client step. The automation gives the result back.
 
 The connector applies these connection rules:
 

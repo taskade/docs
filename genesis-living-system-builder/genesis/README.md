@@ -125,7 +125,7 @@ More answers are in the help center: [What is Taskade Genesis?](https://help.tas
 * [Getting Started](getting-started.md): build your first living system in 5 minutes
 * [Prompt Guide](prompt-guide.md): get better results from your prompts
 * [Run Your Business on Taskade Genesis](../run-your-business/README.md): take an app to production
-* [Hosted Taskade MCP](../../apis-living-system-development/genesis-app-mcp.md): on a paid plan, edit the source of your app from Claude, Cursor, or another IDE
+* [Hosted Taskade MCP](../../apis-living-system-development/genesis-app-mcp.md): on every plan, Free included, edit the source of your app from Claude, Cursor, or another IDE
 * [taskade.com/apps](https://www.taskade.com/apps): browse App Kits in Taskade App Factory
 
 ---

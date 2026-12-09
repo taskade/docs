@@ -34,4 +34,4 @@ Run `node .github/scripts/check-facts.mjs` and `node .github/scripts/check-twins
 * A capability count is never published. Write "multiple project views" and "built-in tools", not a number.
 * Do not name a specific AI model as the default. Write "frontier models from top AI labs". **Auto** is the default model.
 * Write "Taskade Genesis" and "Taskade EVE" on first mention.
-* Hosted MCP is inbound: an AI client works in Taskade. Outbound MCP runs in an automation with the MCP Client step. AI agents do not call outside MCP servers on their own.
+* Hosted MCP is inbound: an AI client works in Taskade. The hosted server works on every plan, Free included, with a daily limit on tool calls. Outbound MCP runs in an automation with the MCP Client step, in Taskade EVE chat, or in a custom agent with its MCP Client tool.
