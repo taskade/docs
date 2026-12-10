@@ -1,6 +1,6 @@
 ---
 description: >-
-  Find content in Taskade with global search, result tabs and filters, the command palette, and keyboard shortcuts.
+  Taskade search finds apps, projects, tasks, comments, agents and files across your workspaces, with Ctrl/Cmd + K, result tabs, filters and shortcuts.
 ---
 
 # Advanced Search & Discovery
@@ -19,7 +19,7 @@ When your workspace grows, it holds more projects, documents, and comments. Task
 
 * **🔍 Global Search**: Search your apps, projects, tasks, comments, agents, and files at the same time
 * **🎯 Smart Filters**: Narrow the results by type, status, location, and assignee
-* **🧠 Semantic Search**: Find results by meaning, not only by exact keywords
+* **🧠 Ranked Results**: A project whose title holds your words ranks first
 * **📱 Cross-Platform**: Search works the same way on web, desktop, and mobile
 * **⚡ Real-Time Results**: See results while you type
 * **🔗 Contextual Navigation**: Each result links to the matching content
@@ -72,7 +72,7 @@ Type plain keywords. To narrow the list, pick a result tab (**Apps**, **All**, *
 
 ### Content Type Filters
 
-Each tab above the results shows one type of content. **Apps** is the default tab.
+Each tab above the results shows one type of content. **All** is the default tab.
 
 | Tab | What it returns |
 | --- | --- |
@@ -89,7 +89,7 @@ Each tab above the results shows one type of content. **Apps** is the default ta
 Click **Show filters** to open the filter panel. Click **Hide filters** to close it.
 
 * **Status**: Turn on **Not Completed** to hide completed tasks
-* **Workspace & Teams**: Limit results to the workspaces, folders, and projects that you pick
+* **Workspace & Teams**: Limit results to the workspaces, apps, and projects that you pick
 * **Assigned to**: Show tasks assigned to you, unassigned tasks, or tasks assigned to a teammate
 
 Under the search box, hashtag chips show the hashtags in your current results. Click a chip to add that hashtag to your query.
@@ -103,6 +103,8 @@ If a search finds nothing on any tab except **Media**, Taskade shows a **Build i
 3. Edit the draft, then send it to Taskade EVE.
 
 Taskade EVE does not start until you send the message.
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. To start a build without a search, open [Create](https://www.taskade.com/create), or read [Getting Started with Taskade Genesis](../genesis/getting-started.md).
 
 ## Navigation Shortcuts and Commands
 
@@ -194,7 +196,7 @@ Taskade opens the selected item.
 
 ## AI-Powered Search Intelligence
 
-Taskade search uses semantic matching. It finds results by meaning, not only by exact keywords. It also finds text inside your uploaded files.
+A project whose title holds your words ranks first. Next come results that contain each word in full, then results that only start with your last word. Search also finds text inside your uploaded files.
 
 Search does not answer questions. To ask a question about your work in plain language, ask an [AI agent](../ai-features/ai-agents-getting-started.md) instead. For example, ask "Which tasks are overdue in the marketing project?"
 
@@ -276,7 +278,7 @@ Search does not answer questions. To ask a question about your work in plain lan
 
 #### Workspace Organization
 
-* **Logical Structure**: Put content in clear folders and projects
+* **Logical Structure**: Put content in clear apps and projects
 * **Clear Naming Conventions**: Agree on naming rules, and use them
 * **Regular Cleanup**: Archive or delete old content
 * **Search Training**: Show your team how to search well
@@ -341,8 +343,41 @@ Ask your team at regular intervals which content is hard to find. Then improve t
 * ✅ **Optimize for Mobile**: Make sure that search works well on your mobile devices
 
 {% hint style="info" %}
-**Pro Tip**: Search gives the best results in a well-organized workspace. Clear titles, tags, and folders help you and your team find content.
+**Pro Tip**: Search gives the best results in a well-organized workspace. Clear titles, tags, and apps help you and your team find content.
 {% endhint %}
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+
+## Clone a ready app
+
+Clone an App Kit, and search finds its projects, agents, and files with the rest of your workspace:
+
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
+
+Find more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### How do I search inside one project?
+
+Open the project and press **Ctrl/Cmd + F**. To search all your workspaces, press **Ctrl/Cmd + K** or click **🔍 Search** in the left navigation pane.
+
+### Can I run a recent search again?
+
+Yes. Open the Search page with an empty search box, then click a search under **Recent searches**. Click the **x** beside a search to remove it, or click **Clear** to remove all of them.
+
+### How do I see all keyboard shortcuts?
+
+Press **Ctrl/Cmd + Shift + /** to show all keyboard shortcuts in Taskade.
+
+Related pages: [Knowledge Organization](./knowledge-management.md), [Project Views](./project-views.md). Help center: [Search](https://help.taskade.com/en/articles/8958380-search), [Keyboard Shortcuts](https://help.taskade.com/en/articles/8958405-keyboard-shortcuts).
 
 ---
 

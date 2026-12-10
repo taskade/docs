@@ -9,6 +9,8 @@ description: >-
 
 ## Overview
 
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 Projects & Databases are the **Memory pillar** of your Workspace DNA — one of three pillars (Memory/Projects, Intelligence/Agents, Execution/Automations) forming the [Tree of Life architecture](../genesis/how-genesis-works.md#the-tree-of-life-architecture). They store, structure, and persist the information that powers every Taskade Genesis app, AI agent, and automation flow.
 
 > **DNA Impact:** Each project adds **+2 points** to your [Intelligence Score](../genesis/how-genesis-works.md#workspace-intelligence-score) (up to 10 projects = 20 points max from the Memory pillar).
@@ -46,6 +48,8 @@ When Taskade Genesis builds an app, it **automatically creates the database stru
 | **Course Platform** | Courses, Students, Enrollments | Title (text), Content (text), Progress (number), Grade (number), Status (select), Certificate issued (select) |
 
 > **Fully automatic:** You do not need to define these structures. Taskade Genesis reads your prompt and makes the databases and fields for you.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-22-smart-meal-planner.gif" alt="Meal planner app on a phone beside its Shopping List project, grouped by aisle with a Quantity field"><figcaption><p>A meal planner built with Taskade Genesis keeps its shopping list in a project, grouped by aisle (sample data). The screen can look different in the current app.</p></figcaption></figure>
 
 ---
 
@@ -185,6 +189,8 @@ AI agents interact with your databases as living knowledge:
 
 > **Dynamic knowledge:** When agents are connected to project databases, they always have the latest data — no re-training needed. See [Agent Knowledge & Memory](../ai-features/agent-knowledge.md#dynamic-knowledge-projects).
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/neon-crm-dashboard.jpg" alt="Neon CRM app built with Taskade Genesis: deal stage bubbles and a CRM Assistant chat with suggested questions about clients"><figcaption><p>A CRM app built with Taskade Genesis shows its deal pipeline beside a chat with its AI agent (sample data).</p></figcaption></figure>
+
 ---
 
 ## How Memory Powers Your Entire Workspace
@@ -217,6 +223,48 @@ AI agents interact with your databases as living knowledge:
 
 ---
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+
+Taskade Genesis makes the projects that the app needs, for example Leads, Orders or Invoices.
+
+---
+
+## Clone a ready app
+
+Clone an App Kit to get its projects and fields, then change them to fit your data. Browse more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
+* [Inventory Management Dashboard](https://www.taskade.com/apps/all/inventory-management-dashboard-94o8cjl33yz7z8ke)
+* [Simple Store Manager](https://www.taskade.com/apps/all/simple-store-manager-ujtqojrsimcct6io)
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+
+---
+
+## Frequently asked questions
+
+### How many projects can I create on the Free plan?
+
+Projects are unlimited on every Taskade plan, Free included. The Free plan sets other limits, such as 3 Taskade Genesis apps per workspace and 1 AI agent.
+
+### Which field types can a Taskade project use?
+
+A Taskade project can use text, number, date, select, relationship and password fields. For a team member, use the built-in **Assignee** field. For several labels on one record, use tags.
+
+### Can Taskade Genesis build the database for me?
+
+Yes. Taskade Genesis reads your prompt and makes the projects and fields that the app needs. You can then edit those projects like any other project.
+
+### Do AI agents need retraining after the data in a project changes?
+
+No. An AI agent with a connected project reads the latest data on its next reply. See [Agent Knowledge & Memory](../ai-features/agent-knowledge.md).
+
+---
+
 ## What's Next
 
 | Guide | What You'll Learn |
@@ -225,6 +273,12 @@ AI agents interact with your databases as living knowledge:
 | [Agent Knowledge & Memory](../ai-features/agent-knowledge.md) | Connect databases as agent knowledge |
 | [Adding Genesis Context](../genesis/adding-context.md) | Import data files to kickstart your databases |
 | [How Genesis Works](../genesis/how-genesis-works.md) | Understand how Memory fits in the Tree of Life |
+| [Project Views Explained](./project-views.md) | Show one project as a list, board, table, calendar and more |
+| [Workspace DNA](../genesis/workspace-dna.md) | How projects, AI agents and automations work together |
+| [Build an Internal Ops Dashboard](../run-your-business/build-an-ops-dashboard.md) | Build a dashboard on top of your project data |
+| [Projects & Databases (help center)](https://help.taskade.com/en/articles/12166149-projects-databases-the-memory-pillar) | The help center guide to project databases |
+| [Custom Fields (help center)](https://help.taskade.com/en/articles/9767679-custom-fields) | Add and change custom fields |
+| [Automations on taskade.com](https://www.taskade.com/automate) | Automations that write to your projects |
 
 ---
 

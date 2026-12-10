@@ -5,13 +5,15 @@ description: >-
 
 # Embed Taskade
 
+Taskade embeds put a project or a Taskade Genesis app on any website with an iframe, and show outside content inside a project.
+
 ---
 
 ## Overview
 
 You can embed a full Taskade project on your website or blog. When you change the project, your visitors **see the change at once**. You can also embed external content inside Taskade projects.
 
-> **Taskade Genesis connection:** Taskade Genesis apps can be embedded on any website using iframe. Published apps also support custom domains on Pro and up. See [Publish and Clone Your Apps](../community-and-sharing/publish-and-clone.md).
+> **Taskade Genesis connection:** Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Taskade Genesis apps can be embedded on any website using iframe. Published apps also support custom domains on Pro and up. See [Publish and Clone Your Apps](../community-and-sharing/publish-and-clone.md).
 
 ---
 
@@ -106,6 +108,49 @@ Taskade Genesis apps can be embedded on any website:
 | **Direct link** | Share the published app URL | All plans |
 | **Custom domain** | Point your domain to the app (CNAME) | Pro+ |
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-03-embed-apps-anywhere.gif" alt="Outline of an app built with Taskade Genesis that changes its layout from phone width to tablet width to desktop width"><figcaption><p>The illustration shows one app layout at phone, tablet and desktop widths.</p></figcaption></figure>
+
+---
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+
+After Taskade Genesis builds the app, publish it, then embed it or share its link.
+
+---
+
+## Clone a ready app
+
+Clone an App Kit, publish your copy, then embed it on your website. Browse more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79)
+
+---
+
+## Frequently asked questions
+
+### Which embed settings need a paid plan?
+
+Cover Image, Allow edit, Hide footer, Hide views and Hide copy need a workspace on a paid plan. The embed view, the size and the theme work on every plan.
+
+### Can visitors edit an embedded Taskade project?
+
+Yes, if you turn on **Allow edit** before you copy the embed code. With **Allow edit** off, the embed is View Only. **Allow edit** needs a workspace on a paid plan.
+
+### Do I need new embed code after I change the invite link?
+
+Yes. The embed code carries the share token of the project. If you regenerate or disable the invite link, copy the embed code again from the **Embed** tab.
+
+### Can I put a Taskade Genesis app on my own domain?
+
+Yes, on Pro and up. Pro includes up to 10 custom domains, and Business and up have no limit. See [Put Your App on Your Own Domain](../space-apps-guide/custom-domains.md).
+
 ---
 
 ## What's Next
@@ -115,6 +160,10 @@ Taskade Genesis apps can be embedded on any website:
 | [Editing & Formatting](./editing-formatting.md) | Format and style your project content |
 | [Markdown Support](./markdown.md) | Use Markdown in embedded projects |
 | [Taskade for Teams](./teams.md) | Share embedded projects with teams |
+| [Put Your App on Your Own Domain](../space-apps-guide/custom-domains.md) | Connect a custom domain to a Taskade Genesis app |
+| [Getting Started with Taskade Genesis](../genesis/getting-started.md) | Build your first app from one prompt |
+| [Embed Taskade (help center)](https://help.taskade.com/en/articles/8958448-embed-taskade) | The help center guide to embed codes |
+| [Create an app on taskade.com](https://www.taskade.com/create) | Describe an app and Taskade Genesis builds it |
 
 ---
 

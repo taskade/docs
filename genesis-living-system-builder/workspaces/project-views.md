@@ -1,6 +1,6 @@
 ---
 description: >-
-  Show one Taskade project as a List, Board, Table, Calendar, Mind Map, Gantt Chart, and more. Learn the field types and Fill with AI.
+  Taskade project views show the same project data as a List, Board, Table, Calendar, Mind Map, Gantt Chart and more, with custom fields and Fill with AI.
 ---
 
 # Project Views Explained
@@ -231,6 +231,46 @@ The REST and GraphQL APIs give you **only the data**. The view is a choice in th
 **[API Documentation →](https://www.taskade.com/api/documentation/)**
 
 **[REST API v1 Guide →](../../apis-living-system-development/comprehensive-api-guide/README.md)**
+
+## Project views in a Taskade Genesis app
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The app keeps its data in projects in your workspace. Open a data project to sort, filter, and group its rows in Table view, or pick another project view. Read [Projects & Databases](./projects-databases.md) to learn how an app uses its projects.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-22-neon-task-manager.gif" alt="A task manager app on a phone beside its Active Tasks project in Table view, where the Group menu groups the tasks by status"><figcaption><p>The tasks of a Taskade Genesis app live in a project that you can sort and group like any other project. The screen can look different in the current app.</p></figcaption></figure>
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+
+## Clone a ready app
+
+Clone an App Kit, then open its projects in the view that fits each job:
+
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r): deals by stage, a good fit for Board view
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd): tasks with owners and due dates, a good fit for Table view
+* [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7): income, expenses, and monthly budgets, a good fit for Table view
+
+Find more apps in the [Taskade App Factory](https://www.taskade.com/apps). To bring your own data into a project, read [Import](./import.md).
+
+## Frequently asked questions
+
+### Which Taskade project views need a paid plan?
+
+Gantt Chart, Actionsheet, and Org Chart need a paid plan. List, Board, Table, Mind Map, Docs, and Calendar work on every plan, Free included.
+
+### Does Taskade have a timeline view?
+
+Yes. The timeline is part of the Gantt Chart view, not a separate view. Open **More views** > **Gantt Chart** to see tasks on a timeline. Gantt Chart needs a paid plan.
+
+### How do I set the default view of a project?
+
+Open the project and pick a view. If you can edit the project, the view that you pick becomes its default view.
+
+Help center: [What Are Project Views?](https://help.taskade.com/en/articles/8958384-what-are-project-views), [Custom Fields](https://help.taskade.com/en/articles/9767679-custom-fields).
 
 ---
 

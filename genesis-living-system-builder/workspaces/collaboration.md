@@ -1,11 +1,11 @@
 ---
 description: >-
-  Collaborate in real time on Taskade with live co-editing, team chat, comments, video calls, presence, and async tools plus AI summaries and version history.
+  Taskade collaboration lets a team co-edit projects in real time, talk in project chat and comments, and work async with roles from Owner to Viewer.
 ---
 
 # Collaboration: Team Intelligence
 
-In Taskade, your team can work together at the same time or at different times. Use chat, video, presence and comments to stay aligned while you work in projects, agents and automations.
+In Taskade, your team can work together at the same time or at different times. Use chat, presence and comments to stay aligned while you work in projects, agents and automations.
 
 ## Real-Time Collaboration
 
@@ -83,7 +83,7 @@ Type your message and press **Enter** or click the **arrow button** to send it.
 {% step %}
 #### Create Private Project
 
-Create a new project in your private Workspace or Folder (not shared).
+Create a new project in your private workspace or app (not shared).
 {% endstep %}
 
 {% step %}
@@ -245,6 +245,10 @@ For confidential or one-on-one communications:
 * **Chat Backup**: Automatic preservation of conversation history
 
 ## Video Calls
+
+{% hint style="warning" %}
+Taskade removed built-in video calls on January 19, 2026. The lists below describe the old feature. To meet live, use your usual meeting tool, and keep the notes and tasks in the project.
+{% endhint %}
 
 **Integrated Video Calling**
 
@@ -635,7 +639,7 @@ Project Menu (⚙️) → Settings Tab → Chat/Comments Toggles → Save
 
 **Control your notifications:**
 
-**Activity Space Overview:** The Activity space aggregates updates across your folders and workspaces, including project updates, new comments, and due dates. Access it by clicking the bell icon (🔔) in the top-right corner.
+**Activity Space Overview:** The Activity space aggregates updates across your apps and workspaces, including project updates, new comments, and due dates. Access it by clicking the bell icon (🔔) in the top-right corner.
 
 **Clearing Unread Notifications:**
 
@@ -874,6 +878,48 @@ Receive intelligent responses based on the file's actual content
 * [Project Views](./project-views.md) - Visual collaboration tools
 * [Mobile Optimization](mobile-optimization.md) - Mobile collaboration features
 * [Workspaces](./) - Team organization and management
+* [Teams](./teams.md) - Workspace structure and roles from Owner to Viewer
+* [Media AI Chat](../ai-features/media-ai-chat.md) - Ask questions about your files
+* [Automations](../automation/README.md) - Send project updates to Slack and other tools
+
+Help center: [Real-Time Collaboration](https://help.taskade.com/en/articles/8958440-real-time-collaboration), [Chat and Messaging](https://help.taskade.com/en/articles/8958420-chat-and-messaging), [Project Comments](https://help.taskade.com/en/articles/8958421-project-comments).
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+
+## Clone a ready app
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Clone a portal App Kit to share project status with people outside your team:
+
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+
+Find more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/project-portal-dashboard.jpg" alt="A client project portal app built with Taskade Genesis, with active projects, recent messages and a portal assistant chat"><figcaption><p>A project portal app built with Taskade Genesis shows active projects, recent messages, and an assistant chat in one place (sample data).</p></figcaption></figure>
+
+## Frequently asked questions
+
+### How does Taskade support distributed teams?
+
+Taskade keeps comments, file attachments, and chat inside each project, so the context stays with the work. An @mention notifies a teammate. The bell icon opens the Activity space with project updates, new comments, and due dates.
+
+### Does Taskade have video conferencing?
+
+No. Taskade removed built-in video calls on January 19, 2026. Teams use real-time co-editing, project chat, comments, and shared file storage in Taskade, and meet live in their usual meeting tool.
+
+### Can Taskade send updates to Slack or another team chat?
+
+Yes. An [automation](../automation/README.md) can post a message to Slack when something changes in a project. Slack is a premium integration, so it needs a paid plan.
+
+### Can people outside my team work on a project?
+
+Yes. Invite a person to one project, or share a link with a role such as Viewer. A password on a project share link needs Pro or a higher plan.
 
 ---
 
