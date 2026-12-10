@@ -1,10 +1,12 @@
 ---
 description: >-
-  Build complete business apps from a plain-English description with Taskade Genesis: auto-generated databases, UIs, AI assistants, automations, and instant sharing.
+  Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Learn to build, share and change your first app.
 title: 'Chapter 5: Taskade Genesis - Building Apps with AI'
 ---
 
 # Chapter 5: Taskade Genesis - Building Apps with AI
+
+This chapter shows how to build, share and change a business app with Taskade Genesis. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 The earlier chapters covered workspaces, projects, AI agents, and automation. This chapter covers **Taskade Genesis**. Taskade Genesis builds a complete business app from a plain-English description.
 
@@ -108,7 +110,7 @@ flowchart TD
 
 Open Taskade. Your workspace home shows a prompt box at the center of the screen.
 
-The Free plan includes 3 Taskade Genesis apps and starts with 0 AI credits. If your Free account never had AI credits, Taskade EVE shows **Pick a plan to start building** at your first prompt. You can earn free AI credits with referrals and invites, or upgrade. To start with no plan, clone a free app kit from the [Taskade App Factory](https://www.taskade.com/apps).
+The Free plan includes 3 Taskade Genesis apps. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time. AI credits are earned, not granted at signup. If your Free account never had AI credits, Taskade EVE shows **Pick a plan to start building** at your first prompt. To start with no plan, clone a free app kit from the [Taskade App Factory](https://www.taskade.com/apps).
 {% endstep %}
 
 {% step %}
@@ -170,9 +172,27 @@ Taskade Genesis works for most business processes.
 * **Customer insights**: customer data with trend reports
 * **Market research**: survey distribution with answer reports
 
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+
+### Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then ask Taskade EVE to change it:
+
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+* [Inventory Management Dashboard](https://www.taskade.com/apps/all/inventory-management-dashboard-94o8cjl33yz7z8ke)
+
 ## The Power of Workspace DNA
 
 **Every app that Taskade Genesis builds uses the Workspace DNA of Chapter 1.**
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-10-29-your-tools-work.gif" alt="Expense splitter app with shared costs and balances, then the Expense Records project table that stores the same expenses"><figcaption><p>An expense tracker app made with Taskade Genesis keeps its records in a project table that you can edit (sample data). The screen can look different in the current app.</p></figcaption></figure>
 
 ### Intelligence Inheritance
 
@@ -317,6 +337,32 @@ You do not need to know these technical parts to build an app.
 **Well done.** You can now build a complete business app from a description.
 
 **Next:** [Chapter 6: Integrations](06_integrations.md) shows how to connect your apps and automations to 100+ business tools.
+
+## Frequently asked questions
+
+### Is Taskade Genesis free?
+
+Yes, the Free plan includes 3 Taskade Genesis apps. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+
+### Do I need to write code to build an app?
+
+No. You describe the app in plain English, and Taskade Genesis builds the data, the screens, the AI agents and the automations. On Pro and above, the Code tab shows the full code of the app.
+
+### Can people sign in to my Taskade Genesis app?
+
+Yes, App User sign-in works on every plan, Free included. To show each user only their own rows, open **Publish** and turn on **Private entries**. [Add login and roles to your app](../../genesis-living-system-builder/run-your-business/add-login-and-roles.md) shows how to test this with a test user.
+
+### Does a visit to my published app use AI credits?
+
+No. Page visits and form submissions on a published app use no credits. An AI agent chat or AI automation step that a visitor starts uses the credits of the workspace that owns the app.
+
+## Related pages
+
+* [Getting Started](../../genesis-living-system-builder/genesis/getting-started.md): build your first Taskade Genesis app, step by step.
+* [A Maker's Guide to AI Prompts](../../genesis-living-system-builder/genesis/prompt-guide.md): write prompts that give better apps.
+* [Publish and Clone Your Apps](../../genesis-living-system-builder/community-and-sharing/publish-and-clone.md): live links, custom domains and paid copies.
+* [What is Taskade Genesis?](https://help.taskade.com/en/articles/13930547-what-is-taskade-genesis) in the Taskade help center.
+* [Start building with Taskade Genesis](https://www.taskade.com/create) on taskade.com.
 
 ***
 

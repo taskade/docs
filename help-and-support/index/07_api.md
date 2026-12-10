@@ -100,7 +100,7 @@ Base URL: `https://www.taskade.com/api/v1`. Signed webhooks use API v2 (`/api/v2
 {% step %}
 #### Get Your API Key
 
-Go to [taskade.com/settings/api](https://www.taskade.com/settings/api), open **Personal access tokens**, and click **Create token**. The API works on every plan
+Go to [taskade.com/settings/api](https://www.taskade.com/settings/api), open **Personal access tokens**, and click **Create token**. The API works on every plan.
 {% endstep %}
 
 {% step %}
@@ -517,6 +517,8 @@ The official TypeScript SDK (`@taskade/sdk`) is in preview and **not yet publish
 * [**Workspace MCP Server**](https://github.com/taskade/mcp) — `@taskade/mcp-server` on npm; connect Claude Desktop, Cursor, and any MCP client to your workspace
 * [**Integration Kit**](https://github.com/taskade/integrations) — open-source Zapier and n8n actions & triggers built on this public API
 
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-mcp-hero-v3.gif" alt="An AI tool connects through the Taskade MCP server and adds follow-up tasks to a Taskade project."><figcaption><p>An AI tool sends one request through the Taskade MCP server, and three follow-up tasks appear in a Taskade project.</p></figcaption></figure>
+
 ### Development Tools
 
 **Accelerate your development:**
@@ -577,6 +579,31 @@ You do not have to know these technical details to use the API.
 * Equipment maintenance scheduling
 * Facility management systems
 * Smart building automation
+
+## Frequently asked questions
+
+### Which plan do I need for the Taskade API?
+
+The Taskade REST API v1 works on every plan, Free included. Signed webhooks need the Pro plan or higher.
+
+### How many personal access tokens can I create?
+
+An account can have up to 5 personal access tokens. You must verify your email address before you can create a token. Read [Personal Tokens](../../apis-living-system-development/developers/personal-tokens.md).
+
+### What is the rate limit of the Taskade API?
+
+The [published budget](../../apis-living-system-development/comprehensive-api-guide/README.md#rate-limits) is 40 requests per 60 seconds. Read the `RateLimit-*` headers for the live values. After a `429` response, wait for the number of seconds in the `Retry-After` header.
+
+### Do I need the API to build an app?
+
+No. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Use the API when your own code must read or change Taskade data.
+
+## Related Guides
+
+* [Authentication](../../apis-living-system-development/developers/authentication.md): personal access tokens and OAuth 2.0
+* [REST API v1 Reference](../../apis-living-system-development/comprehensive-api-guide/README.md): every endpoint, error and rate limit
+* [Which Taskade MCP Do I Want?](../../apis-living-system-development/mcp-overview.md): connect an AI client to your workspace
+* Help center: [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api)
 
 ## Your API-Enabled Ecosystem Becomes Limitless
 

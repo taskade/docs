@@ -6,6 +6,8 @@ title: 'Chapter 6: Integrations - Connecting Your Tools'
 
 # Chapter 6: Integrations - Connecting Your Tools
 
+Chapter 6 explains Taskade integrations: how to connect Slack, Google Workspace, HubSpot and other tools to automations and AI agents.
+
 In the last chapter, you built apps with Taskade Genesis. In this chapter, you connect Taskade to the other tools of your business. Taskade has 100+ integrations.
 
 ## What Problem Do Integrations Solve?
@@ -334,6 +336,53 @@ Taskade connects to each service through its API. It receives events through web
 * **E-commerce**: Inventory + Shipping + Customer Service
 * **Healthcare**: Patient Management + Scheduling + Compliance
 * **Education**: LMS + Communication + Assessment Tools
+
+## Build an App with Its Integrations
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Taskade Genesis builds the automations with the app, for example a Slack message for each new booking.
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/1793096715.gif" alt="Taskade EVE builds a CRM app from one prompt, with its data, an AI agent and a Monday email automation."><figcaption><p>One prompt builds a CRM app whose automation runs every Monday, asks the CRM agent for follow-ups and emails you the list (sample data).</p></figcaption></figure>
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+
+### Clone a ready app
+
+Clone a ready App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then make it yours:
+
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7): checks unpaid invoices every morning and drafts the right reminder for each
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq): AI scores each new lead, and a draft follow-up waits on every due lead
+
+## Frequently asked questions
+
+### Do integrations need a paid plan?
+
+Premium integrations, such as Slack, HubSpot, Salesforce and Gmail, need a paid plan. Pro integrations, such as Figma, Attio and Pipedrive, need Pro or above. The Free plan runs the standard connectors, with 10 automation runs per billing period.
+
+### How many integrations does Taskade have?
+
+Taskade has 100+ integrations. See the list on [taskade.com/integrations](https://www.taskade.com/integrations).
+
+### What happens when an integration step fails?
+
+Taskade retries a step after a short network error, a rate limit or a server error. To retry when an app is busy, check **Retry if this step fails**. To let the run go on, check **Continue if this step fails**.
+
+### Can an AI agent use an integration?
+
+Yes. You can add an integration, such as Slack, to an AI agent as a tool. Read [Tools for AI Agents](../../genesis-living-system-builder/ai-features/agent-tools.md).
+
+## Related Guides
+
+* [Integration Options](../../genesis-living-system-builder/automation/integrations.md): the ways to connect Taskade to other tools
+* [Integrations by App](../../genesis-living-system-builder/automation/comprehensive-integrations.md): the triggers and actions of each app
+* [Action & Trigger Reference](../../genesis-living-system-builder/automation/actions.md): every step that you can add
+* Help center: [Automations: The Execution Pillar](https://help.taskade.com/en/articles/8958467-automations-the-execution-pillar)
+* On taskade.com: [Integrations](https://www.taskade.com/integrations) and [Automations](https://www.taskade.com/automate)
 
 ## Your Connected Workspace
 

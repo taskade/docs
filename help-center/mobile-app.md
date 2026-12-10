@@ -6,13 +6,15 @@ description: >-
 
 # Mobile App
 
+The Taskade mobile app for iOS and Android lets you manage projects, tasks, AI agents and team sharing from your phone.
+
 ## Get Started on Mobile
 
 Taskade is available on **iOS** and **Android**. Download it from the [App Store](https://apps.apple.com/app/taskade-team-productivity/id1490048917) or [Google Play](https://play.google.com/store/apps/details?id=com.taskade.mobile).
 
 After you sign in, you see the same workspace structure as on desktop:
 
-**Workspaces** > **Folders / Apps** > **Projects** > **Tasks**
+**Workspaces** > **Apps** > **Projects** > **Tasks**
 
 Taskade syncs all your work automatically between your phone, tablet, and computer.
 
@@ -182,12 +184,60 @@ Taskade needs a live internet connection to open and sync your projects. There i
 
 ***
 
+## Use Taskade Genesis Apps on Your Phone
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Share the link of a published app, and people open it in the browser of their phone. The app keeps its data in projects in your workspace.
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-mobile-film-v2.gif" alt="The Taskade mobile app: describe an app in the prompt box, and Taskade Genesis builds it on the phone."><figcaption><p>Describe an app on your phone, and Taskade Genesis builds it.</p></figcaption></figure>
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+
+### Clone a ready app
+
+Clone a ready App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then make it yours:
+
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79): book color in stages, and track deposits and no-shows
+* [Simple Store Manager](https://www.taskade.com/apps/all/simple-store-manager-ujtqojrsimcct6io): run the orders and clients of a small shop
+
+***
+
+## Frequently asked questions
+
+### Is the Taskade mobile app free?
+
+Yes. You can download the app at no cost from the [App Store](https://apps.apple.com/app/taskade-team-productivity/id1490048917) or [Google Play](https://play.google.com/store/apps/details?id=com.taskade.mobile). Your workspace keeps the same plan on every device.
+
+### Does Taskade work offline on mobile?
+
+No. Taskade needs a live internet connection to open and sync your projects, and Quick Add cannot send a task while your phone is offline.
+
+### Do my changes sync between my phone and my computer?
+
+Yes. Taskade syncs your work between your phone, your tablet and your computer.
+
+### Where do I get the desktop app?
+
+Download the desktop app from [taskade.com/downloads](https://www.taskade.com/downloads). [Chapter 8: Mobile & Desktop](../help-and-support/index/08_mobile_desktop.md) explains how the apps work together.
+
+***
+
 ## Related Guides
 
 * [Getting Started with Taskade](../getting-started/)
 * [AI Agents Getting Started](../genesis-living-system-builder/ai-features/ai-agents-getting-started.md)
 * [Import & Export](import-and-export.md)
 * [Features Overview](../genesis-living-system-builder/genesis/README.md)
+* [AI Agent Teams](../genesis-living-system-builder/ai-features/agent-teams.md)
+* [Collaboration](../genesis-living-system-builder/workspaces/collaboration.md)
+* [Mobile](../genesis-living-system-builder/workspaces/mobile-optimization.md)
+* Help center: [Guide to Taskade Mobile](https://help.taskade.com/en/articles/8958558-guide-to-taskade-mobile) and [Is there an Android or an iOS mobile app for Taskade?](https://help.taskade.com/en/articles/8958668-is-there-an-android-or-an-ios-mobile-app-for-taskade)
+* [Taskade downloads](https://www.taskade.com/downloads)
 
 ---
 

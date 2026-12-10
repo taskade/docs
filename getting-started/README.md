@@ -5,9 +5,11 @@ description: >-
 
 # Quick Start Guide
 
+The Taskade Quick Start Guide shows how to sign up, build your first Taskade Genesis app from one prompt, and manage projects.
+
 ## What is Taskade?
 
-Taskade is an AI workspace. Your projects, AI agents, and automations work together in one place. Taskade Genesis builds a live app from one plain-English prompt. You do not write code.
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Your projects, AI agents, and automations work together in one place. You do not write code.
 
 **Start here:**
 
@@ -24,7 +26,7 @@ Taskade is an AI workspace. Your projects, AI agents, and automations work toget
 | Level | What it is | Example |
 | --- | --- | --- |
 | **Workspace** | Your top-level home. It has its own billing and members. | "My Company" |
-| **Apps** (Folders) | A group of projects. Each one can become a published app. | "Customer Portal" |
+| **Apps** (formerly Folders) | A group of projects. Each one can become a published app. | "Customer Portal" |
 | **Projects** | Your data: tasks, notes, documents, and databases. | "Lead Pipeline" |
 
 Each project holds **tasks**. A task is one line. It can have subtasks, a due date, an assignee, and notes.
@@ -37,6 +39,8 @@ Three parts work together in every workspace:
 
 Taskade calls these three parts Workspace DNA. Read more in [Workspace DNA](https://www.taskade.com/learn/genesis/workspace-dna).
 
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-loop-film-v4.gif" alt="Workspace DNA as a loop: memory feeds AI agents, agents start automations, and each run adds new memory."><figcaption><p>In Workspace DNA, memory feeds intelligence, intelligence triggers execution, and execution creates new memory.</p></figcaption></figure>
+
 ***
 
 ## Create Your Account (1 minute)
@@ -47,11 +51,13 @@ Taskade calls these three parts Workspace DNA. Read more in [Workspace DNA](http
 
 Your workspace home shows a prompt box. You describe what you want to build in that box.
 
-A Free workspace has 2 members, 3 Taskade Genesis apps, and 1 agent. A new Free account starts with 0 AI credits. On Free, you earn free AI credits with referrals and invites. You can upgrade at any time.
+A Free workspace has 2 members, 3 Taskade Genesis apps, and 1 agent. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time. AI credits are earned, not granted at signup.
 
 ## Build Your First App with Taskade Genesis (5 minutes)
 
 You describe an app in plain English. Taskade Genesis builds the screens, the data, and the automations. You can also [start your first app with Taskade Genesis](https://www.taskade.com/create) from your workspace.
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/1793096715.gif" alt="Taskade EVE builds a CRM app from one prompt, with its data, an AI agent and a Monday email automation."><figcaption><p>One prompt gives you a CRM app with its client data, an AI agent that finds follow-ups, and a Monday email automation (sample data).</p></figcaption></figure>
 
 {% stepper %}
 {% step %}
@@ -70,7 +76,7 @@ Pick a tool that you need this week:
 {% step %}
 **Find the Prompt Box**
 
-Your workspace home is where you start Taskade Genesis. You do not open a separate tab. The prompt box is at the center of your workspace home. Your projects and folders show as **app tiles** below it.
+Your workspace home is where you start Taskade Genesis. You do not open a separate tab. The prompt box is at the center of your workspace home. Your projects and apps show as **app tiles** below it.
 {% endstep %}
 
 {% step %}
@@ -121,6 +127,22 @@ On a new app, Taskade saves each change as a draft. Visitors see a change only a
 **No plan yet?** Clone a free app kit from the [Taskade App Factory](https://www.taskade.com/apps). A free kit clones at no cost, and the copy is yours to change.
 {% endhint %}
 
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+
+### Clone a ready app
+
+Clone a ready App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then make it yours. These App Kits match the app ideas in step 1:
+
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni): tracks clients and deals, from lead to closed
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x): a booking page where patients pick a service, a date and a time
+* [Inventory Management Dashboard](https://www.taskade.com/apps/all/inventory-management-dashboard-94o8cjl33yz7z8ke): tracks stock and shows the items to restock
+
 ## What to Do Next
 
 * Learn the model: [Workspace DNA](../genesis-living-system-builder/genesis/workspace-dna.md)
@@ -129,6 +151,10 @@ On a new app, Taskade saves each change as a draft. Visitors see a change only a
 * Add agents: [AI Agents Getting Started](../genesis-living-system-builder/ai-features/ai-agents-getting-started.md)
 * Add automations: [Automation Getting Started](../genesis-living-system-builder/automation/)
 * Put your app on your own domain: [Custom Domains & Branding](../genesis-living-system-builder/space-apps-guide/custom-domains.md)
+* Restore an earlier design of your app: [Version History](../genesis-living-system-builder/genesis/version-history.md)
+* Connect an AI tool to your workspace: [Connect an AI Agent](ai-agents.md)
+* Read the help center guides: [What is Taskade Genesis?](https://help.taskade.com/en/articles/13930547-what-is-taskade-genesis) and [Create Your First App](https://help.taskade.com/en/articles/11957643-create-your-first-app)
+* Install Taskade on your computer or phone: [Taskade downloads](https://www.taskade.com/downloads)
 
 ## Quick Start Checklist
 
@@ -149,7 +175,7 @@ Use this list to make sure that you know the basics:
 
 You do not have to build apps. Taskade also works as a project tool:
 
-1. **Create a project**: Open a workspace or a folder, then click **New Project**. Type a title, then start to type in the project.
+1. **Create a project**: Open a workspace or an app, then click **New Project**. Type a title, then start to type in the project.
 2. **Add tasks**: Each line is a task. Press TAB to indent a subtask.
 3. **Switch views**: Use **List**, **Board**, **Table**, and **Mind Map** at the top of a project. **Docs**, **Calendar**, **Gantt Chart**, **Actionsheet**, and **Org Chart** are under **More views**. Gantt Chart, Actionsheet, and Org Chart need a paid plan. The timeline is part of Gantt Chart.
 4. **Assign and schedule**: Click the **+** icon next to a task to open Add-Ons. Set a due date, assign the task, add a comment, or upload a file.
@@ -159,6 +185,24 @@ You do not have to build apps. Taskade also works as a project tool:
 {% hint style="info" %}
 **Do you have data in another tool?** You can import projects from Notion, Trello, Asana, and other tools. Read [Import & Export](../help-center/import-and-export.md).
 {% endhint %}
+
+## Frequently asked questions
+
+### Is Taskade free to start?
+
+Yes: the [Free plan](https://www.taskade.com/pricing) includes 2 workspace members, 3 Taskade Genesis apps and 1 AI agent. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+
+### Do I need to write code to build an app?
+
+No. You describe the app in plain English, and Taskade Genesis builds the screens, the data and the automations.
+
+### How long does Taskade Genesis take to build my first app?
+
+Taskade Genesis builds a first version in about 1 to 2 minutes. Then you change the app when you chat with Taskade EVE.
+
+### Can I undo a change to my app?
+
+Yes. [Version History](../genesis-living-system-builder/genesis/version-history.md) restores an earlier design and code of your app, and your data stays as it is.
 
 ## Need Help?
 

@@ -493,7 +493,7 @@ Taskade Genesis apps can do more with files than store uploads.
 {% endcode %}
 
 {% hint style="info" %}
-**File uploads go through every step.** When a form in your app has a file upload, the triggered automation gets the file. Taskade saves the file to the media library of your workspace. Later steps can read it, for example [Convert File to Text](../automation/actions.md). This step also reads scanned or image-only documents with vision OCR (text recognition).
+**File uploads go through every step.** When a form in your app has a file upload, the triggered automation gets the file. Taskade saves the file to the media library of your workspace. Later steps can read it, for example [Turn a file into text](../automation/actions.md). This step also reads scanned or image-only documents with vision OCR (text recognition).
 {% endhint %}
 
 ### Media as Agent Knowledge

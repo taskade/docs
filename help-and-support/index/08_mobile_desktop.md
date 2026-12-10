@@ -1,10 +1,12 @@
 ---
 description: >-
-  Use Taskade across iOS, Android, Mac, Windows, Linux, and web with real-time sync, voice commands, widgets, and browser extensions.
+  Taskade runs on the web, iOS, Android, Mac, Windows and Linux, and in browser extensions. Your workspace syncs in real time on every device.
 title: 'Chapter 8: Mobile & Desktop - Cross-Platform Productivity'
 ---
 
 # Chapter 8: Mobile & Desktop - Cross-Platform Productivity
+
+This chapter shows how to use Taskade on the web, iOS, Android, Mac, Windows and Linux, with one workspace that syncs on every device.
 
 In Chapter 7, you used the API. This last chapter shows how to use your **living workspace on all your devices**: phones, tablets, desktop computers, and web browsers.
 
@@ -185,6 +187,27 @@ Create a task on one device. Then make sure that the task appears on your other 
 {% endstepper %}
 
 Your workspace is now available on all your devices.
+
+## Build an App From Your Phone
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. After you sign in, the mobile app shows the same workspace as the web app, so you can type a prompt on your phone.
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-mobile-film-v2.gif" alt="A Taskade Genesis CRM app on a phone, then the Taskade prompt box where you describe the app that you want"><figcaption><p>On your phone, describe an app in the prompt box, and Taskade Genesis builds it (sample data).</p></figcaption></figure>
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+
+### Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then open it on your phone:
+
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni)
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79)
 
 ## Advanced Cross-Platform Techniques
 
@@ -439,6 +462,27 @@ Synchronization Best Practices:
 This chapter is the last chapter of the Taskade Tutorial. You learned about all parts of Taskade, from workspaces in Chapter 1 to cross-platform access in this chapter.
 
 **🎉 You completed the Taskade Tutorial.**
+
+## Frequently asked questions
+
+### Where do I download the Taskade apps?
+
+Open the [Taskade downloads page](https://www.taskade.com/downloads). It links the mobile apps for iOS and Android, the desktop apps for Mac, Windows and Linux, and the browser extensions for Chrome, Firefox and Edge.
+
+### Does the mobile app have the same features as the web app?
+
+After you sign in, the mobile app shows the web app for the home and workspace screens, with the same labels. A project in List view opens in the native editor of the mobile app.
+
+### Do published Taskade Genesis apps work on phones?
+
+Yes. A published Taskade Genesis app works in the browser of a computer, a tablet or a phone. Visitors open its link and do not need the Taskade app.
+
+## Related pages
+
+* [Mobile App](../../help-center/mobile-app.md): projects, tasks and AI agents on iOS and Android.
+* [Mobile Living Experience](../../genesis-living-system-builder/workspaces/mobile-optimization.md): widgets, Quick Add and apps that work well on phones.
+* [Chapter 5: Taskade Genesis](05_genesis.md): build your first app from one prompt.
+* [Guide to Taskade Mobile](https://help.taskade.com/en/articles/8958558-guide-to-taskade-mobile) in the Taskade help center.
 
 ***
 

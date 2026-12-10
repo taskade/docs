@@ -6,6 +6,8 @@ title: 'Chapter 2: Projects - Your Data Containers'
 
 # Chapter 2: Projects - Your Data Containers
 
+Chapter 2 explains Taskade projects: one tree of tasks, notes and data that you can show in multiple project views.
+
 Chapter 1 explained your workspace. This chapter explains **projects**. A project is the place where you keep your tasks, notes, and data. You can show one project in different layouts for different types of work.
 
 ## What Problem Do Projects Solve?
@@ -73,7 +75,7 @@ Each view shows the same tree in a different way:
 {% step %}
 #### Access Project Creation
 
-Open your workspace or folder. Then click **+** next to **Projects** in the sidebar.
+Open your workspace or app. Then click **+** next to **Projects** in the sidebar.
 {% endstep %}
 
 {% step %}
@@ -86,7 +88,7 @@ Select one of these options:
 * **Use Template**: Start from a ready-made structure
 * **Import**: Import data from other tools
 
-The AI Project option uses AI credits. A new Free account starts with 0 AI credits. On Free, you earn free AI credits with referrals and invites, and you can upgrade any time.
+The AI Project option uses AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time. AI credits are earned, not granted at signup.
 {% endstep %}
 
 {% step %}
@@ -145,6 +147,8 @@ Each view shows your data in a different way. This section tells you when to use
 | Write blog post | Backlog | Medium | 2024-02-15 | Mike |
 | Update database | Done | Low | 2024-01-30 | Alex |
 ```
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-07-17-generate-subspaces-with-ai-5.gif" alt="Leads table with priority, lead source and deal size columns, filtered by status and grouped by lead source"><figcaption><p>Filter and group a leads table to see each stage of your pipeline (sample data). The screen can look different in the current app.</p></figcaption></figure>
 
 ### Calendar View - Time Management
 
@@ -344,6 +348,47 @@ Custom Fields:
 ├── 📅 Sprint Calendar (Calendar View)
 └── 🏗️ Team Structure (Org Chart)
 ```
+
+## Turn a Project into an App
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The app keeps its data in projects like the ones in this chapter.
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+
+### Clone a ready app
+
+Clone a ready App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then make it yours:
+
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd): team tasks with owners, due dates and late labels
+* [Team Capacity Planner](https://www.taskade.com/apps/all/team-capacity-planner-qttq6maivthotsm4): shows who on your team is over capacity this week
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r): pipeline value, win rate and deals by stage on one screen
+
+## Frequently asked questions
+
+### Which project views need a paid plan?
+
+Gantt Chart, Actionsheet and Org Chart need a paid plan. List, Board, Table, Mind Map, Docs and Calendar work on every plan.
+
+### Does a new view copy or change my data?
+
+No. Each view shows the same project data, so a change of view does not copy or change your data.
+
+### Can I restore an earlier version of a project?
+
+Yes. Version history keeps earlier versions of a project for 7 days on Free, 30 days on Starter, 365 days on Pro, and 5 years on Business and above. Read [Project History](https://help.taskade.com/en/articles/8958529-project-history).
+
+## Related Guides
+
+* [Projects & Databases](../../genesis-living-system-builder/workspaces/projects-databases.md): projects as the memory of your workspace
+* [Project Views](../../genesis-living-system-builder/workspaces/project-views.md): each view and when to use it
+* [Import](../../genesis-living-system-builder/workspaces/import.md): import Markdown, Word, Excel, CSV and more into projects
+* Help center: [Create a Project](https://help.taskade.com/en/articles/8958370-create-a-project), [What Are Project Views?](https://help.taskade.com/en/articles/8958384-what-are-project-views) and [Custom Fields](https://help.taskade.com/en/articles/9767679-custom-fields)
 
 ## How Projects Change as You Work
 

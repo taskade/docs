@@ -1,6 +1,6 @@
 ---
 description: >-
-  Build Taskade automations with triggers, conditions, and actions. Connect projects, AI agents, and 100+ tools to do repeated work and follow-ups.
+  Taskade automations do repeated work for you: a trigger starts each run, and actions update projects, ask AI agents and use 100+ integrations.
 title: 'Chapter 4: Automation - Workflows on Autopilot'
 ---
 
@@ -71,7 +71,7 @@ flowchart TD
 {% step %}
 #### Open the Automation Builder
 
-In your workspace, open **Automations** in the sidebar. Start from scratch, or click **Create with AI** and describe the flow. You can also select a template. Another way is to click **Automate** at the top of a project.
+In your workspace, open **Automations** in the sidebar. Click **Create** to start from a blank automation, or click **Generate** and describe the flow. You can also click **Templates** to select a template. Another way is to click **Automate** at the top of a project.
 {% endstep %}
 
 {% step %}
@@ -170,6 +170,10 @@ The automation now does this work each time the trigger fires.
 * Schedule daily check-ins until the project is complete.
 
 ## Advanced Automation Techniques
+
+One automation can combine a schedule, a loop, an agent step and an approval.
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-automation-flow.gif" alt="A Taskade automation runs every day, loops over tasks, asks an AI agent, waits for approval and sends an email."><figcaption><p>This automation runs every day, finds tasks, and for each task asks an agent, waits for approval and sends an email.</p></figcaption></figure>
 
 ### Branches (Different Paths for Different Cases)
 
@@ -277,6 +281,26 @@ Every Monday at 9 AM:
 * **Changes**: You change the triggers, conditions, and steps based on what the runs show.
 * **More work, same setup**: The same automation handles more runs without more work from you.
 
+## Build Automations With Taskade Genesis
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Taskade Genesis builds the automations with the app, for example a Slack message for each new booking.
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+
+### Clone a ready app
+
+Clone an App Kit with its automations from the [Taskade App Factory](https://www.taskade.com/apps):
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq)
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79)
+
 ## Best Practices for Automation
 
 ### Start Simple
@@ -353,6 +377,32 @@ Lead enters system → Score lead quality → Assign to sales rep → Send perso
 * **One-click retry** runs a failed run again after you fix the cause.
 * **AI steps** let an agent make a decision inside the flow.
 * **Your edits** to triggers and steps apply to every later run.
+
+## Frequently asked questions
+
+### Do Taskade automations work on the Free plan?
+
+Yes. Automations run on every plan, Free included, with 10 runs for each billing period. Premium integrations need a paid plan, and webhook triggers need Pro or above.
+
+### How many automation runs does each plan include?
+
+Each billing period, Free has 10 runs, Starter has 350, Pro has 1,000, and Business, Max and Enterprise have 10,000. The whole workspace shares the runs.
+
+### Where do I see why an automation failed?
+
+Open the automation and click the **Runs** tab. Each run shows the data and the result of each step. After you fix the cause, run the failed run again.
+
+### Can an AI agent start an automation?
+
+Yes. An agent can run an automation as a tool. An automation can also ask an agent with an **Ask an agent** step.
+
+## Related Pages
+
+* [Automations Overview](../../genesis-living-system-builder/automation/README.md): triggers, steps and integrations in detail.
+* [Action & Trigger Reference](../../genesis-living-system-builder/automation/actions.md): the actions and triggers that you can add.
+* [Automation Recipes](../../genesis-living-system-builder/automation/recipes.md): flow outlines that you build in the automation editor.
+* [Automations: The Execution Pillar](https://help.taskade.com/en/articles/8958467-automations-the-execution-pillar) in the Taskade help center.
+* [Taskade automations](https://www.taskade.com/automate) and [100+ integrations](https://www.taskade.com/integrations) on taskade.com.
 
 **Next:** In [Chapter 5: Taskade Genesis](05_genesis.md), you use AI to build business apps from a description. You write no code.
 

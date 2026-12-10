@@ -1,9 +1,11 @@
 ---
 description: >-
-  Understand Taskade workspaces: the foundation that organizes projects, AI agents, and automations. Learn spaces, hierarchy, workspace types, and settings.
+  A Taskade workspace holds your projects, AI agents, automations and apps. Learn how spaces, plans, members and settings work inside a workspace.
 ---
 
 # Chapter 1: Workspaces - The Foundation
+
+A Taskade workspace is the home of your projects, AI agents, automations and apps, with its own members, plan and billing.
 
 This chapter explains the workspace, the base of all your work in Taskade. Your projects, AI agents and automations all live in a workspace.
 
@@ -67,6 +69,8 @@ When you create new projects or apps, they automatically inherit capabilities fr
 * **Connected Automations**: Workflows that span across projects
 * **Unified Knowledge**: Data that connects and learns across boundaries
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-10-23-your-workspace-dna.gif" alt="Maintenance tracker app with equipment cards and service history, then the Asset Registry project table that stores the same records"><figcaption><p>An app built with Taskade Genesis stores its records in projects, so each entry also shows in your workspace (sample data). The screen can look different in the current app.</p></figcaption></figure>
+
 ## Creating Your First Workspace (Step-by-Step)
 
 **Do these steps to make a workspace:**
@@ -98,6 +102,26 @@ Choose colors, icons, and settings that reflect your workspace's purpose and cul
 {% endstepper %}
 
 Your workspace is ready.
+
+## Build an App in Your Workspace
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The app keeps its records in projects of your workspace, and the Free plan includes 3 apps.
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+
+### Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then change it to fit your team:
+
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+* [Team Capacity Planner](https://www.taskade.com/apps/all/team-capacity-planner-qttq6maivthotsm4)
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
 
 ## Understanding Workspace Hierarchy (The Family Tree)
 
@@ -132,7 +156,7 @@ Each workspace runs on a plan. The plan sets how many members the workspace can 
 | **Starter**    | Individuals    | 3         | 10,000 credits/mo, premium integrations              |
 | **Pro**        | Small teams    | 10        | 50,000 credits/mo, AI Teams, custom domains, webhooks |
 | **Business**   | Growing teams  | Unlimited | 150,000 credits/mo, SSO/SAML, app analytics          |
-| **Max**        | Heavy AI use   | Unlimited | 400,000 credits/mo                                   |
+| **Max**        | Heavy AI use   | Unlimited | 600,000 credits/mo                                   |
 | **Enterprise** | Large orgs     | Unlimited | SCIM. Contact sales                                  |
 
 See [pricing](https://www.taskade.com/pricing) for current prices.
@@ -215,6 +239,27 @@ You do not have to know these technical details. Taskade does this work for you.
 You now know how a workspace is the base of all your work in Taskade.
 
 **Next chapter:** Read [Projects - Your Data Containers](02_projects.md) to learn how projects keep your data.
+
+## Frequently asked questions
+
+### What is the difference between a workspace and an app?
+
+A workspace is your top-level home, with its own members, plan and billing. An app groups projects, AI agents and automations inside a workspace, and each app can become a published Taskade Genesis app. This chapter calls an app a space, and older pages call it a folder or a team.
+
+### Who can invite people to a workspace?
+
+The Owner and the Admins of a workspace invite and remove members. Taskade has role-based access from Owner to Viewer: Owner, Admin, Editor, Checker and Viewer. Read [How do I invite someone to join my Workspace?](https://help.taskade.com/en/articles/8958654-how-do-i-invite-someone-to-join-my-workspace) for the steps.
+
+### What does a Free workspace include?
+
+A Free workspace includes 2 members, unlimited projects, 3 Taskade Genesis apps and 1 AI agent. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+
+## Related pages
+
+* [Workspaces Overview](../../genesis-living-system-builder/workspaces/README.md): projects, tasks, members and billing in one workspace.
+* [Taskade for Teams](../../genesis-living-system-builder/workspaces/teams.md): workspace structures and role-based access.
+* [Workspace DNA](../../genesis-living-system-builder/genesis/workspace-dna.md): how projects, AI agents and automations work together.
+* [What is a Workspace?](https://help.taskade.com/en/articles/8958652-what-is-a-workspace) in the Taskade help center.
 
 ***
 
