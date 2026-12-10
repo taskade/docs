@@ -9,9 +9,7 @@ The Taskade Quick Start Guide shows how to sign up, build your first Taskade Gen
 
 ## What is Taskade?
 
-Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
-
-Taskade is an AI workspace. Your projects, AI agents, and automations work together in one place. Taskade Genesis builds a live app from one plain-English prompt. You do not write code.
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Your projects, AI agents, and automations work together in one place. You do not write code.
 
 **Start here:**
 

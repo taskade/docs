@@ -6,8 +6,6 @@ title: 'Chapter 4: Automation - Workflows on Autopilot'
 
 # Chapter 4: Automation - Workflows on Autopilot
 
-Taskade automations do repeated work for you: a trigger starts each run, and the actions update projects, ask AI agents and send messages.
-
 In the earlier chapters, you made a workspace, projects, and AI agents. In this chapter, you connect them with **automation**. An automation does routine work for you when an event occurs.
 
 ## What Problem Does Automation Solve?

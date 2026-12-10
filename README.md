@@ -1,6 +1,6 @@
 ---
 description: >-
-  Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app. These docs cover apps, AI agents, automations, the API and MCP.
+  Taskade docs: build apps with Taskade Genesis, run AI agents and automations, and connect your code through the REST API and the MCP server.
 cover: .gitbook/assets/ss-api3.png
 coverY: 0
 ---

@@ -7,9 +7,7 @@ description: >-
 
 This Taskade tutorial teaches the basics in eight chapters: workspaces, projects, AI agents, automations, Taskade Genesis, integrations, the API, and mobile and desktop apps.
 
-Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
-
-**Taskade** is an AI workspace. Your projects, AI agents, and automations work together in one place. Taskade Genesis builds a live app from one plain-English prompt.
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Your projects, AI agents, and automations work together in one place.
 
 **Start here:**
 

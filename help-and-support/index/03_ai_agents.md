@@ -6,8 +6,6 @@ title: 'Chapter 3: AI Agents - Your Digital Team'
 
 # Chapter 3: AI Agents - Your Digital Team
 
-A Taskade AI agent is an assistant with one role that works in your workspace and answers from your knowledge.
-
 In this chapter, you add AI agents to your workspace. An AI agent is an assistant with one role. It answers from the knowledge and instructions that you give it.
 
 ## What Problem Do AI Agents Solve?
