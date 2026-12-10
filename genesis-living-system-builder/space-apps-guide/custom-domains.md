@@ -628,7 +628,7 @@ Yes. GenesisAuth sign-in works on apps at your own web address, with no more set
 
 ***
 
-### Support Resources
+## Support Resources
 
 * [**Custom Domain Setup Guide**](https://www.taskade.com/learn/genesis/custom-domains): step-by-step instructions
 * [**DNS Configuration Examples**](https://www.taskade.com/learn/genesis/custom-domains): guides for each registrar

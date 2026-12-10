@@ -6,8 +6,6 @@ description: >-
 
 # Is your app production-ready? A go-live checklist
 
-This go-live checklist lists what to check before real customers or your team use a Taskade Genesis app: secrets, sign-in, domain, publishing and credits.
-
 Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 Your app works. Before real customers or your team use it, do this checklist. Each item links to the page with the full steps. Start at the top and work down.

@@ -353,8 +353,6 @@ I want to [HOW YOU'LL USE THE DATA] so I can [BUSINESS OUTCOME].
 
 Yes. The Event Management Portal on this page tracks registrations, prep workflows and confirmations, and the Event Registration form collects attendee details. For more event apps, read [Events & Hospitality Apps](https://help.taskade.com/en/articles/13930143-events-hospitality-apps-taskade-genesis-templates) in the help center.
 
-<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-30-availability-heatmap-scheduler.gif" alt="Availability scheduler app on a phone with a Create New Event form, beside its Events Registry project"><figcaption><p>A scheduling app made with Taskade Genesis saves each new event to a project and comes with a scheduling agent. The screen can look different in the current app.</p></figcaption></figure>
-
 ### Can I clone the apps on this page?
 
 You can clone an app when its creator turned on **Let others clone**. A kit with a **PRO** badge needs a paid plan to clone. The **Try It** links open the live app.

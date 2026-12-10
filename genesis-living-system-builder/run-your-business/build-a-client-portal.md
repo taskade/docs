@@ -6,8 +6,6 @@ description: >-
 
 # Build a client or member portal in 10 minutes
 
-This guide shows how to build a client portal with Taskade Genesis, where each client signs in and sees only their own records.
-
 Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 **You describe the portal that you want, and Taskade Genesis builds it. Each client signs in. When you turn on Private entries, each client sees only their own records: their projects, their files, and their status.**
