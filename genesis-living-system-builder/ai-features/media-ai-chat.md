@@ -5,8 +5,6 @@ description: >-
 
 # Media AI Chat
 
-Media AI Chat in Taskade answers questions about your files, projects and media, such as PDFs, images, spreadsheets and YouTube videos.
-
 ---
 
 ## Overview

@@ -5,8 +5,6 @@ description: >-
 
 # AI Forms: Intelligent Data Collection
 
-Taskade AI Forms are forms that start an automation on each submission, so AI steps can read, sort and route every answer.
-
 With AI Forms, you can collect answers and act on them at once. Each submission starts an automation. The AI steps in that automation read each answer, sort it, and run the follow-up actions.
 
 {% hint style="success" %}

@@ -5,8 +5,6 @@ description: >-
 
 # Multi-Agents
 
-Multi-agent collaboration in Taskade lets several AI agents, each with its own knowledge and tools, work together on one project, chat or AI Team.
-
 ---
 
 ## Overview

@@ -5,8 +5,6 @@ description: >-
 
 # Advanced Automation Actions
 
-Advanced automation actions in Taskade cover loops, WhatsApp Business messages, HTTP response schemas, retries and error handling.
-
 This page shows how to repeat steps for each item in a list and send WhatsApp Business messages. It also shows how to read API responses and control what happens when a step fails.
 
 {% hint style="info" %}
