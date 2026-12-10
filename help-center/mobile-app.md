@@ -188,7 +188,7 @@ Taskade needs a live internet connection to open and sync your projects. There i
 
 Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Share the link of a published app, and people open it in the browser of their phone. The app keeps its data in projects in your workspace.
 
-<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-30-smart-wiki-docs-agent.gif" alt="Internal docs portal app on a phone that opens a Deployment Guide page, beside the workspace projects that hold the docs"><figcaption><p>Build a docs portal for your team, and keep every page in a project that you can edit.</p></figcaption></figure>
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-mobile-film-v2.gif" alt="The Taskade mobile app: describe an app in the prompt box, and Taskade Genesis builds it on the phone."><figcaption><p>Describe an app on your phone, and Taskade Genesis builds it.</p></figcaption></figure>
 
 ### Start with one prompt
 
