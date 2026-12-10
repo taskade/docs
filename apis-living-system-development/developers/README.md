@@ -25,6 +25,8 @@ Your code can reach four product areas.
 
 ## How Taskade Genesis differs from a code generator
 
+[Taskade Genesis](https://www.taskade.com/create) turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 **A code generator returns source code and a preview. Taskade Genesis returns a running app on a live workspace: the data, the agents, and the automations are part of the app.** This changes what your code connects to.
 
 With a code generator, you connect and manage the database, you add the AI feature yourself, you write and host the background jobs, and you deploy the preview. Taskade Genesis gives you each layer ready to use:
@@ -62,7 +64,7 @@ Each surface below reads or changes the same workspace data. Pick the row that m
 | **AI agents** | Create and manage agents. Add projects and media files as knowledge. Read the history of each conversation | [REST API v1 reference](https://www.taskade.com/docs/rest) |
 | **Prompt an agent** | Action API v2 adds `promptAgent`, with one verb for each endpoint | [Action API guide](../api-v2-reference.md) |
 | **Webhooks** | Signed event delivery to your endpoint, and inbound webhook triggers. Both need Pro and above | [Webhooks](../webhooks.md) |
-| **Hosted Taskade MCP** | Use your workspace from an MCP client, and edit Taskade Genesis app source from your IDE. Every paid plan | [Hosted MCP](../genesis-app-mcp.md) |
+| **Hosted Taskade MCP** | Use your workspace from an MCP client, and edit Taskade Genesis app source from your IDE. Every plan, Free included | [Hosted MCP](../genesis-app-mcp.md) |
 | **Workspace MCP** | [`@taskade/mcp-server`](https://github.com/taskade/mcp), a local MCP server for Claude, Cursor, and Claude Code | [Workspace MCP](../workspace-mcp.md) |
 | **TypeScript SDK** | Call the API from TypeScript with the built-in `fetch`. No package to install | [TypeScript SDK](../sdk-quickstart.md) |
 | **Bundles** | Export a whole app as a `.tsk` bundle (Pro and above), and import one into a workspace | [Bundles](../bundles.md) |
@@ -97,6 +99,20 @@ These links cover the specs, examples, and support channels.
 | [Status page](https://status.taskade.com/) | API uptime and service announcements |
 | [Contact support](https://www.taskade.com/contact) | Help from the Taskade team |
 
+## Frequently asked questions
+
+### Can I install a Taskade SDK from npm?
+
+No. `npm install @taskade/sdk` returns `404 Not Found`, because the package is not on the public npm registry. Call the Taskade API with the built-in `fetch`, as the [TypeScript SDK](../sdk-quickstart.md) page shows.
+
+### What are the rate limits of the Taskade API?
+
+The published budget is 40 requests per 60 seconds, and REST API v1 also has a limit for each account. Read the `RateLimit-*` response headers for the live values. Over the limit, the API returns `429` with the code `TOO_MANY_REQUESTS` and a `Retry-After` header in seconds.
+
+### Can the Taskade API start an automation?
+
+No, neither API has automation endpoints. To start an automation from your code, send a request to its **Webhook Received** trigger (Pro and above). An MCP client can also call `run_flow` on the [hosted Taskade MCP](../genesis-app-mcp.md) for an automation that is On and starts **When asked**.
+
 ## Next steps
 
 - [Quickstart](https://www.taskade.com/docs/getting-started/quickstart): make your first call, create a project, and add a task.
@@ -104,6 +120,7 @@ These links cover the specs, examples, and support channels.
 - [Personal access tokens](personal-tokens.md): create and protect the token that every surface uses.
 - [Authentication](authentication.md): use OAuth 2.0 when your app acts for other users.
 - [Webhooks](../webhooks.md): get an event when data changes.
+- [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api): the help center guide to API tokens, the REST API and hosted MCP.
 
 ---
 

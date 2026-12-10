@@ -8,7 +8,7 @@ description: >-
 Workspace MCP runs `@taskade/mcp-server` on your computer and connects your MCP client to your Taskade workspace. Since version 1.0.0, the local server forwards each request to the [hosted Taskade MCP](genesis-app-mcp.md) by default and serves the hosted tools. With `--legacy`, it serves the tools of version 0.2, which wrap [REST API v1](comprehensive-api-guide/README.md) and add a small set of Action API v2 tools.
 
 {% hint style="success" %}
-**Tip:** Most readers want the [hosted Taskade MCP](genesis-app-mcp.md) instead. It needs no install, signs in with OAuth, and can edit Taskade Genesis app source. If you are not sure, see [Which Taskade MCP do I want?](mcp-overview.md).
+**Tip:** Most readers want the [hosted Taskade MCP](genesis-app-mcp.md) instead. It needs no install, signs in with OAuth, and can edit Taskade Genesis app source. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. If you are not sure, see [Which Taskade MCP do I want?](mcp-overview.md).
 {% endhint %}
 
 {% hint style="warning" %}
@@ -24,7 +24,7 @@ You need a token and Node.js.
 | Token | A [personal access token](developers/personal-tokens.md) from [taskade.com/settings/api](https://www.taskade.com/settings/api) |
 | Runtime | Node.js 18 or later, with `npx` |
 | Client | An MCP client that runs local stdio servers: Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf |
-| Plan | Every paid plan in the default mode, as the hosted server. Any plan with `--legacy`: each legacy tool keeps the access rules of the API call that it makes. |
+| Plan | In the default mode, the plan rule of the hosted server: every plan, Free included, with a daily limit on tool calls. Any plan with `--legacy`: each legacy tool keeps the access rules of the API call that it makes. |
 
 ## What is MCP?
 
@@ -222,7 +222,7 @@ The legacy tool catalog follows [REST API v1](comprehensive-api-guide/README.md)
 
 ## Access Behavior
 
-In the default mode, Workspace MCP has the access rules of the hosted server, which allows paid workspaces only. A token of a Free account signs in, and each workspace tool answers that the workspace needs a paid plan. In legacy mode, Workspace MCP keeps the authentication, permission, and plan rules of each API operation that it calls.
+In the default mode, Workspace MCP has the access rules of the hosted server. It works on every plan, Free included, with a daily limit on tool calls. On Free, the account needs a verified email. In legacy mode, Workspace MCP keeps the authentication, permission, and plan rules of each API operation that it calls.
 
 - In legacy mode, the `subscribeWebhook` and `unsubscribeWebhook` tools call the legacy unsigned subscription operations.
 - The signed [Webhook Registration API](webhooks.md#webhook-registration-api) is a separate surface. This server has no tool for it.
@@ -236,12 +236,31 @@ Paste this block into your coding agent to connect it.
 Start the local Taskade MCP server with "npx -y @taskade/mcp-server" over stdio. Set the environment variable TASKADE_API_KEY to a personal access token from https://www.taskade.com/settings/api. First call list_spaces and report the workspaces you can see. Do not write anything until I confirm.
 ```
 
+## Frequently asked questions
+
+### What is the difference between Workspace MCP and hosted Taskade MCP?
+
+Workspace MCP runs `@taskade/mcp-server` on your computer over stdio. Hosted Taskade MCP runs at `https://www.taskade.com/mcp` with no install. In its default mode, Workspace MCP forwards each request to the hosted server. [Which Taskade MCP do I want?](mcp-overview.md) compares all the options.
+
+### How do I keep the old tool names, such as `workspacesGet`?
+
+Add `--legacy` to `args`, or set `TASKADE_MCP_LEGACY=1`. You can also pin `@taskade/mcp-server@0.2.1`. Legacy mode stays for one major version.
+
+### Can I use Workspace MCP with ChatGPT?
+
+No. ChatGPT connects only to remote MCP servers, so it cannot start this local server. Connect ChatGPT to the [hosted Taskade MCP](genesis-app-mcp.md#chatgpt) instead.
+
+### Where does the server read the token from?
+
+The server reads the personal access token from the `TASKADE_API_KEY` environment variable. Create the token at [taskade.com/settings/api](https://www.taskade.com/settings/api). Keep it out of every config file that you commit. [Workspace MCP: Advanced](workspace-mcp-advanced.md) has more security steps.
+
 ## Next steps
 
 - [Workspace MCP: Advanced](workspace-mcp-advanced.md): token scoping, rate limits, troubleshooting, and security.
 - [Hosted Taskade MCP](genesis-app-mcp.md): the no-install server with OAuth and app source editing.
 - [REST API guide](comprehensive-api-guide/README.md): the endpoints that the legacy tools call.
 - [github.com/taskade/mcp](https://github.com/taskade/mcp): the source code of the server.
+- [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api): the help center summary of the APIs, the tokens and hosted MCP.
 
 ---
 

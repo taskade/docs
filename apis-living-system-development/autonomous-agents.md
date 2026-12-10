@@ -1,6 +1,6 @@
 ---
 description: >-
-  Build agents that run without per-request prompting: automations, Agent Teams, and cross-agent invocation.
+  An autonomous agent in Taskade runs on a trigger, not a prompt. Build one with automations, AI Teams and agent-to-agent chains, then track its runs.
 ---
 
 # Autonomous Agents
@@ -298,13 +298,31 @@ Each building block has an exact plan gate.
 | **Every few minutes** schedule | **Every paid plan** |
 | **Webhook Received** trigger and the webhook registration API | **Pro and above** |
 | AI Teams (**Ask an agent team**) | **Pro and above** |
-| Hosted Taskade MCP (inbound: Claude or Cursor reach your workspace) | **Every paid plan** |
+| Hosted Taskade MCP (inbound: Claude or Cursor reach your workspace) | **Every plan, Free included**, with a daily limit on tool calls |
 | MCP Client connector (outbound: an automation calls a remote MCP server) | **Every plan, Free included** |
-| An agent that connects to an outside MCP server | **Not available.** Use the MCP Client connector in an automation |
+| An agent that connects to an outside MCP server | **Every plan, Free included.** The agent uses its **MCP Client** tool with a server from the **MCP servers** tab |
 
 {% hint style="info" %}
 **Note:** Plan gates can change between releases. See [pricing](https://www.taskade.com/pricing) for the current matrix.
 {% endhint %}
+
+## Frequently asked questions
+
+### Which plan do I need for an autonomous agent?
+
+[Automations](../genesis-living-system-builder/automation/README.md) run on every plan, and Free includes 10 runs per billing period. The **Ask an agent team** step and the **Webhook Received** trigger need the Pro plan or above.
+
+### Does a scheduled agent start at the exact minute?
+
+No. Taskade spreads the start times of schedules. A schedule that runs every hour or less often starts up to 30 minutes after the set time.
+
+### What happens when an autonomous agent keeps failing?
+
+After 5 failed runs in a row, Taskade turns off the automation and sends an email to its owners. A successful run sets the count back to zero.
+
+### Can a Taskade Genesis app run an autonomous agent?
+
+Yes. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. An automation in the app can run its agents on a schedule or an event, with the patterns on this page.
 
 ## Next steps
 
@@ -313,6 +331,9 @@ Each building block has an exact plan gate.
 - [SDK Cookbook](sdk-cookbook.md): copy patterns for retries, pagination, and tests.
 - [Long-Term Memory](long-term-memory.md): see where an agent's memory lives.
 - [Autonomous AI Agents](https://www.taskade.com/learn/agents/autonomous): build the same patterns in the app.
+- [AI Agent Teams](../genesis-living-system-builder/ai-features/agent-teams.md): how a team picks the agent that answers.
+- [AI Agent Automation](https://help.taskade.com/en/articles/9314182-ai-agent-automation): the help center article on agents in automations.
+- [AI agents on taskade.com](https://www.taskade.com/ai/agents): what custom AI agents do.
 
 ---
 

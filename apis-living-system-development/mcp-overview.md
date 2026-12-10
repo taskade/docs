@@ -5,10 +5,12 @@ description: >-
 
 # Which Taskade MCP Do I Want?
 
-Taskade uses MCP in two directions. Choose a path by what starts the connection: an AI client that connects to Taskade, or a Taskade automation or Taskade EVE that calls out.
+This page helps you choose a Taskade MCP path: the hosted server, the Workspace MCP server, or a call from Taskade to another MCP server.
+
+Taskade uses MCP in two directions. Choose a path by what starts the connection: an AI client that connects to Taskade, or a Taskade automation, Taskade EVE, or a custom agent that calls out.
 
 {% hint style="info" %}
-**In short:** To use Taskade from Claude, Codex, Cursor, VS Code, or ChatGPT, use the [hosted Taskade MCP](genesis-app-mcp.md) at `https://www.taskade.com/mcp` (paid plans). To call another MCP server from Taskade, use the [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) in an automation (every plan).
+**In short:** To use Taskade from Claude, Codex, Cursor, VS Code, or ChatGPT, use the [hosted Taskade MCP](genesis-app-mcp.md) at `https://www.taskade.com/mcp` (every plan, Free included). To call another MCP server from Taskade, use the [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) in an automation (every plan).
 {% endhint %}
 
 ## Pick a path in two questions
@@ -28,12 +30,14 @@ Answer the questions from the top. Stop at the first match:
       ├── Yes ──▶ Workspace MCP (local stdio)
       │           with --legacy
       └── No ───▶ Hosted Taskade MCP
-                  (every paid plan)
+                  (every plan)
 ```
 
 ## Inbound: an AI client connects to Taskade
 
 If you need a REST API v1 operation that the hosted server does not expose, use Workspace MCP with `--legacy`. Otherwise, use the hosted server.
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-mcp-hero-v3.gif" alt="An AI tool connects through the Taskade MCP server and adds follow-up tasks to a Taskade project"><figcaption><p>In inbound MCP, an AI client works in your workspace, for example to add follow-up tasks to a project.</p></figcaption></figure>
 
 | I want to | Use | Where and auth |
 |---|---|---|
@@ -46,7 +50,7 @@ If you need a REST API v1 operation that the hosted server does not expose, use 
 | --- | --- | --- |
 | Install | None | `npx -y @taskade/mcp-server` |
 | Sign-in | OAuth 2.0 with PKCE, or a personal access token | A personal access token in `TASKADE_API_KEY` |
-| Plan | Every paid plan (Starter and above) | Default: every paid plan. With `--legacy`: the access rules of each API call |
+| Plan | Every plan, Free included, with a daily limit on tool calls | Default: the plan rule of the hosted server. With `--legacy`: the access rules of each API call |
 | Edits Taskade Genesis app source | Yes | Default: yes. With `--legacy`: no |
 | Surface | Most of the Action API v2 | Default: the hosted tools, forwarded to the hosted server. With `--legacy`: REST API v1, plus some Action API v2 tools |
 
@@ -62,7 +66,7 @@ Neither server publishes an app that is not live yet. The workspace owner can ma
 
 ## Outbound: Taskade calls another MCP server
 
-Two parts of Taskade can call another MCP server: an automation and Taskade EVE.
+Three parts of Taskade can call another MCP server: an automation, Taskade EVE, and a custom agent.
 
 | I want to | Use | Where and auth |
 |---|---|---|
@@ -70,8 +74,8 @@ Two parts of Taskade can call another MCP server: an automation and Taskade EVE.
 
 - The MCP Client connector runs on every plan, including Free.
 - In chat, Taskade EVE can call the tools of the MCP servers that your workspace connects on the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) tab.
-- In production, a custom agent cannot call an outside MCP server directly.
-- To use a remote MCP tool, a custom agent must trigger an automation that has an **MCP Client** step. The automation returns the result.
+- A custom agent can call a server from the **MCP servers** tab with its **MCP Client** tool. Each call waits for approval by default. Only an Owner, Admin, or Editor gets the tool in chat, and a public chat never gets it.
+- A custom agent can also trigger an automation that has an **MCP Client** step. The automation returns the result.
 - For services without MCP, Taskade has [100+ native integrations](https://www.taskade.com/integrations). Premium integrations, for example Slack, Gmail, and Notion, need a paid plan.
 
 ## Set this up with your coding agent
@@ -80,9 +84,23 @@ Paste this block into your coding agent to connect it.
 
 {% code overflow="wrap" %}
 ```text
-Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Streamable HTTP. If you support interactive sign-in, use OAuth 2.0 with PKCE and dynamic client registration. If you can only send headers, send "Authorization: Bearer <token>" with a personal access token from https://www.taskade.com/settings/api. The workspace must be on a paid Taskade plan. First call list_spaces and page until hasNextPage is false. Then call inspect_space on one workspace and report what you can see. Do not write anything until I confirm.
+Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Streamable HTTP. If you support interactive sign-in, use OAuth 2.0 with PKCE and dynamic client registration. If you can only send headers, send "Authorization: Bearer <token>" with a personal access token from https://www.taskade.com/settings/api. Any Taskade plan works, Free included, with a daily limit on tool calls. First call list_spaces and page until hasNextPage is false. Then call inspect_space on one workspace and report what you can see. Do not write anything until I confirm.
 ```
 {% endcode %}
+
+## Frequently asked questions
+
+### What is the difference between hosted Taskade MCP and Workspace MCP?
+
+Hosted Taskade MCP runs at `https://www.taskade.com/mcp`, needs no install, and signs in with OAuth 2.0 or a personal access token. Workspace MCP is the npm package `@taskade/mcp-server`, which runs on your computer over stdio with a token in `TASKADE_API_KEY`. Since version 1.0.0, it forwards each request to the hosted server by default.
+
+### Can an AI client build a Taskade Genesis app over MCP?
+
+Yes. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Hosted Taskade MCP can ask Taskade EVE to build one. You click **Run** in the open Taskade tab, and the build uses AI credits.
+
+### Can an MCP server publish my app?
+
+No. Neither MCP server publishes an app that is not live yet. An edit to an app that is already live can go live on its own.
 
 ## Next steps
 
@@ -92,6 +110,9 @@ Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Str
 - [Workspace MCP](workspace-mcp.md): install the local server.
 - [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration): call another MCP server from an automation.
 - [Taskade API overview](developers/api.md): every Taskade API surface on one page.
+- [Run your live app with an AI client](run-your-app-with-ai.md): read and update the data of a Taskade Genesis app from chat.
+- [Workspace MCP: Advanced](workspace-mcp-advanced.md): token scope, rate limits, and troubleshooting.
+- [MCP Connectors (Model Context Protocol)](https://help.taskade.com/en/articles/13929698-mcp-connectors-model-context-protocol): the help center article on both MCP directions.
 
 ---
 

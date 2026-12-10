@@ -1,11 +1,13 @@
 ---
 description: >-
-  Export and import complete Taskade Genesis apps and workspaces as portable bundles.
+  Use the Taskade API to export a Taskade Genesis app or workspace as a JSON or .tsk bundle and import it into another workspace.
 ---
 
 # Bundles & App Kits
 
 Export a whole Taskade Genesis app or workspace as a bundle, then import it into another workspace with the REST API or the Action API. A **bundle** is a portable snapshot of projects, agents, automations, templates, media, and app source.
+
+[Taskade Genesis](https://www.taskade.com/create) turns one prompt into a live, hosted app with its own data, AI agents and automations. A bundle holds each of these parts, plus the source files of the app.
 
 You can move bundles between workspaces, accounts, and environments. Bundles support app sharing, backups, and community App Kits.
 
@@ -310,6 +312,24 @@ Read the live `X-Rate-Limit-*` response headers for the current request budget. 
 - **Distribute through the community.** Publish a `.tsk` so others can import a working app.
 - **Create templates.** Build once. Export the bundle. Import it for a fresh copy.
 
+## Frequently asked questions
+
+### What is the difference between a bundle and an App Kit?
+
+An App Kit is an app that a creator shares in the [Taskade App Factory](https://www.taskade.com/apps), and other people clone it into their own workspace. A bundle is the JSON object or `.tsk` file that you export and import with the Taskade API. An MCP client can find and copy an App Kit with the `search_kits` and `clone_kit` tools of the [hosted Taskade MCP](genesis-app-mcp.md).
+
+### Which plan can export a bundle?
+
+A source workspace on Pro or higher can export a bundle, and a Free or Starter workspace gets `402`. Import works on every plan for projects, templates and media, and the limits in [Import behavior](#import-behavior) apply to agents, apps, automations and agent teams.
+
+### Does an import overwrite my existing projects or agents?
+
+No. An import always creates new resources, and it never overwrites a project, an agent, an automation or an app. The response lists how many projects, automations, agents, templates, media items and apps the import created.
+
+### Can I export a Taskade Genesis app without the API?
+
+Yes. In the **Publish** menu of the app, click **Download .tsk** (Pro and above) to save a `.tsk` file. For each step, see [Export Apps as .tsk Files](https://www.taskade.com/learn/genesis/tsk-export).
+
 ***
 
 ## Next steps
@@ -318,6 +338,8 @@ Read the live `X-Rate-Limit-*` response headers for the current request budget. 
 * [Authentication](developers/authentication.md): get your API token.
 * [REST API guide](comprehensive-api-guide/README.md): the v1 bundle endpoints and rate limits.
 * [Outbound MCP](workspace-mcp-advanced.md#outbound-mcp-the-mcp-client-connector): call a remote MCP server's tools from an automation in your imported app.
+* [Taskade API overview](developers/api.md): every endpoint group of the Taskade API.
+* [Builder Community & App Kits](https://help.taskade.com/en/articles/13930561-builder-community-app-kits): preview an App Kit and clone it in Taskade.
 
 ---
 

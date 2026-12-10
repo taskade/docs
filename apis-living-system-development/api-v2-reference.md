@@ -1,9 +1,11 @@
 ---
 description: >-
-  The Action API v2 sends each operation as a POST to a named endpoint. Read the calls, limits and errors, then make your first call.
+  The Taskade Action API v2 runs each operation as a JSON POST to a named endpoint. See authentication, the main calls, pagination, rate limits and errors.
 ---
 
 # Action API Guide
+
+This guide explains how to call the Taskade Action API v2: authentication, the calling convention, the main operations, pagination, rate limits and errors.
 
 The Taskade Action API **v2** is an **action-based** API. Each operation sends a JSON body with `POST` to a named endpoint.
 
@@ -459,6 +461,8 @@ The response returns the updated agent as `{ ok, item: { id, name, space_id, dat
 
 ### Export / import a bundle
 
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 **`POST /exportBundle`** returns a portable Taskade Genesis app bundle. **`POST /importBundle`** installs one. Export needs the Pro plan or higher.
 
 See [Bundles & App Kits](bundles.md) for the full schema, the binary `.tsk` variants, and the plan errors.
@@ -594,6 +598,24 @@ Never retry on `400`, `401`, `403`, or `404`. Fix the request first.
 - **Replace personal tokens** at regular intervals. You can have up to 5 at a time.
 - **Encrypt stored refresh tokens.** They stay valid for a long time.
 
+## Frequently asked questions
+
+### Does Taskade have an API?
+
+Yes. Taskade has two public HTTP APIs: [REST API v1](comprehensive-api-guide/README.md) at `https://www.taskade.com/api/v1` and the Action API v2 at `https://www.taskade.com/api/v2`. Both APIs use the same authentication.
+
+### Is the Taskade Action API v2 a REST API?
+
+No. Each Action API v2 operation is a `POST` with a JSON body to a named endpoint, for example `/listSpaces`. Only media downloads, bundle downloads and webhook registration use REST-style paths.
+
+### Can the Taskade API create and complete action items?
+
+Yes. The Action API v2 adds tasks with `createTask` and completes a task with `completeTask`. `assignTask` and `setTaskDate` set the assignee and the date of a task.
+
+### Where do I create a Taskade API token?
+
+Create a [personal access token](developers/personal-tokens.md) at [taskade.com/settings/api](https://www.taskade.com/settings/api). You can have up to 5 personal tokens at a time. For an app that acts for other users, use an OAuth 2.0 access token, as [Authentication](developers/authentication.md) explains.
+
 ## Next steps
 
 - [Action API reference](https://www.taskade.com/docs/actions): every v2 operation, with its body and response.
@@ -601,6 +623,7 @@ Never retry on `400`, `401`, `403`, or `404`. Fix the request first.
 - [Authentication](developers/authentication.md): OAuth 2.0 for apps that act for other users.
 - [Webhooks](webhooks.md): register a signed webhook with `POST /api/v2/webhooks`.
 - [Bundles and App Kits](bundles.md): export and import a Taskade Genesis app.
+- [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api): the help center article on the Taskade API.
 
 ---
 

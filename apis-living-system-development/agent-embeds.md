@@ -1,6 +1,6 @@
 ---
 description: >-
-  Add a public Taskade AI agent to a website with an iframe or configurable chat widget.
+  Embed a public Taskade AI agent on your website as an iframe or a chat widget, then style it and review the questions it missed.
 ---
 
 # Embed a Public AI Agent
@@ -203,6 +203,24 @@ The saved answer becomes agent knowledge, so the agent can use it with the next 
 | Length of one question | 240 characters. Taskade shortens a longer question |
 | Reasons kept under one question | 3 |
 
+## Frequently asked questions
+
+### Which plan do I need to embed a Taskade AI agent?
+
+Every plan can publish and embed an AI agent. **Hide Branding**, a custom background and a meta image for the public agent need Business or above. See [taskade.com/pricing](https://www.taskade.com/pricing).
+
+### Does the embed code need an API token?
+
+No. The embed code holds only the public agent ID. Never put a personal access token in a web page. [Personal access tokens](developers/personal-tokens.md) explains how to keep a token safe.
+
+### How do I take an embedded agent offline?
+
+Turn off the **Publish Agent** switch on the **Publish** tab of the agent. This turns off public access to the agent. To remove the widget from one page only, delete the snippet or call `window.taskadeAgent.destroy()`.
+
+### Does a public agent remember its visitors?
+
+No. A public agent keeps no memory between visitor chats. Read each visitor chat in the **Visitor Inbox** of the agent's **Messages** tab. Answer missed questions in the [Agent Inbox](#review-questions-the-agent-did-not-answer). The [Public Agent Inbox](https://help.taskade.com/en/articles/10378738-public-agent-inbox) help article shows the same visitor chats.
+
 ## Next steps
 
 - [Publish Agents Publicly](https://www.taskade.com/learn/agents/public-agents): the product steps for sharing an agent by link.
@@ -210,6 +228,8 @@ The saved answer becomes agent knowledge, so the agent can use it with the next 
 - [Enable public agent access](https://www.taskade.com/docs/actions/enable-public-agent-access): publish an agent from code with the Action API.
 - [Action API guide](api-v2-reference.md): call agents and projects from your own service.
 - [Hosted Taskade MCP](genesis-app-mcp.md): reach the same workspace from an AI client.
+- [Share and embed AI agents](https://help.taskade.com/en/articles/10393937-share-embed-ai-agents): the help center steps for a public link, an embed and a chat widget.
+- [Taskade Genesis](https://www.taskade.com/create): Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 ---
 

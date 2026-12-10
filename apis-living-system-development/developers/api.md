@@ -72,14 +72,16 @@ graph TD
 | **MCP Client connector** | Lets a Taskade automation call the tools of another MCP server | [Which Taskade MCP do I want?](../mcp-overview.md) |
 | **TypeScript SDK** | Calls the API from TypeScript with the built-in `fetch`. No package to install. | [TypeScript SDK](../sdk-quickstart.md) |
 
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The hosted MCP server edits the source of these apps, and the bundle endpoints export and import them.
+
 Each surface has its own endpoint and access rule:
 
 | Surface | Endpoint or package | Access |
 | --- | --- | --- |
 | **REST API v1** | `https://www.taskade.com/api/v1` | Every plan. Personal access token or OAuth 2.0, with the permissions of the token owner. |
 | **Action API v2** | `https://www.taskade.com/api/v2` | Every plan. Same credentials as REST API v1. |
-| **Hosted MCP server** | `https://www.taskade.com/mcp` | OAuth 2.0 with PKCE or a personal access token. Every paid plan (Starter and above). |
-| **Workspace MCP** (local) | `npx -y @taskade/mcp-server` | Personal access token in `TASKADE_API_KEY`. By default, every paid plan, as the hosted MCP server. With `--legacy`, each call keeps its API access rules. |
+| **Hosted MCP server** | `https://www.taskade.com/mcp` | OAuth 2.0 with PKCE or a personal access token. Every plan, Free included, with a daily limit on tool calls. |
+| **Workspace MCP** (local) | `npx -y @taskade/mcp-server` | Personal access token in `TASKADE_API_KEY`. By default, every plan, as the hosted MCP server. With `--legacy`, each call keeps its API access rules. |
 | **Webhooks** | `POST https://www.taskade.com/api/v2/webhooks` | Pro plan and above |
 | **Public agent embed** | The embed code in the publish settings of the agent | Every plan. No token: the agent must be public. |
 | **Bundles** | `/api/v1/bundles/…` or `/api/v2/exportBundle` | Export: Pro plan and above. Import: the plan limit for each item type. |
@@ -408,6 +410,20 @@ Follow these rules to keep an integration safe, fast, and correct.
 - Validate data before you send it to the API.
 - Record partial failures, and retry only the calls that failed.
 
+## Frequently asked questions
+
+### Do Taskade personal access tokens have scopes?
+
+No. A personal access token has no scopes, so it can do everything that its account can do. Use one token for each integration. Revoke a token that you do not use in the **Personal access tokens** list, as [Personal access tokens](personal-tokens.md) shows.
+
+### Which Taskade API do I use for an AI agent?
+
+Connect an MCP client, such as Cursor or VS Code, to the [hosted Taskade MCP](../genesis-app-mcp.md). If your own code gives an AI model a set of Taskade tools, use [Action API v2](../api-v2-reference.md). It has one verb for each operation, such as `/promptAgent`.
+
+### Where is the OpenAPI spec of the Taskade API?
+
+Each API serves its live OpenAPI spec: [REST API v1](https://www.taskade.com/api/documentation/v1/json) and [Action API v2](https://www.taskade.com/api/documentation/v2/json). The interactive docs are at [/api/documentation/v1](https://www.taskade.com/api/documentation/v1) and [/api/documentation/v2](https://www.taskade.com/api/documentation/v2).
+
 ## Next steps
 
 1. **Make a full first integration:** [Quickstart](https://www.taskade.com/docs/getting-started/quickstart) creates a project and adds tasks in about five minutes.
@@ -415,6 +431,8 @@ Follow these rules to keep an integration safe, fast, and correct.
 3. **Build AI tools:** [Action API guide](../api-v2-reference.md) gives one verb for each operation.
 4. **Connect an AI client:** [Hosted Taskade MCP](../genesis-app-mcp.md) has the setup for Claude, Cursor, VS Code, and ChatGPT.
 5. **Get help:** search the [Help Center](https://www.taskade.com/learn), or email support@taskade.com.
+6. **Read the help center summary:** [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api) lists the APIs, the tokens and hosted MCP.
+7. **See the whole platform:** [Developer Platform](../developer-home.md) maps each developer task to its page.
 
 ---
 

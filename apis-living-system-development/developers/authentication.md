@@ -5,6 +5,8 @@ description: >-
 
 # Taskade API Authentication
 
+Taskade API authentication uses a Bearer token: a personal access token for your own scripts, or OAuth 2.0 to act for other users.
+
 Send a **Bearer token** in the `Authorization` header on every request. REST API v1, Action API v2, and the MCP servers all accept it.
 
 {% hint style="info" %}
@@ -285,12 +287,27 @@ The token endpoint returns OAuth errors with status `400`, in the RFC 6749 shape
 - **Replace personal tokens** at regular intervals. You can have up to 5 active tokens.
 - **Always use HTTPS.**
 
+## Frequently asked questions
+
+### Which OAuth scopes does Taskade support?
+
+Taskade supports one scope, `mcp`, and the hosted MCP server requires it on an OAuth token. The REST API and the Action API ignore the scope. A personal access token has no scopes.
+
+### Does Taskade support the client credentials grant?
+
+No. Taskade supports the `authorization_code` and `refresh_token` grants only, and it rejects `password`, `implicit` and `client_credentials`. For a server script that acts as you, use a [personal access token](personal-tokens.md).
+
+### Can a Taskade token edit a Taskade Genesis app?
+
+Yes, through the [hosted Taskade MCP](../genesis-app-mcp.md) server, which takes a personal access token or an OAuth token with the `mcp` scope. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The `write_file` tool of the server edits the source files of the app.
+
 ## Next steps
 
 - [Quickstart](https://www.taskade.com/docs/getting-started/quickstart): make your first call with a personal access token.
 - [Personal access tokens](personal-tokens.md): limits and token management.
 - [Action API guide](../api-v2-reference.md): call the API with the token that you created.
 - [Hosted MCP](../genesis-app-mcp.md): connect an MCP client with OAuth or a personal token.
+- [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api): the help center guide to API tokens and OAuth 2.0.
 
 ---
 
