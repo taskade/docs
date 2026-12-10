@@ -213,6 +213,8 @@ Action: X/Twitter → Create Post (summary + link)
 | **Create Post with Image** | Creates a post with an image on a Facebook Page that you manage |
 | **Create Video Post** | Creates a video post on a Facebook Page that you manage |
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/facebook-automation.gif" alt="Weekly automation that finds tasks, joins them into one text and posts the text to a Facebook Page"><figcaption><p>Post to a Facebook Page from an automation, for example a weekly summary of your tasks (sample data). The screen can look different in the current app.</p></figcaption></figure>
+
 ---
 
 ## Advanced Error Handling
@@ -300,8 +302,52 @@ Each automation run counts toward the limit of runs for each billing period of y
 You do not have to build each flow step by step. Taskade can make an automation from a plain-English description:
 
 * **Taskade EVE**: Describe the result that you want. Taskade EVE writes the automation with its trigger, actions, and connected integrations.
-* **Workflow Generator**: Go to [taskade.com/create/flow](https://www.taskade.com/create/flow), or click **Add automation → Generate With AI** in the Automations tab. Describe the workflow and select a mode: Auto, Agent Tool, Workflow, or Form.
+* **Workflow Generator**: Go to [taskade.com/create/flow](https://www.taskade.com/create/flow), or click **Generate** in the Automations tab (on a narrow window, **New → Generate with AI**). Describe the workflow and select a mode: Auto, Agent Tool, Workflow, or Form.
 * **Generated flows**: A generated flow is a normal automation. You can open it in the flow editor and change its triggers, actions, and conditions.
+
+---
+
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+
+## Clone a ready app
+
+Clone a ready app with its automations from the Taskade App Factory. Then change the steps to fit your work.
+
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7): checks your unpaid invoices every morning and drafts the right reminder for each one for you to approve.
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq): AI scores each new lead, and each weekday a draft follow-up waits on every due lead for your approval.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Does each item in a loop count as an automation run?
+
+No. One run lasts from the trigger to the end of the flow, so a loop over many items counts as one run. An AI step inside the loop uses AI credits for each item.
+
+### Can I use a loop on the Free plan?
+
+Yes. Automations run on every plan, Free included, with 10 runs per billing period. A premium integration inside the loop, such as WhatsApp Business, needs a paid plan.
+
+### How do I run a failed automation again?
+
+Open the **Runs** tab of the automation, and open the failed run. Correct the cause, then click **↻**.
+
+### Does Taskade retry an AI agent step?
+
+No. Taskade runs an agent step one time only. The **Retry if this step fails** option is not available on an agent step.
+
+## Related pages
+
+* [Action & Trigger Reference](./actions.md): the actions and triggers of Taskade, with their properties
+* [Workflow Generator](./workflow-generator.md): build a flow from a plain-English description
+* [Comprehensive Integrations](./comprehensive-integrations.md): the step IDs and properties of popular integrations
+* Help center: [Loop](https://help.taskade.com/en/articles/10351362-loop-automation-action), [HTTP Request](https://help.taskade.com/en/articles/9421110-http-request-automation-action) and [WhatsApp Business Integration](https://help.taskade.com/en/articles/10351275-whatsapp-business-integration)
+* Automation templates: [taskade.com/automate](https://www.taskade.com/automate)
 
 ---
 

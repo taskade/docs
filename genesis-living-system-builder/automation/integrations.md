@@ -1,9 +1,11 @@
 ---
 description: >-
-  Connect Taskade automations to 100+ tools like Slack, Gmail, GitHub, HubSpot, and Stripe with triggers and actions, plus custom webhook integrations.
+  Taskade integrations connect automations and AI agents to 100+ tools such as Slack, Gmail, GitHub, HubSpot and Stripe, with triggers, actions and webhooks.
 ---
 
 # Supported Integrations
+
+Taskade integrations let your automations and AI agents do the work in 100+ other apps, such as Slack, Gmail, Google Sheets, HubSpot and GitHub.
 
 You can connect Taskade automations to **100+ tools and services** for communication, productivity, AI, and development. Each integration gives you triggers, actions, or both. A trigger is an event that starts an automation. An action is a step that the automation does. Some connectors have only actions or only triggers.
 
@@ -62,6 +64,8 @@ You can use integrations for these tasks:
 | **Trello** | New card | Create card, get card, update card | Paid |
 | **Microsoft To Do** | See the step picker | See the step picker | Pro and up |
 | **Confluence** | See the step picker | See the step picker | Pro and up |
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/github-automation.gif" alt="Automation with a Task Assigned trigger and a GitHub Create Issue action, with the title built from task variables"><figcaption><p>Create a GitHub issue each time a task is assigned, with task details in the title. The screen can look different in the current app.</p></figcaption></figure>
 
 ### Data & Analytics
 
@@ -258,6 +262,8 @@ If your service is not in the list, you can connect it with these tools.
 - **Trigger:** New video on your channel
 - **Action:** Create promotion tasks and schedule posts
 - **Use Case:** Promote each new video.
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-04-05-other-improvements-3.gif" alt="Automation trigger list with YouTube selected, then the New Video trigger with two channel entries"><figcaption><p>The YouTube New Video trigger starts a flow when one of the listed channels posts a video. The screen can look different in the current app.</p></figcaption></figure>
 
 ### WhatsApp Business Integration
 
@@ -531,10 +537,51 @@ Onboarding Automation:
     - Generate HR analytics
 ```
 
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+
+## Clone a ready app
+
+Clone a ready app from the Taskade App Factory, then change it to fit your work.
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq): AI scores each new lead, and a follow-up draft waits for your approval on each due lead.
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x): a booking page where patients pick a service, a dentist, a date and a time.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Can Taskade do the work, not only organize it?
+
+Yes. An automation runs steps in connected apps on its own, for example it sends a Slack message or adds a Google Sheets row. An AI agent with [tools](../ai-features/agent-tools.md) can also act in those apps from a chat.
+
+### What if the app that I use is not in the list?
+
+Use the **HTTP Request** action, which works on every plan, to call the API of the app. To start a flow from an event in that app, send the event to the webhook trigger (Pro and up). You can also connect through Zapier, Make or n8n.
+
+### Can one automation use Google Sheets, SMTP email and a webhook?
+
+Yes. Start the automation with the webhook trigger, add a Google Sheets step, then send email through your own mail server with **Email (SMTP)**. The webhook trigger needs Pro and up, and Google Sheets and Email (SMTP) need a paid plan.
+
+### Can an automation retry a failed message?
+
+Yes. Check **Retry if this step fails**, and the step tries again when a connected app is busy or down for a few minutes. The **Runs** tab shows the input, the output and any failure of each step.
+
 ## Getting Help
 
 ### **Documentation**
 Each integration has a setup guide and examples in the help center.
+
+Start with these guides:
+
+- [Integration Overview](comprehensive-integration-guide.md) and [Integrations by App](comprehensive-integrations.md) in these docs
+- [MCP Connectors](../genesis/mcp-connectors.md) for the MCP Client step
+- [Automation Actions](https://help.taskade.com/en/articles/8958470-automation-actions), [Webhooks (Automation Trigger)](https://help.taskade.com/en/articles/9494976-webhooks-automation-trigger) and [Zapier Integration](https://help.taskade.com/en/articles/8958540-zapier-integration) in the help center
+- The integrations directory on [taskade.com/integrations](https://www.taskade.com/integrations)
 
 ### **Support**
 For help with an integration, contact support. For Enterprise plans, contact sales.

@@ -5,6 +5,8 @@ description: >-
 
 # Agent Knowledge & Memory
 
+Agent knowledge is the files, links, projects and notes that a Taskade AI agent reads to answer from your own data.
+
 ---
 
 ## Overview
@@ -195,6 +197,44 @@ A connected project gives the agent some of its content, but not all of it:
 
 ---
 
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+
+## Clone a ready app
+
+Clone a full app with its agents and automations from the Taskade App Factory. Then add your own files and projects to the knowledge of its agents.
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq)
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
+* [Taskade App Factory](https://www.taskade.com/apps): browse more App Kits.
+
+## Frequently asked questions
+
+### How many knowledge sources can a Taskade AI agent have?
+
+On the Free plan, each agent holds one knowledge source. On every paid plan, each agent holds up to 50 knowledge sources.
+
+### Does an agent see the changes to a connected project?
+
+Yes. A connected project is live knowledge, so the agent reads the latest project data in its next reply. You do not upload the project again.
+
+### How does an agent read a web page again after the page changes?
+
+Taskade reads a web source one time, when you add it. After the page changes, click **Retrain** to read the page again.
+
+### Can an automation add knowledge to an agent?
+
+Yes. The **Add knowledge to an agent** action gives an agent a file, a website, a YouTube video or plain text to learn from. Read [Advanced Automation Actions](../automation/advanced-actions.md) for an example.
+
+---
+
 ## What's Next
 
 | Guide | What you learn |
@@ -204,6 +244,10 @@ A connected project gives the agent some of its content, but not all of it:
 | [Multi-Agents](./multi-agents.md) | Make teams of agents that share knowledge |
 | [Projects & Databases](../workspaces/projects-databases.md) | Organize data for agent knowledge |
 | [Adding Genesis Context](../genesis/adding-context.md) | Upload context to build a Taskade Genesis app |
+| [AI Agent Teams](./agent-teams.md) | Put several agents with their own knowledge in one chat |
+| [Workspace DNA](../genesis/workspace-dna.md) | See how Memory, Intelligence and Execution connect |
+
+In the help center, read [Agent Knowledge & Memory](https://help.taskade.com/en/articles/9495190-agent-knowledge-memory) and [Add Knowledge to Agent (Automation Action)](https://help.taskade.com/en/articles/9994434-add-knowledge-to-agent-automation-action). To see what agents can do, visit [Taskade AI agents](https://www.taskade.com/ai/agents).
 
 ---
 

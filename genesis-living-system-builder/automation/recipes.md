@@ -1,9 +1,11 @@
 ---
 description: >-
-  Taskade automation recipes with flow outlines: AI blog posts, social posts, lead capture, ticket routing, GitHub sync and abandoned carts.
+  Taskade automation recipes give the flow outline and setup steps for AI blog posts, social posts, lead capture, ticket routing, GitHub sync and abandoned carts.
 ---
 
 # Automation Recipes
+
+Taskade automation recipes are flow outlines for common workflows, such as blog publishing, lead capture and ticket routing, that you build in the automation editor.
 
 Use these recipes to build real automations. Each recipe has a flow outline, setup steps and ideas to change it.
 
@@ -377,6 +379,8 @@ Add actions that change the task status and the post time after the post goes li
 3. In your email service, make an email template with the ID `nurture_sequence_start`.
 4. Make a public Taskade form with the title "Contact Form". Add the `name`, `email`, `company`, and `message` fields.
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-04-17-enrich-leads-with-apollo-integration.gif" alt="Automation with a form trigger where the Apollo Enrich User Information action is added and the form email is mapped into it"><figcaption><p>Add the Apollo Enrich User Information step after a form to fill in details about each new lead. The screen can look different in the current app.</p></figcaption></figure>
+
 ### Recipe 4: Deal Stage Automation
 
 **Use Case**: The automation changes the deal stage when a customer acts. Then it tells the right team members.
@@ -604,6 +608,8 @@ Add actions that change the task status and the post time after the post goes li
 
 **Use Case**: Make the onboarding tasks and messages for each new employee automatically.
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-07-17-generate-subspaces-with-ai-7.gif" alt="Automation trigger picker that adds a Feedback Form, then a Rating field with a max rating and a star icon option"><figcaption><p>A form trigger starts this recipe: pick a form template, then add the fields that you need. The screen can look different in the current app.</p></figcaption></figure>
+
 ```json
 {
   "name": "Employee Onboarding Automation",
@@ -692,6 +698,41 @@ Send the abandoned-checkout event from your store platform to the webhook addres
 3. **Handle Errors**: Decide what each step does if it fails (**Continue if this step fails**).
 4. **Test Thoroughly**: Run a test with sample data before you turn the automation on.
 5. **Monitor Performance**: Watch how often the automation succeeds and how long it takes.
+
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+
+## Clone a ready app
+
+Clone a ready app from the Taskade App Factory, then change it to fit your work.
+
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7): each morning it drafts a reminder for each unpaid invoice and flags firm notices for you to approve.
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq): AI scores each new lead, and a follow-up draft waits for your approval on each due lead.
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2): keeps your clients up to date on invoices, project milestones and weekly status.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Can I import the JSON of a recipe?
+
+No. The JSON blocks show the outline of each flow only. Build each recipe in the automation editor: add the trigger, then add each step from the step picker.
+
+### Which plan do these recipes need?
+
+Automations run on every plan, Free included, with 10 runs per billing period on Free. Premium integrations, such as WordPress, HubSpot, Slack and Gmail, need a paid plan. The webhook trigger needs Pro and up.
+
+### Can AI build a recipe for me?
+
+Yes. Describe the workflow in plain English in the [Workflow Generator](workflow-generator.md). It builds the trigger, the steps, the branches and the loops. Check each step before you turn the automation on.
+
+### Where do I find each trigger and action of a recipe?
+
+The [Action & Trigger Reference](actions.md) lists each trigger and action. The [Integration Options](integrations.md) page shows the triggers, actions and plan of each app. For more examples, read [Prompt Library for Automations](https://help.taskade.com/en/articles/12332388-prompt-library-for-automations) in the help center, or see [taskade.com/automate](https://www.taskade.com/automate).
 
 ***
 

@@ -1,9 +1,11 @@
 ---
 description: >-
-  Give Taskade AI agents real actions: add native tools, Slack/Gmail/HubSpot integrations, custom automation tools, and human-in-the-loop approvals.
+  Tools let Taskade AI agents act, not only chat: they edit projects, use Slack, Gmail or HubSpot, run custom automation tools and wait for approval.
 ---
 
 # Tools for AI Agents
+
+Tools for AI agents in Taskade let an agent act in your projects, in connected apps and in your automations, not only write text.
 
 ---
 
@@ -184,6 +186,42 @@ For actions in other apps, you can approve each action before it runs:
 
 ---
 
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+
+## Clone a ready app
+
+Clone a ready app from the Taskade App Factory, then change it to fit your work.
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq): AI scores each new lead, and a follow-up draft waits for your approval on each due lead.
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7): each morning it drafts a reminder for each unpaid invoice and flags firm notices for you to approve.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Which plan do agent tools need?
+
+The built-in Taskade tools work on every plan. Premium app tools, such as Slack, Gmail and HubSpot, need a paid plan, and Pro integrations need Pro or a higher plan.
+
+### How do I make an agent wait for my approval?
+
+Set the tool to **Manual Approval** on the **Tools** sub-tab of the **Actions** tab. The agent pauses before it uses that tool, and you click **Approve** or **Reject**.
+
+### Can visitors of a public agent use its tools?
+
+Yes, if you allow it. Open the **Tool Permissions** sub-tab of **Publish**, and set each tool to **Visitors can use this** or **Off for visitors**. The sub-tab shows only when the agent has tools.
+
+### Can AI build a custom tool for my agent?
+
+Yes. Open the [Workflow Generator](../automation/workflow-generator.md), pick the **Agent Tool** mode and describe the tool. The generator builds an automation that an AI agent can use as a tool.
+
+---
+
 ## What's Next
 
 | Guide | What you learn |
@@ -192,6 +230,10 @@ For actions in other apps, you can approve each action before it runs:
 | [Agent Knowledge & Memory](./agent-knowledge.md) | Give agents your data |
 | [Automations](../automation/README.md) | Build the automations that agents can start |
 | [Custom AI Agents](./ai-agents-getting-started.md) | Full guide to agent setup |
+| [Integration Options](../automation/integrations.md) | The triggers, actions and plan of each app |
+| [Workflow Generator](../automation/workflow-generator.md) | Build a custom tool from plain English |
+
+Read [Tools for AI Agents](https://help.taskade.com/en/articles/9314171-tools-for-ai-agents) in the Taskade help center. See the apps that an agent can use on [taskade.com/integrations](https://www.taskade.com/integrations).
 
 ---
 

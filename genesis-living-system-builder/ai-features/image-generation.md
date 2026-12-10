@@ -5,11 +5,15 @@ description: >-
 
 # Image Generation
 
+Image generation in Taskade makes images from a text prompt in the Taskade EVE chat and saves each image to the Media of your workspace.
+
 ---
 
 ## Overview
 
 You can make images for your Taskade Genesis apps in the chat. You do not need other tools. Taskade saves each image to your Media library, and you can use it again anywhere in your workspace.
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 | Feature | Detail |
 |---|---|
@@ -35,6 +39,8 @@ You can make images for your Taskade Genesis apps in the chat. You do not need o
 > **Note:** Each image from the chat goes to Media and uses AI credits. Read [Taskade AI Credits](https://www.taskade.com/learn/agents/ai-usage).
 
 <!-- Screenshot: EVE chat with generated image result -->
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-01-28-generate-images-in-chat.gif" alt="The chat prompt 'Generate three client photos for the testimonials section', the Generate Image steps and the new photos in Media"><figcaption><p>Ask the chat for images, and Taskade saves them to the Media of your workspace for the app to use (sample data). The screen can look different in the current app.</p></figcaption></figure>
 
 ---
 
@@ -112,6 +118,38 @@ Copy a prompt and replace the details with your own.
 
 ---
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work. When the app is ready, ask Taskade EVE for its images.
+
+* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+
+## Clone a ready app
+
+Clone a ready app from the Taskade App Factory. Then ask Taskade EVE for new images that match your brand.
+
+* [Simple Store Manager](https://www.taskade.com/apps/all/simple-store-manager-ujtqojrsimcct6io): a store dashboard for the orders and clients of a small shop, with a status chart and top clients by revenue.
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79): books color services in stages and tracks deposits and no-shows.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Where does Taskade save a generated image?
+
+Taskade saves each generated image to the Media of your workspace. You can use the image again in an app, a project or the knowledge of an agent.
+
+### Does image generation use AI credits?
+
+Yes. Each generated image uses AI credits of the workspace. Taskade deducts the credits only after it saves the image to Media.
+
+### Can a custom AI agent make images?
+
+Yes. Image generation is one of the built-in agent tools, so Taskade EVE and your custom agents can use it.
+
+---
+
 ## What's Next
 
 | Guide | What You Learn |
@@ -120,6 +158,10 @@ Copy a prompt and replace the details with your own.
 | [Advanced Features](../space-apps-guide/advanced-features.md) | Change the branding and look of your app |
 | [Publish and Clone Your Apps](../community-and-sharing/publish-and-clone.md) | Deploy your app with custom images |
 | [Media AI Chat](./media-ai-chat.md) | Ask AI about your media files and images |
+| [A Maker's Guide to AI Prompts](../genesis/prompt-guide.md) | Write clear prompts for Taskade Genesis apps |
+| [Getting Started](../genesis/getting-started.md) | Build your first Taskade Genesis app from one prompt |
+
+Read [Image Generation](https://help.taskade.com/en/articles/13428821-image-generation) in the Taskade help center. Start a new app on [taskade.com/create](https://www.taskade.com/create).
 
 ---
 

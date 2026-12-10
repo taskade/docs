@@ -5,6 +5,8 @@ description: >-
 
 # AI Agents Getting Started
 
+Taskade AI agents are custom AI assistants that learn from your documents and projects, answer questions, and do tasks in your workspace.
+
 An AI agent is an assistant that knows your business. You can give it your documents and projects. Then it answers questions and does tasks for you.
 
 ## What are AI Agents?
@@ -606,6 +608,8 @@ Do these steps to build your AI team:
 * [Browse the AI Agent Gallery](https://taskade.com/agents) for community examples
 * [Watch tutorial videos](https://youtube.com/taskade) for step-by-step guides
 * [Join our community](https://taskade.com/community) to share and learn
+* [Taskade AI agents](https://www.taskade.com/ai/agents): see what custom AI agents can do
+* Help center: [Custom AI Agents: The Intelligence Pillar](https://help.taskade.com/en/articles/8958457-custom-ai-agents-the-intelligence-pillar) and [Tools for AI Agents](https://help.taskade.com/en/articles/9314171-tools-for-ai-agents)
 
 ## Taking It Further
 
@@ -623,6 +627,25 @@ Turn your AI agents into business apps. One prompt makes one app. Your workspace
 
 * [**Genesis Getting Started →**](../genesis/getting-started.md) - Build your first app in 5 minutes
 * [**Genesis Examples →**](../genesis/examples-and-templates.md) - See apps that other people built
+
+### Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+
+### Clone a ready app
+
+Clone a full app with its agents and automations from the Taskade App Factory. Then change it to fit your work.
+
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni)
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79)
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+* [Taskade App Factory](https://www.taskade.com/apps): browse more App Kits.
 
 ### **Connect Agents to Automations**
 
@@ -653,7 +676,7 @@ You can build automations that have an AI agent at the center.
 **Supported Triggers for Agent Automations:**
 
 * Task creation, updates, and completion
-* Activity in projects and folders
+* Activity in projects and apps
 * Events from external services (Gmail, Slack, and more)
 * Time-based and scheduled triggers
 * Custom webhook and API triggers
@@ -1032,6 +1055,32 @@ Save the changes. The team is then ready to use.
 | **Slow Response Times**     | Too many agents reply     | Use fewer agents or shorter prompts            |
 | **Inconsistent Quality**    | Unclear instructions      | Improve agent prompts and guidelines           |
 | **Integration Problems**    | API or sign-in problems   | Make sure that tool connections and permissions are correct |
+
+## Frequently asked questions
+
+### How many AI agents can I create on the Free plan?
+
+The Free plan includes one custom AI agent, and that agent holds one knowledge source. Starter includes up to 3 agents, and Pro and higher plans have no agent limit.
+
+### Where do I find AI agents in a Taskade workspace?
+
+Open **AI Agents** in the workspace sidebar. The list shows the agents of that workspace. You can use each agent in its own chat, in a project chat, in an AI Team or in an automation.
+
+### How do I customize a Taskade AI agent?
+
+Open the agent in **AI Agents**, then change its name, description, knowledge, tools, commands and model. Read [Agent Knowledge & Memory](agent-knowledge.md) and [Tools for AI Agents](agent-tools.md) for each setting.
+
+### Can a Taskade AI agent answer questions about my project data?
+
+Yes. Connect the project as knowledge, or select the agent in the chat of the project. A connected project is live knowledge, so the agent reads the latest data in its next reply.
+
+### What are the main features of a Taskade AI agent?
+
+A Taskade AI agent has knowledge from your files, links and projects, tools that take actions, and custom commands. You can also run it in an automation, or add it to an [AI Team](agent-teams.md) on Pro and higher plans.
+
+### How do I start with an AI agent for research?
+
+In **AI Agents**, click **Generate** and describe a research agent. On the **Actions** tab of the agent, open **Tools** and turn on web search. Then add your sources as knowledge. To run the research on a schedule, add the agent to an automation.
 
 ***
 

@@ -1,6 +1,6 @@
 ---
 description: >-
-  Ask AI about your files, projects and media in Taskade. Upload PDFs, images, CSVs and videos, then ask questions, get key facts and write new content.
+  Media AI Chat in Taskade answers questions about your PDFs, images, spreadsheets, projects and YouTube videos, and it writes new content from them.
 ---
 
 # Media AI Chat
@@ -10,6 +10,8 @@ description: >-
 ## Overview
 
 With Media AI Chat, you can **ask the Taskade AI about your files, projects and media**. Upload documents, images or videos, or connect a project. Then ask questions, get the key facts and write new content from your media.
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 > **Taskade Genesis connection:** Each file that you upload to a Genesis app or use in Media AI Chat goes to the Media library of your workspace. The file adds to your [Workspace DNA](../genesis/how-genesis-works.md). Your future apps and agents can use it.
 
@@ -131,6 +133,38 @@ Each time you use media, your workspace learns more:
 
 ---
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+
+## Clone a ready app
+
+Clone a ready app from the Taskade App Factory. Then ask the chat about its projects.
+
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo): a client portal where an agency shares project status, files and messages with its clients.
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd): team tasks with owners, due dates and late labels.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Does Media AI Chat use AI credits?
+
+Yes. Each AI answer uses AI credits of the workspace. Read [Taskade AI Credits](https://www.taskade.com/learn/agents/ai-usage).
+
+### Can an AI agent answer questions from my files?
+
+Yes. Add the file to the knowledge of the agent, and the agent uses it in its answers. Read [Agent Knowledge & Memory](./agent-knowledge.md).
+
+### Where can I find all the files of my workspace?
+
+Open the **Media** tab of your workspace. It lists the files that you upload, the images that you generate and other media.
+
+---
+
 ## What's Next
 
 | Guide | What You Learn |
@@ -139,6 +173,10 @@ Each time you use media, your workspace learns more:
 | [Agent Knowledge & Memory](./agent-knowledge.md) | Teach agents with your media files |
 | [Image Generation](./image-generation.md) | Make new images for your media library |
 | [Taskade AI Credits](https://www.taskade.com/learn/agents/ai-usage) | How media AI chats use credits |
+| [Workspace DNA](../genesis/workspace-dna.md) | How projects, agents and automations share your data |
+| [AI Agents Getting Started](./ai-agents-getting-started.md) | Make an agent that answers from your files |
+
+Read [Media AI Chat](https://help.taskade.com/en/articles/8958462-media-ai-chat) and [Media Tab](https://help.taskade.com/en/articles/8958461-media-tab) in the Taskade help center.
 
 ---
 

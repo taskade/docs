@@ -1,6 +1,6 @@
 ---
 description: >-
-  Build teams of specialized AI agents in Taskade that collaborate on projects, with Taskade EVE orchestrating handoffs, multi-agent patterns, and shared chat.
+  Multi-agent collaboration in Taskade lets several AI agents with their own knowledge and tools work together in one project, one chat or one AI Team.
 ---
 
 # Multi-Agents
@@ -167,6 +167,38 @@ AI agents and team members can be in the same chat:
 
 ---
 
+## Start with one prompt
+
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+
+## Clone a ready app
+
+Clone a ready app from the Taskade App Factory, then change it to fit your work.
+
+* [Team Capacity Planner](https://www.taskade.com/apps/all/team-capacity-planner-qttq6maivthotsm4): shows who on your team is over capacity this week and who still has hours to spare.
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo): a client portal where an agency shares project status, files and messages with its clients.
+* Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Can a non-technical team build a multi-agent team without code?
+
+Yes. Open **AI Teams**, click **Generate**, and describe the team in plain English. Taskade creates the agents, gives each one a role and tools, and groups them into a team. AI Teams need Pro or a higher plan.
+
+### Can two AI agents work together on research, writing and planning?
+
+Yes. Put a research agent and a writing agent in one [AI Team](agent-teams.md), or assign both agents to one project. In **Orchestrate** mode, the lead of the team reads the roles and picks the agent for each step.
+
+### Does each agent in a team use AI credits?
+
+Yes. Each agent that replies uses AI credits. Thus a turn in **Everyone** mode costs more than a turn in **Auto** mode.
+
+---
+
 ## What's Next
 
 | Guide | What you learn |
@@ -176,6 +208,9 @@ AI agents and team members can be in the same chat:
 | [Tools for AI Agents](./agent-tools.md) | Add tools to each agent |
 | [Automations](../automation/README.md) | Connect agents to automations |
 | [Autonomous Agents (API)](../../apis-living-system-development/autonomous-agents.md) | Orchestrate multi-agent systems from code |
+| [AI Agent Teams](./agent-teams.md) | Create a team, give each agent a role and pick a mode |
+
+Read [Multi-Agents](https://help.taskade.com/en/articles/9254706-multi-agents) and [AI Teams](https://help.taskade.com/en/articles/9586050-ai-teams) in the Taskade help center. Browse agent templates on [taskade.com/ai/agents](https://www.taskade.com/ai/agents).
 
 ---
 
