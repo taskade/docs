@@ -5,9 +5,7 @@ description: >-
 
 # Collaboration: Team Intelligence
 
-Taskade collaboration lets a team edit projects together in real time, talk in project chat and comments, and set roles from Owner to Viewer.
-
-In Taskade, your team can work together at the same time or at different times. Use chat, video, presence and comments to stay aligned while you work in projects, agents and automations.
+In Taskade, your team can work together at the same time or at different times. Use chat, presence and comments to stay aligned while you work in projects, agents and automations.
 
 ## Real-Time Collaboration
 

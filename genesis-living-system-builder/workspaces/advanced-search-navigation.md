@@ -5,8 +5,6 @@ description: >-
 
 # Advanced Search & Discovery
 
-Taskade search finds apps, projects, tasks, comments, agents, and files across your workspaces, and Ctrl/Cmd + K jumps to a project, agent, workspace, or automation.
-
 Use search and navigation in Taskade to find your apps, projects, tasks, and other content in all your workspaces.
 
 {% hint style="success" %}

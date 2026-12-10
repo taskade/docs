@@ -161,7 +161,7 @@ Organization Level
 
 * **Owner**: Full control over workspace, billing, and all apps
 * **Admin**: Manage workspace settings and all app permissions
-* **Editor**: Edit content across workspace (subject to folder permissions)
+* **Editor**: Edit content across workspace (subject to app permissions)
 * **Checker**: Complete assigned tasks and comment, without editing content (paid plans)
 * **Viewer**: Read access to workspace content, plus comments
 

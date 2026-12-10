@@ -5,8 +5,6 @@ description: >-
 
 # Project Views Explained
 
-Taskade project views show the data of one project as a List, Board, Table, Mind Map, Calendar, Gantt Chart, and more.
-
 You can show the **same project data** in many ways. Each way is a **project view**. When you change the view, Taskade does not copy or change your data.
 
 **[Projects & Databases Guide →](https://www.taskade.com/learn/projects/databases)**

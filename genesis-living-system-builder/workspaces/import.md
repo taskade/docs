@@ -5,8 +5,6 @@ description: >-
 
 # Import
 
-Taskade imports Markdown, text, PDF, Word, PowerPoint, Excel, CSV, and EPUB files as projects, AI agent knowledge, or Taskade Genesis app context.
-
 ---
 
 ## Import Markdown

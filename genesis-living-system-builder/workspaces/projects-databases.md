@@ -5,8 +5,6 @@ description: >-
 
 # Projects & Databases: The Memory Pillar
 
-Taskade projects work as databases with custom fields, relationships and multiple project views, and Taskade Genesis builds them for each app.
-
 ---
 
 ## Overview

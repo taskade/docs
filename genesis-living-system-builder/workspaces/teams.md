@@ -5,8 +5,6 @@ description: >-
 
 # Taskade for Teams
 
-Taskade for teams organizes people and work in workspaces, apps and projects, with role-based access from Owner to Viewer and shared AI agents.
-
 ---
 
 ## Overview
@@ -103,7 +101,7 @@ Taskade uses **role-based access from Owner to Viewer**:
 | **Checker** | Complete assigned tasks, tick checklists, comment |
 | **Viewer** | Read projects and leave comments |
 
-> Permission inheritance flows: Workspace → App → Project. Members inherit permissions from higher levels unless overridden.
+> Permission inheritance flows: Workspace > App > Project. Members inherit permissions from higher levels unless overridden.
 
 ---
 

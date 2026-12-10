@@ -5,8 +5,6 @@ description: >-
 
 # Mobile Living Experience
 
-Taskade has mobile apps for iOS and Android with widgets, Quick Add, and voice input, and Taskade Genesis builds apps that work on phones.
-
 **Use the Taskade mobile apps on your phone or tablet. Build Taskade Genesis apps that work well on a desktop computer, a tablet, and a phone.**
 
 {% hint style="success" %}
@@ -662,8 +660,6 @@ Each link opens Taskade with the prompt filled in. Change the words to fit your 
 * **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
 
 To get a layout for small screens, add "for phones" to the prompt.
-
-<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-29-availability-heatmap-scheduler-v2.gif" alt="A scheduling app on a phone where a new event is created, and the event shows in the Events Registry project table"><figcaption><p>A scheduling app built with Taskade Genesis saves each new event to a project in your workspace (sample data). The screen can look different in the current app.</p></figcaption></figure>
 
 ## Clone a ready app
 
