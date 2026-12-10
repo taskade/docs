@@ -5,8 +5,6 @@ description: >-
 
 # Account Management
 
-Taskade account management covers your profile, workspaces, members and roles, plans and AI credits, security, data export and account deletion.
-
 Manage your Taskade account, team, billing, and security settings.
 
 ## Your Account

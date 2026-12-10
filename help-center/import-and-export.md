@@ -5,8 +5,6 @@ description: >-
 
 # Import & Export
 
-Taskade imports files, webpages, videos and spreadsheets from other tools as projects, and exports each project to share it or keep a backup.
-
 ## Import Your Content into Taskade
 
 If your notes, docs, or spreadsheets are in another tool, you can import them into Taskade in three steps.

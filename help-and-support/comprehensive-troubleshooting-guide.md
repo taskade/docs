@@ -5,8 +5,6 @@ description: >-
 
 # Troubleshooting Guide
 
-The Taskade Troubleshooting Guide gives step-by-step fixes for login, sync, performance, AI agent, automation, mobile, integration and network problems.
-
 Use this guide to correct frequent Taskade problems, from connection problems to errors in workflows.
 
 {% hint style="success" %}

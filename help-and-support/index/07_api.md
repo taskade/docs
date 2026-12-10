@@ -6,8 +6,6 @@ title: 'Chapter 7: API - Developer Interfaces'
 
 # Chapter 7: API - Developer Interfaces
 
-Chapter 7 explains the Taskade REST API: how to create a token, call the workspace, project and task endpoints, and receive webhooks.
-
 You connected your tools and built integrated workflows. Next, use the Taskade API for programmatic access: build custom applications, advanced integrations, and automated systems that extend Taskade.
 
 {% hint style="info" %}
