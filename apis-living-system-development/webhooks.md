@@ -66,8 +66,6 @@ Use an inbound webhook to start a Taskade automation with data from an external 
 5. Configure your external service to **POST JSON data** to the URL, with the token or the signature that you chose.
 6. Use the webhook payload as **dynamic data** in the actions that follow.
 
-<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-13-schedule-flows.gif" alt="Automation trigger list with webhook options on a phone, and a desktop flow that starts from a webhook and routes each event by status"><figcaption><p>A webhook trigger starts the flow, and each event takes the path that matches its status. The screen can look different in the current app.</p></figcaption></figure>
-
 
 {% hint style="info" %}
 Taskade generates one webhook URL per automation. The URL has the form `https://www.taskade.com/webhooks/flow/<automation-id>/sync`. The URL identifies the automation. Thus the URL does not change.
