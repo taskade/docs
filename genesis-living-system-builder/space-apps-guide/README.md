@@ -1,9 +1,11 @@
 ---
 description: >-
-  Publish Taskade Genesis apps as real products — add custom domains, branding, advanced features, and styling to turn your workspace into a live application.
+  A Taskade Space App is a live website or web app that Taskade Genesis builds from one prompt, with its own web address, data, AI agents and automations.
 ---
 
 # Space Apps: Living Systems
+
+A Space App is a live website or web app that Taskade Genesis builds from one prompt and hosts at its own web address. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 **Describe a website or a web app, and Taskade Genesis builds it. You do not write code or manage hosting. Your idea becomes a live website that works on all devices.**
 
@@ -89,6 +91,8 @@ Taskade Genesis builds Space Apps for phones first, with Tailwind CSS.
 * Swipe gestures where they help
 * Fast loading, because the app loads its code in parts (code splitting)
 
+<figure><img src="https://www.taskade.com/newsletters/uploads/1777449923.gif" alt="Meal planner app on a phone and desktop with daily calories, meals for each day, a recipe card and a shopping list"><figcaption><p>A meal planner built with Taskade Genesis shows the same plan on your phone and on your desktop. The screen can look different in the current app.</p></figcaption></figure>
+
 ### Real-Time Data Integration
 
 Connect your Space Apps to live Taskade projects:
@@ -170,6 +174,26 @@ Create an event registration system for our conference where attendees can regis
 * Calendar invites
 * Speaker and schedule pages
 * Networking features
+
+***
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+
+## Clone a ready app
+
+An App Kit is a working Taskade Genesis app with its projects, AI agents and automations. Clone one, then change the design and the words by chat.
+
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+* [Hair Salon Booking](https://www.taskade.com/apps/all/hair-salon-booking-en1vw7td42brzs79)
+* [Simple Store Manager](https://www.taskade.com/apps/all/simple-store-manager-ujtqojrsimcct6io)
+
+Find more App Kits in the [Taskade App Factory](https://www.taskade.com/apps). To add client sign-in and **Private entries**, follow [Build a Client or Member Portal](../run-your-business/build-a-client-portal.md).
 
 ***
 
@@ -295,6 +319,10 @@ The built-in App Analytics dashboard shows the traffic of your app (Business and
 - Device and browser breakdown
 ```
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/app-analytics.gif" alt="App settings Analytics page with visits, pageviews, bounce rate, session time, top sources and devices for a published app"><figcaption><p>Open Analytics in your app settings to see who visits your published app and from where. The screen can look different in the current app.</p></figcaption></figure>
+
+For the full list of numbers, see [App Analytics](../genesis/app-analytics.md).
+
 ***
 
 ## Maintenance & Updates
@@ -412,6 +440,26 @@ Make your app usable for all people:
 * Make sure that the app has permission to open the project.
 * Look at the API rate limits and quotas.
 * Make sure that the project ID in the integration is correct.
+
+***
+
+## Frequently asked questions
+
+### What is a Taskade space?
+
+In Taskade, a space is your workspace or an app inside it. Each space holds its own projects, AI agents and automations. A Space App is the live app that Taskade Genesis builds in a space and publishes at its own web address.
+
+### Is a Space App the same as a Taskade Genesis app?
+
+Yes. Space App is the name for an app that Taskade Genesis builds and publishes. The Free plan includes 3 apps per workspace, and paid plans have no app limit. See [Taskade Genesis Overview](../genesis/README.md), or read [What is Taskade Genesis?](https://help.taskade.com/en/articles/13930547-what-is-taskade-genesis) in the help center.
+
+### Do I need to write code to build a Space App?
+
+No. You describe the app in plain English, and Taskade Genesis writes the code. On Pro and up, you can read the full code in the **Code** tab and export it to GitHub.
+
+### Which plan do I need to publish a Space App?
+
+You can build and publish a Space App on every plan, Free included. A custom domain needs Pro or above, and App Analytics needs Business or above. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ***
 

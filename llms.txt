@@ -1,6 +1,6 @@
 # Taskade
 
-> Taskade is an AI-native workspace where Taskade Genesis turns one prompt into a live, hosted app with AI agents and automations.
+> Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 Developers can build on the REST API v1, the action-based Public API v2, webhooks, and the hosted Model Context Protocol (MCP) server. Full documentation lives at https://docs.taskade.com.
 
@@ -8,7 +8,7 @@ Developers can build on the REST API v1, the action-based Public API v2, webhook
 
 - [Agent skill](https://www.taskade.com/SKILL.md): Start here. How an AI agent connects to Taskade, which tools fit each job, App Kits, and safety rules.
 - [Connect an AI Agent](https://docs.taskade.com/quick-start/ai-agents): Every MCP client, every machine-readable entry point, and what an agent can and cannot do.
-- Hosted MCP server: https://www.taskade.com/mcp (Streamable HTTP, OAuth 2.0 with PKCE, or a personal access token as a Bearer header). Every paid plan.
+- Hosted MCP server: https://www.taskade.com/mcp (Streamable HTTP, OAuth 2.0 with PKCE, or a personal access token as a Bearer header). Every plan, Free included, with a daily limit on tool calls.
 - [API catalog (RFC 9727)](https://www.taskade.com/.well-known/api-catalog): The machine-readable list of Taskade APIs.
 - [Developer docs index](https://www.taskade.com/docs/llms.txt): taskade.com/docs pages, each with a Markdown copy at the same URL plus `.md`.
 - Docs MCP server: https://docs.taskade.com/~gitbook/mcp (public, no sign-in). Three tools: `searchDocumentation` and `getPage` search and read this documentation site, and `sendFeedback` reports a docs problem. It is separate from the hosted Taskade MCP server, which works in your workspace.
@@ -85,7 +85,7 @@ Developers can build on the REST API v1, the action-based Public API v2, webhook
 - [Projects & Databases](https://docs.taskade.com/workspaces/workspaces/projects-databases): Database projects with custom fields, relationships, and multiple project views; how Genesis auto-generates schemas.
 - [Project Views](https://docs.taskade.com/workspaces/workspaces/project-views): Switch the same data between List, Board, Table, Calendar, Mind Map, Gantt, and more.
 - [Teams](https://docs.taskade.com/workspaces/workspaces/teams): Workspace and folder structures with role-based access from Owner to Viewer.
-- [Collaboration](https://docs.taskade.com/workspaces/workspaces/collaboration): Live co-editing, chat, comments, video calls, presence, and AI summaries.
+- [Collaboration](https://docs.taskade.com/workspaces/workspaces/collaboration): Live co-editing, chat, comments, presence, and AI summaries.
 - [Markdown Support](https://docs.taskade.com/workspaces/workspaces/markdown): Full Markdown syntax reference across the editor, chat, comments, and import/export.
 - [Import](https://docs.taskade.com/workspaces/workspaces/import): Import Markdown, PDF, Word, Excel, CSV, and more as projects, agent knowledge, or app context.
 - [Embed](https://docs.taskade.com/workspaces/workspaces/embed): Embed projects and Genesis apps on any site via iframe.

@@ -1,13 +1,17 @@
 ---
 description: >-
-  Taskade Genesis FAQ: how the no-code app builder works, build times, publishing and custom domains, data ownership, security, integrations, and pricing.
+  This Taskade Genesis FAQ answers common questions on building, publishing, sign-in, custom domains, data security, integrations, AI credits and plans.
 ---
 
 # Living Systems FAQ
 
+This Taskade Genesis FAQ answers common questions on how to build, publish, share and secure an app, and which plan you need.
+
 ## Overview
 
 ### What is Taskade Genesis?
+
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 Taskade Genesis builds apps for you from a description. You describe a business problem in plain English, for example "I need customers to book appointments online". Taskade Genesis then builds a full working app. You write no code, you configure no servers, and you need no technical knowledge.
 
@@ -73,6 +77,10 @@ You have these options:
 
 Clear requirements give better results. Tell Taskade Genesis exactly what you need.
 
+### Can I undo a change to my app?
+
+Yes. Open **Version history** in the toolbar above the app preview, and pick an earlier version. Click its restore button, for example **Restore Version 3**. A restore brings back the design and code of the app, and your projects, agents and automations stay as they are. The steps are in [Version History](../genesis/version-history.md).
+
 ### Can I see examples of what other people have built?
 
 Yes. Look at these sources:
@@ -93,6 +101,8 @@ Use the **Preview** to use your app as your users will:
 3. Submit test data, and make sure that the workflows run.
 4. Make sure that the notifications and integrations start correctly.
 5. If your users will use a phone, test the app on a phone.
+
+Before real users open the app, do the [Go-live checklist](../run-your-business/go-live-checklist.md).
 
 ### How do I publish my app?
 
@@ -132,6 +142,10 @@ If you set a password (Pro and up), share it together with the app link. Sign-in
 2. Pick the owner field of each private project, then click **Enable row scoping**.
 3. Pick **Each person signs in** too. Without it, anyone with the link sees all entries.
 4. Test the app with a second account.
+
+### Does app sign-in need a paid plan?
+
+No. App User sign-in and **Private entries** work on every plan, Free included. A shared password for the app link needs Pro or above, and the full sign-in guide is [GenesisAuth](genesis-auth.md).
 
 ### Can other people clone my app?
 
@@ -235,6 +249,10 @@ Taskade Genesis is part of each Taskade plan:
 
 See [taskade.com/pricing](https://taskade.com/pricing) for current prices.
 
+### Do visitors to my app use my AI credits?
+
+Page visits and form submissions on a published Taskade Genesis app use no AI credits. An AI agent chat or an AI automation step that a visitor starts uses the AI credits of the workspace that owns the app.
+
 ### What is included in the Free plan?
 
 **The Free plan includes:**
@@ -242,7 +260,7 @@ See [taskade.com/pricing](https://taskade.com/pricing) for current prices.
 * **App creation** with Taskade Genesis (up to 3 apps)
 * **Free cloning** of app kits from Taskade App Factory
 * **Automations** with standard connectors (10 runs per billing period). Premium integrations need a paid plan.
-* **AI credits** that you earn with referrals and invites (a Free workspace starts with 0)
+* **AI credits** that you earn when you clone your first app, invite a teammate or refer a friend (earned, not granted at signup)
 * **Standard support** in the help center
 * **Community access** for questions and ideas
 
@@ -269,6 +287,7 @@ The Free plan has no time limit. Start on Free and clone an app kit at no cost. 
 **Self-service resources:**
 
 * **Help documentation:** [taskade.com/learn/genesis](https://www.taskade.com/learn/genesis)
+* **Help center FAQ:** [Taskade Genesis FAQ](https://help.taskade.com/en/articles/11963051-taskade-genesis-faq)
 * **Video tutorials:** [youtube.com/taskade](https://youtube.com/taskade)
 * **Community forums:** Talk with other users
 * **This documentation:** Guides and examples
@@ -401,6 +420,24 @@ See our [Best Practices guide](best-practices.md) for detailed examples.
 * **Browse Taskade App Factory:** [taskade.com/apps](https://www.taskade.com/apps)
 
 **Ready to build?** [Open Taskade Genesis in your workspace →](https://taskade.com)
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+
+## Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then ask Taskade EVE to change it. A clone copies the app code, projects, AI agents and automations, but never connected accounts or secrets. A PRO App Kit needs a paid plan.
+
+* [Simple Store Manager](https://www.taskade.com/apps/all/simple-store-manager-ujtqojrsimcct6io)
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-14-app-kits-share-publish.gif" alt="App Kit page for a recipe planner that previews the app and lists its projects, agent and automations, with a Clone App Kit button"><figcaption><p>An App Kit page shows the app and everything that comes with it before you clone it. The screen can look different in the current app.</p></figcaption></figure>
 
 ***
 

@@ -1,10 +1,12 @@
 ---
 description: >-
-  A go-live checklist for launching your Taskade Genesis business app to real users —
-  secrets, logins, your domain, and credits, all in one place.
+  Use this go-live checklist before real users open your Taskade Genesis app:
+  secrets, sign-in, private rows, your custom domain, publishing and AI credits.
 ---
 
 # Is your app production-ready? A go-live checklist
+
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 Your app works. Before real customers or your team use it, do this checklist. Each item links to the page with the full steps. Start at the top and work down.
 
@@ -42,11 +44,44 @@ Your app works. Before real customers or your team use it, do this checklist. Ea
 **You are ready to launch.** When you check each box, your app is secure, has access control, runs on your domain, and has credits for your customers.
 {% endhint %}
 
+## Frequently asked questions
+
+### Which go-live items need a paid plan?
+
+A custom domain and a shared password need Pro or above. Hiding the "Powered by Taskade" badge needs any paid plan. App sign-in, **Private entries** and publishing work on every plan, Free included.
+
+### Do visitors to my live app use my AI credits?
+
+Page visits and form submissions on a published Taskade Genesis app use no AI credits. An AI agent chat or an AI automation step that a visitor starts uses the AI credits of the workspace that owns the app.
+
+### How do I roll back a bad update after launch?
+
+Open **Version history**, preview the version that works, and click its restore button, for example **Restore Version 3**. A restore brings back the design and code, and your data stays as it is. If the publish status then says **Changes not live yet**, click **Update**.
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
+* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+
+## Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), make it yours, then do this checklist before you share it.
+
+* [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7)
+* [Inventory Management Dashboard](https://www.taskade.com/apps/all/inventory-management-dashboard-94o8cjl33yz7z8ke)
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+
 ## Next steps
 
 * [From idea to live business — the 5 steps](from-idea-to-live-business.md)
 * [Add login and roles to your app](add-login-and-roles.md)
 * [Put your app on your own domain](../space-apps-guide/custom-domains.md)
+* [Build a client or member portal](build-a-client-portal.md)
+* [Troubleshooting your Taskade Genesis app](../community-and-sharing/troubleshooting.md)
+* [Publish and Clone Your Apps](https://help.taskade.com/en/articles/12165353-publish-and-clone-your-apps) on the help center
 
 ---
 

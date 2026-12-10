@@ -1,9 +1,11 @@
 ---
 description: >-
-  Advanced Taskade Genesis features: smart data structures, AI agent training, multi-step automations, integrations, access control, and version history.
+  Extend a Taskade Genesis app in plain English with linked data, trained AI agents, multi-step automations, integrations, app sign-in and private entries.
 ---
 
 # Advanced Features
+
+This page shows how to add advanced features to a Taskade Genesis app in plain English: data links, AI agents, automations, integrations and access control. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 Use these features to make your Taskade Genesis app do more. You do not write code. You describe what you want in plain English.
 
@@ -493,7 +495,7 @@ Taskade Genesis apps can do more with files than store uploads.
 {% endcode %}
 
 {% hint style="info" %}
-**File uploads go through every step.** When a form in your app has a file upload, the triggered automation gets the file. Taskade saves the file to the media library of your workspace. Later steps can read it, for example [Convert File to Text](../automation/actions.md). This step also reads scanned or image-only documents with vision OCR (text recognition).
+**File uploads go through every step.** When a form in your app has a file upload, the triggered automation gets the file. Taskade saves the file to the media library of your workspace. Later steps can read it, for example [Turn a file into text](../automation/actions.md). This step also reads scanned or image-only documents with vision OCR (text recognition).
 {% endhint %}
 
 ### Media as Agent Knowledge
@@ -744,6 +746,24 @@ A webhook sends an event from one app to another at the time that it occurs. Aut
 3. **Have a backup plan** for each important workflow, for the time when an integration stops.
 4. **Train your team** to use and repair advanced features.
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+
+## Clone a ready app
+
+An App Kit is a working Taskade Genesis app with its projects, AI agents and automations. Clone one, then add the features of this page one at a time.
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq)
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
+* [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7)
+
+Find more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
 ## **Advanced Prompts and Use Cases**
 
 These prompts and examples show what an advanced Taskade Genesis app can do for your business.
@@ -915,6 +935,8 @@ A database project is a Taskade project that stores the data of your app. Databa
 * **Train AI agents** on your business data and patterns
 * **Start automations** when data changes or meets a condition
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-22-knowledge-base.gif" alt="Knowledge base app on a phone beside its Wiki Articles project, with each article as a task with status and author tags"><figcaption><p>A knowledge base app made with Taskade Genesis reads its articles from a project, and each article is a task that you can edit (sample data). The screen can look different in the current app.</p></figcaption></figure>
+
 ### **Database Projects for Business Apps**
 
 | **App Type**          | **Database Use**                 | **Smart Features**                            |
@@ -989,11 +1011,31 @@ Read [Custom Domains & Branding](custom-domains.md).
 * **Load tests** - Simulate periods of high traffic
 * **Performance alerts** - Notifications about performance problems
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/app-analytics.gif" alt="App settings Analytics page with visits, pageviews, bounce rate, session time, top sources and devices for a published app"><figcaption><p>Open Analytics in your app settings to see who visits your published app and from where. The screen can look different in the current app.</p></figcaption></figure>
+
 ***
 
 **Add advanced features:** Start with the area that helps your business most. Finish it, then add more features one at a time.
 
 **Get help with complex setups:** The Taskade Genesis AI agent can guide you through advanced features. It can also help you repair complex workflows.
+
+## Frequently asked questions
+
+### Is a Taskade Genesis app safe to use?
+
+Taskade hosts each Taskade Genesis app with HTTPS on by default. App sign-in confirms who a visitor is. When you turn on **Private entries**, each user sees only their own rows. Test the access with a second account before you share the app. See [GenesisAuth](../community-and-sharing/genesis-auth.md).
+
+### Which advanced features need a paid plan?
+
+[AI Teams](../ai-features/agent-teams.md), automation webhooks, an app password and a custom domain need Pro or above. [App Analytics](../genesis/app-analytics.md) needs Business or above. Premium [integrations](https://www.taskade.com/integrations) need a paid plan, and app sign-in works on every plan.
+
+### Does a visitor's chat with my app's agent use my AI credits?
+
+Yes. An AI agent chat or an AI automation step that a visitor starts uses the AI credits of the workspace that owns the app. Page visits and form submissions on a published app use no credits.
+
+### Where can I find more answers about Taskade Genesis?
+
+Read the [Taskade Genesis FAQ](https://help.taskade.com/en/articles/11963051-taskade-genesis-faq) in the help center. To build a new app from a prompt, open [Taskade Genesis](https://www.taskade.com/create).
 
 ---
 
