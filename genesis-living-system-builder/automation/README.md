@@ -5,8 +5,6 @@ description: >-
 
 # Automations Overview
 
-Taskade automations are workflows that run on their own: a trigger starts each one, and AI steps and 100+ integrations do the work.
-
 Automations are workflows that run on their own. A trigger starts each automation, and its steps do the work in Taskade and in your connected tools.
 
 ## I want to…

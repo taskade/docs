@@ -5,8 +5,6 @@ description: >-
 
 # AI Features Overview
 
-Taskade AI features let you create AI agents that answer from your workspace, act with tools, work in teams and run in automations.
-
 With AI features, you can make AI agents that read your workspace, answer from your knowledge, use tools, and work together in teams.
 
 ## I want to…
