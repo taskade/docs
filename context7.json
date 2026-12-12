@@ -1,5 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/taskade/docs",
+  "public_key": "pk_W0rOT2JxUJpx9gd1EzkdK",
   "projectTitle": "Taskade Docs",
   "description": "Taskade is a workspace for projects, AI agents and automations. Taskade Genesis builds a running app from one prompt. This repository holds the product guides and the developer guides for the REST API, webhooks and the MCP server.",
   "excludeFolders": ["changelog", "updates-and-timeline", "contributing", ".gitbook", ".github"],
