@@ -24,7 +24,7 @@ You need a token and Node.js.
 | Token | A [personal access token](developers/personal-tokens.md) from [taskade.com/settings/api](https://www.taskade.com/settings/api) |
 | Runtime | Node.js 18 or later, with `npx` |
 | Client | An MCP client that runs local stdio servers: Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf |
-| Plan | Every paid plan in the default mode, as the hosted server. Any plan with `--legacy`: each legacy tool keeps the access rules of the API call that it makes. |
+| Plan | In the default mode, the plan rule of the hosted server: every plan, Free included, with a daily limit on tool calls. Any plan with `--legacy`: each legacy tool keeps the access rules of the API call that it makes. |
 
 ## What is MCP?
 
@@ -222,7 +222,7 @@ The legacy tool catalog follows [REST API v1](comprehensive-api-guide/README.md)
 
 ## Access Behavior
 
-In the default mode, Workspace MCP has the access rules of the hosted server, which allows paid workspaces only. A token of a Free account signs in, and each workspace tool answers that the workspace needs a paid plan. In legacy mode, Workspace MCP keeps the authentication, permission, and plan rules of each API operation that it calls.
+In the default mode, Workspace MCP has the access rules of the hosted server. It works on every plan, Free included, with a daily limit on tool calls. On Free, the account needs a verified email. In legacy mode, Workspace MCP keeps the authentication, permission, and plan rules of each API operation that it calls.
 
 - In legacy mode, the `subscribeWebhook` and `unsubscribeWebhook` tools call the legacy unsigned subscription operations.
 - The signed [Webhook Registration API](webhooks.md#webhook-registration-api) is a separate surface. This server has no tool for it.

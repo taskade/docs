@@ -13,7 +13,7 @@ You need one MCP connection and the link to your app.
 
 | Requirement | Details |
 | --- | --- |
-| MCP connection | The [hosted Taskade MCP](genesis-app-mcp.md) at `https://www.taskade.com/mcp` (paid plans, OAuth or a token), or the local [Workspace MCP](workspace-mcp.md) with `TASKADE_API_KEY` |
+| MCP connection | The [hosted Taskade MCP](genesis-app-mcp.md) at `https://www.taskade.com/mcp` (every plan, OAuth or a token), or the local [Workspace MCP](workspace-mcp.md) with `TASKADE_API_KEY` |
 | Token | Only for a token-based setup. Create it at [taskade.com/settings/api](https://www.taskade.com/settings/api). |
 | App link | The link to your Taskade Genesis app, or the name of the workspace that has the app. The app reads its data from projects in that workspace |
 | Fields | Every custom field that you want to update. The hosted server can add a custom field with `set_field`. Workspace MCP cannot, so add the field in Taskade first. |
@@ -104,7 +104,7 @@ Paste this block into your coding agent to connect it.
 
 {% code overflow="wrap" %}
 ```text
-Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Streamable HTTP. Use OAuth 2.0 with PKCE if you support interactive sign-in, or send "Authorization: Bearer <token>" with a personal access token from https://www.taskade.com/settings/api. The workspace must be on a paid Taskade plan. Call list_spaces to find the workspace of my app, then list_projects to find its projects. Report the projects and their fields. Do not write anything until I confirm.
+Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Streamable HTTP. Use OAuth 2.0 with PKCE if you support interactive sign-in, or send "Authorization: Bearer <token>" with a personal access token from https://www.taskade.com/settings/api. Any Taskade plan works, Free included, with a daily limit on tool calls. Call list_spaces to find the workspace of my app, then list_projects to find its projects. Report the projects and their fields. Do not write anything until I confirm.
 ```
 {% endcode %}
 

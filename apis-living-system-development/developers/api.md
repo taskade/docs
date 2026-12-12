@@ -78,8 +78,8 @@ Each surface has its own endpoint and access rule:
 | --- | --- | --- |
 | **REST API v1** | `https://www.taskade.com/api/v1` | Every plan. Personal access token or OAuth 2.0, with the permissions of the token owner. |
 | **Action API v2** | `https://www.taskade.com/api/v2` | Every plan. Same credentials as REST API v1. |
-| **Hosted MCP server** | `https://www.taskade.com/mcp` | OAuth 2.0 with PKCE or a personal access token. Every paid plan (Starter and above). |
-| **Workspace MCP** (local) | `npx -y @taskade/mcp-server` | Personal access token in `TASKADE_API_KEY`. By default, every paid plan, as the hosted MCP server. With `--legacy`, each call keeps its API access rules. |
+| **Hosted MCP server** | `https://www.taskade.com/mcp` | OAuth 2.0 with PKCE or a personal access token. Every plan, Free included, with a daily limit on tool calls. |
+| **Workspace MCP** (local) | `npx -y @taskade/mcp-server` | Personal access token in `TASKADE_API_KEY`. By default, every plan, as the hosted MCP server. With `--legacy`, each call keeps its API access rules. |
 | **Webhooks** | `POST https://www.taskade.com/api/v2/webhooks` | Pro plan and above |
 | **Public agent embed** | The embed code in the publish settings of the agent | Every plan. No token: the agent must be public. |
 | **Bundles** | `/api/v1/bundles/…` or `/api/v2/exportBundle` | Export: Pro plan and above. Import: the plan limit for each item type. |

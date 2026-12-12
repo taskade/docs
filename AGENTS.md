@@ -30,8 +30,8 @@ To search these docs from an MCP client, add `https://docs.taskade.com/~gitbook/
 
 Run `node .github/scripts/check-facts.mjs` and `node .github/scripts/check-twins.mjs --offline` before you open a pull request. The first fails on known-wrong facts, the second on a twin footer that does not match the lock. Pull requests run both in CI.
 
-* A plan gate is exact. Check it against [taskade.com/pricing](https://www.taskade.com/pricing). For example, SSO/SAML is on Business and up, SCIM is on Enterprise only, and custom domains are on Pro and up.
+* A plan gate is exact. Check it against [taskade.com/pricing](https://www.taskade.com/pricing). For example, SSO/SAML is on Business and up, SCIM is on Enterprise only, and custom domains are on Starter and up.
 * A capability count is never published. Write "multiple project views" and "built-in tools", not a number.
 * Do not name a specific AI model as the default. Write "frontier models from top AI labs". **Auto** is the default model.
 * Write "Taskade Genesis" and "Taskade EVE" on first mention.
-* Hosted MCP is inbound: an AI client works in Taskade. Outbound MCP runs in an automation with the MCP Client step. AI agents do not call outside MCP servers on their own.
+* Hosted MCP is inbound: an AI client works in Taskade. The hosted server works on every plan, Free included, with a daily limit on tool calls. Outbound MCP runs in an automation with the MCP Client step, in Taskade EVE chat, or in a custom agent with its MCP Client tool.

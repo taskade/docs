@@ -108,7 +108,7 @@ flowchart TD
 
 Open Taskade. Your workspace home shows a prompt box at the center of the screen.
 
-The Free plan includes 3 Taskade Genesis apps and starts with 0 AI credits. If your Free account never had AI credits, Taskade EVE shows **Pick a plan to start building** at your first prompt. You can earn free AI credits with referrals and invites, or upgrade. To start with no plan, clone a free app kit from the [Taskade App Factory](https://www.taskade.com/apps).
+The Free plan includes 3 Taskade Genesis apps. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time. AI credits are earned, not granted at signup. If your Free account never had AI credits, Taskade EVE shows **Pick a plan to start building** at your first prompt. To start with no plan, clone a free app kit from the [Taskade App Factory](https://www.taskade.com/apps).
 {% endstep %}
 
 {% step %}
@@ -249,7 +249,7 @@ Taskade Genesis works for most business processes.
 
 **Give your app your own brand:**
 
-* Custom domain names (yourapp.com) on Pro and up: up to 10 per workspace on Pro, unlimited on Business and up
+* Custom domain names (yourapp.com) on Starter and up: up to 3 per workspace on Starter, up to 10 on Pro, unlimited on Business and up
 * Your colors and logo (custom app colors need Business and up)
 * Your own email templates
 * Your own privacy policy and terms

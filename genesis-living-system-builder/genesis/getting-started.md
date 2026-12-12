@@ -24,7 +24,7 @@ For the full model, read [Workspace DNA](../../genesis-living-system-builder/gen
 ### What You Need
 
 * ✅ **A Taskade account**: [Sign up free](https://taskade.com/signup) if you do not have one.
-* ✅ **AI credits**: Every paid plan includes AI credits. A new Free account starts with 0 AI credits. If your Free account never had AI credits, Taskade EVE shows **Pick a plan to start building** at your first prompt. On Free, you earn free AI credits with referrals and invites, and you can upgrade at any time.
+* ✅ **AI credits**: Every paid plan includes AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time. AI credits are earned, not granted at signup. If your Free account never had AI credits, Taskade EVE shows **Pick a plan to start building** at your first prompt.
 * ✅ **No plan yet?** Clone a free app kit from the [Taskade App Factory](https://www.taskade.com/apps). A free kit clones at no cost, and the copy is yours to change. Some kits clone only on a paid plan or for a price. A change by prompt uses AI credits.
 * ✅ **A business problem**: a task that takes too much of your time or annoys your customers.
 * ✅ **5 minutes**: time to work on one problem.
@@ -269,10 +269,10 @@ Your app solves a real business problem. In this step, you put it in front of re
 ### **Publishing Options**
 
 1. **Private use**: Keep the app in your workspace for your team.
-2. **Custom domain**: Publish on your own domain, for example `app.yourcompany.com`, on Pro and up.
+2. **Custom domain**: Publish on your own domain, for example `app.yourcompany.com`, on Starter and up.
 3. **Community**: List your app in Taskade App Factory. To let others clone it, set **Let others clone** to **Free** or **Paid**.
 4. **Public link**: Share one link with external users.
-5. **Hosted Taskade MCP** (paid plans): Connect Claude, Cursor, or another MCP client to your workspace. You can then make projects, manage agents, and edit the source of your app from your IDE. Read [Hosted Taskade MCP](../../apis-living-system-development/genesis-app-mcp.md).
+5. **Hosted Taskade MCP** (every plan): Connect Claude, Cursor, or another MCP client to your workspace. You can then make projects, manage agents, and edit the source of your app from your IDE. Read [Hosted Taskade MCP](../../apis-living-system-development/genesis-app-mcp.md).
 
 ### **Getting It Live**
 
@@ -283,7 +283,7 @@ Your app solves a real business problem. In this step, you put it in front of re
    * **Each person signs in**, with their own account
 3. Choose how people find the app:
    * **Public link**: share the link.
-   * **Custom domain**: use your own address (Pro and up).
+   * **Custom domain**: use your own address (Starter and up).
    * **Community**: turn on **Show in public listings** under **More options**.
 4. Copy the link and share it with your audience.
 
@@ -304,7 +304,7 @@ If your app can help other businesses, share it with the community:
 
 For business use, you can add these options:
 
-* **Custom domain**: `portal.yourcompany.com` instead of a random link (Pro and up)
+* **Custom domain**: `portal.yourcompany.com` instead of a random link (Starter and up)
 * **Your brand**: turn off the "Powered by Taskade" badge (paid plans)
 * **SSL**: automatic HTTPS
 * **Global CDN**: fast loading in all regions
