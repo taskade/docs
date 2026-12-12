@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Taskade Docs",
+  "description": "Taskade is a workspace for projects, AI agents and automations. Taskade Genesis builds a running app from one prompt. This repository holds the product guides and the developer guides for the REST API, webhooks and the MCP server.",
+  "excludeFolders": ["changelog", "updates-and-timeline", "contributing", ".gitbook", ".github"],
+  "rules": [
+    "The developer docs with the current API reference are at https://www.taskade.com/docs. An index for agents is at https://www.taskade.com/docs/llms.txt.",
+    "The REST API reference is at https://www.taskade.com/docs/rest. The API needs a personal access token.",
+    "The hosted MCP server is at https://www.taskade.com/mcp (Streamable HTTP, OAuth sign-in). It works on every Taskade plan, Free included. Setup is at https://www.taskade.com/docs/mcp.",
+    "For agent setup steps, read https://www.taskade.com/SKILL.md."
+  ]
+}
