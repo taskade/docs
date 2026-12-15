@@ -43,6 +43,7 @@
 * [AI Features Overview](genesis-living-system-builder/ai-features/README.md)
   * [AI Agents Getting Started](genesis-living-system-builder/ai-features/ai-agents-getting-started.md)
   * [TSK-1 Model Tiers](genesis-living-system-builder/ai-features/tsk-1-model-tiers.md)
+  * [Bring Your Own Key (BYOK)](genesis-living-system-builder/ai-features/bring-your-own-key.md)
   * [Agent Knowledge & Memory](genesis-living-system-builder/ai-features/agent-knowledge.md)
   * [Tools for AI Agents](genesis-living-system-builder/ai-features/agent-tools.md)
   * [AI Agent Teams](genesis-living-system-builder/ai-features/agent-teams.md)
