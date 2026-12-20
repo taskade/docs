@@ -5,7 +5,7 @@ description: >-
 
 # Bring Your Own Key (BYOK)
 
-Bring your own key (BYOK) lets you connect the API key of your own AI provider to Taskade. Your custom AI agents, your Taskade EVE app builds and edits, and your automation AI steps can then run on your own provider account. The provider bills you for the model use.
+BYOK fits when your company must own the AI bill or the data path. Your AI provider bills you for the model use on your key, under your own provider account.
 
 {% hint style="success" %}
 **The short version.** On Pro and up, add an OpenAI, Anthropic or Google key under **Connections > AI Model Keys**. Business and up can add keys from more providers. Then pick a model under **Your keys** in the model menu. If a key fails, Taskade credits can take over.
@@ -20,7 +20,7 @@ BYOK needs a paid plan. The plan of the workspace decides which providers you ca
 | Plan | Providers |
 |------|-----------|
 | **Pro and up** | OpenAI, Anthropic, Google Vertex AI, Google Gemini API |
-| **Business and up** | All of the above, plus OpenRouter, Fireworks AI, xAI, Groq, Mistral, Together AI, DeepSeek, Z.ai, Moonshot AI, Alibaba Qwen, Cerebras, Azure OpenAI, Cloudflare Workers AI |
+| **Business and up** | All of the above, plus OpenRouter, Fireworks, xAI, Groq, Mistral, Together AI, DeepSeek, Z.ai, Moonshot AI, Alibaba Qwen, Cerebras, Azure OpenAI, Cloudflare Workers AI |
 
 To compare the plans, read [Credits & Billing](../../account-management/credits-and-billing.md) or open the [pricing page](https://www.taskade.com/pricing).
 
@@ -28,15 +28,15 @@ To compare the plans, read [Credits & Billing](../../account-management/credits-
 
 ## Set up your key
 
-Before you start, get an API key from your AI provider.
+Before you start, get an API key from your AI provider. To add a key, you need the Owner or Admin role in the workspace.
 
 1. Open the space that you want the key to cover.
 2. Go to **Connections** and find **AI Model Keys**.
 3. Click **Add an AI key**.
 4. Under **Provider**, pick your AI provider.
 5. Type a **Key name**, for example "Engineering key".
-6. Paste your **API key**.
-7. Click **Save key**.
+6. Paste your **API key**. For Google Vertex AI, paste the **Service account key (JSON)** instead. For Azure OpenAI, also type the **Resource name**. For Cloudflare Workers AI, also type the **Account ID**.
+7. Click **Save key**. Taskade checks the key with the provider before it saves it.
 
 Then use the key:
 
@@ -46,7 +46,7 @@ Then use the key:
 You are done when the key shows as **Active** under **AI Model Keys**, and the model that you picked shows under **Your keys**.
 
 {% hint style="info" %}
-**OpenRouter and Fireworks AI keys.** For these two providers, the model menu shows a curated set of models, not the full catalog of the provider.
+**OpenRouter and Fireworks keys.** For these two providers, the model menu shows a curated set of models, not the full catalog of the provider.
 {% endhint %}
 
 ***
@@ -61,7 +61,9 @@ A key serves AI work on a model from the provider of that key.
 | **Taskade EVE** | App builds and edits in a Taskade EVE chat on a model under **Your keys** |
 | **Automations** | AI steps on a model under **Your keys** |
 
-Without a key, **TSK-Auto** picks a model for each request from frontier models of top AI labs. Read [TSK-1 Model Tiers](tsk-1-model-tiers.md).
+Public agent chats and **Ask an agent** automation steps use Taskade credits, unless the agent itself has a model under **Your keys**.
+
+An agent on **Auto** can use a key of the space too, when **TSK-Auto** picks a model from the provider of that key. An automation AI step on **TSK-Auto** always uses Taskade credits. Read [TSK-1 Model Tiers](tsk-1-model-tiers.md).
 
 ***
 
@@ -73,23 +75,23 @@ Your AI provider bills you for the model use. Taskade adds a step fee in credits
 |------------------|--------------------|
 | A Taskade EVE step | A step fee of 10 credits |
 | An automation AI step | A step fee of 10 credits |
-| An agent step | Included up to a monthly amount for your plan. After that, each step uses 10 credits. |
+| An agent step | Included up to a monthly number of steps for your plan. After that, each step uses 10 credits. A daily cap also applies. |
 
-Read [Credits & Billing](../../account-management/credits-and-billing.md) for how credits work.
+**Settings > Usage** shows the agent steps on your key this month, out of the steps that your plan includes. Read [Credits & Billing](../../account-management/credits-and-billing.md) for how credits work.
 
 ***
 
 ## When a key fails
 
-A key can fail, for example when the provider refuses it. By default, Taskade credits then take over, and your work continues.
+A key can fail, for example when the provider refuses it or the provider account runs out of funds. By default, Taskade credits then take over, and your work continues.
 
-You can turn this off. In **AI Model Keys**, turn off **Use Taskade credits when a key fails**. Then a reply stops when the key fails, and Taskade shows that your key needs attention.
+An Owner or Admin of the workspace can turn this off. In **AI Model Keys**, turn off **Use Taskade credits when a key fails**. Then a reply stops when the key fails, and Taskade shows that your key needs attention.
 
 ***
 
 ## Keep your key safe
 
-Taskade stores each key encrypted. After you save a key, Taskade never shows it again. The list of keys shows only the name of each key and a short part of it.
+Taskade stores each key encrypted. After you save a key, Taskade never shows it again. The list shows each key by its name. Its tooltip shows only the last four characters of the key, or the service account email for Google Vertex AI.
 
 To replace a key, add a new key for the same provider. To remove a key, open the options menu on the row of the key and pick **Delete key**.
 
@@ -109,7 +111,7 @@ OpenAI, Anthropic, Google Vertex AI and Google Gemini API keys work on Pro and u
 
 <summary>Who bills me for the model use?</summary>
 
-Your AI provider bills you for the model use on your key. Taskade charges a step fee of 10 credits for a Taskade EVE step or an automation AI step on your key. Agent steps on your key are included up to a monthly amount, and then each step uses 10 credits.
+Your AI provider bills you for the model use on your key. Taskade charges a step fee of 10 credits for a Taskade EVE step or an automation AI step on your key. Agent steps on your key are included up to a monthly number of steps for your plan, and then each step uses 10 credits.
 
 </details>
 
@@ -123,9 +125,9 @@ The request uses a model from a provider with no key, or an automation AI step i
 
 <details>
 
-<summary>Why do I not see every model of OpenRouter or Fireworks AI?</summary>
+<summary>Why do I not see every model of OpenRouter or Fireworks?</summary>
 
-For an OpenRouter or Fireworks AI key, the model menu shows a curated set of models, not the full catalog of the provider.
+For an OpenRouter or Fireworks key, the model menu shows a curated set of models, not the full catalog of the provider.
 
 </details>
 
