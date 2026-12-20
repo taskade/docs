@@ -26,6 +26,28 @@ These endpoints get, update, and delete the AI Agents that bring your applicatio
 
 ## Summary of Endpoints
 
+<!-- endpoint-index:start -->
+
+Every path starts with `https://www.taskade.com/api/v1`. The page of each operation has a plain-text request and response section below its interactive block.
+
+| Operation | Method | Path | Page |
+| --- | --- | --- | --- |
+| Look Up Public Agent by Public Agent ID | `GET` | `/public-agents/{publicAgentId}` | [lookup-public-agent.md](lookup-public-agent.md) |
+| Update Agent Public Access | `PUT` | `/agents/{agentId}/publicAccess` | [update-agent-public-access.md](update-agent-public-access.md) |
+| Get Agent | `GET` | `/agents/{agentId}` | [get-agent.md](get-agent.md) |
+| Delete Agent | `DELETE` | `/agents/{agentId}` | [delete-agent.md](delete-agent.md) |
+| Update Agent | `PATCH` | `/agents/{agentId}` | [update-agent.md](update-agent.md) |
+| Get Public Agent | `GET` | `/agents/{agentId}/public-agent` | [get-public-agent.md](get-public-agent.md) |
+| Update Public Agent | `PATCH` | `/agents/{agentId}/public-agent` | [update-public-agent.md](update-public-agent.md) |
+| Add Project to Agent Knowledge | `POST` | `/agents/{agentId}/knowledge/project` | [add-project-to-agent-knowledge.md](add-project-to-agent-knowledge.md) |
+| Add Media to Agent Knowledge | `POST` | `/agents/{agentId}/knowledge/media` | [add-media-to-agent-knowledge.md](add-media-to-agent-knowledge.md) |
+| Remove Project from Agent Knowledge | `DELETE` | `/agents/{agentId}/knowledge/project/{projectId}` | [remove-project-from-agent-knowledge.md](remove-project-from-agent-knowledge.md) |
+| Remove Media from Agent Knowledge | `DELETE` | `/agents/{agentId}/knowledge/media/{mediaId}` | [remove-media-from-agent-knowledge.md](remove-media-from-agent-knowledge.md) |
+| Get Agent Conversations | `GET` | `/agents/{agentId}/convos/` | [get-agent-convos.md](get-agent-convos.md) |
+| Get Specific Agent Conversation | `GET` | `/agents/{agentId}/convos/{convoId}` | [get-agent-convo.md](get-agent-convo.md) |
+
+<!-- endpoint-index:end -->
+
 ### Look Up Public Agent by Public Agent ID
 
 {% openapi src="../../../.gitbook/assets/api-0.1.0.json" path="/public-agents/{publicAgentId}" method="get" expanded="true" %}

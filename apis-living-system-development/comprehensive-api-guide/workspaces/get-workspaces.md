@@ -14,3 +14,30 @@ Use this endpoint to list the workspaces of the user who owns the token.
 {% openapi src="../../../.gitbook/assets/api-0.1.0.json" path="/workspaces" method="get" expanded="true" %}
 [api-0.1.0.json](../../../.gitbook/assets/api-0.1.0.json)
 {% endopenapi %}
+
+<!-- endpoint-reference:start -->
+
+<details>
+
+<summary>Plain-text request and response</summary>
+
+**Request:** `GET https://www.taskade.com/api/v1/workspaces` with the header `Authorization: Bearer $TASKADE_TOKEN`. The token is a personal access token or an OAuth 2.0 access token.
+
+This operation takes no parameters and no request body.
+
+```bash
+curl "https://www.taskade.com/api/v1/workspaces" \
+  -H "Authorization: Bearer $TASKADE_TOKEN"
+```
+
+**Response `200`** (Workspaces) has the fields `ok`, `items`. Example from the OpenAPI file:
+
+```json
+{"ok":true,"items":[{"id":"abc123DEF456","name":"Sales Pipeline"}]}
+```
+
+**Errors:** `4XX` returns `{"ok":false,"message":"…","code":"…","statusMessage":"…"}`. Optional: `featureId`.
+
+</details>
+
+<!-- endpoint-reference:end -->

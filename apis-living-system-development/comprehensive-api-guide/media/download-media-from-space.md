@@ -15,6 +15,32 @@ Use this endpoint to download all media files of a space as one ZIP archive, for
 [api-0.1.0.json](../../../.gitbook/assets/api-0.1.0.json)
 {% endopenapi %}
 
+<!-- endpoint-reference:start -->
+
+<details>
+
+<summary>Plain-text request and response</summary>
+
+**Request:** `GET https://www.taskade.com/api/v1/medias/spaces/{spaceId}/download` with the header `Authorization: Bearer $TASKADE_TOKEN`. The token is a personal access token or an OAuth 2.0 access token.
+
+| Field | In | Type | Required | Notes |
+| --- | --- | --- | --- | --- |
+| `spaceId` | path | string | Yes | The space (subspace / app) ID to download all media from. |
+
+```bash
+curl -L "https://www.taskade.com/api/v1/medias/spaces/$SPACE_ID/download" \
+  -H "Authorization: Bearer $TASKADE_TOKEN" \
+  -o download.zip
+```
+
+**Response `200`:** the file content, as `application/zip`. A ZIP archive of every media file in the space.
+
+**Errors:** `4XX` returns `{"ok":false,"message":"…","code":"…","statusMessage":"…"}`. Optional: `featureId`.
+
+</details>
+
+<!-- endpoint-reference:end -->
+
 A successful response streams a ZIP archive of every media file in the space. Errors return the standard JSON error object.
 
 ```bash
