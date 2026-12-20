@@ -1,6 +1,6 @@
 ---
 description: >-
-  List the conversations of an agent with the Taskade REST API v1 (GET /agents/{agentId}/convos/).
+  List the conversations of an agent with the Taskade REST API v1 (GET /agents/{agentId}/convos).
 ---
 
 # Get Agent Conversations

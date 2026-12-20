@@ -637,7 +637,7 @@ DELETE /agents/{agentId}/knowledge/media/{mediaId}
 #### Get agent conversations
 
 ```http
-GET /agents/{agentId}/convos/?limit=20&page=1
+GET /agents/{agentId}/convos?limit=20&page=1
 ```
 
 #### Get specific conversation

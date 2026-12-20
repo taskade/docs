@@ -1,6 +1,6 @@
 ---
 description: >-
-  Create one or more tasks in a project with the Taskade REST API v1 (POST /projects/{projectId}/tasks/).
+  Create one or more tasks in a project with the Taskade REST API v1 (POST /projects/{projectId}/tasks).
 ---
 
 # Create Task
