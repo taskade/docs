@@ -7,7 +7,8 @@ Instructions for AI coding agents that read or change this repository.
 This repository is the source of [docs.taskade.com](https://docs.taskade.com). GitBook syncs it from the `main` branch.
 
 * `SUMMARY.md` is the navigation. A page that is not in `SUMMARY.md` does not appear on the site.
-* `README.md` is the home page of the site and of this repository.
+* `README.md` is the home page of the site. It uses GitBook syntax.
+* `.github/README.md` is the front page of this repository on GitHub. It is not in `SUMMARY.md`, so it is not a page on the site. Use plain GitHub Markdown in it.
 * `.gitbook.yaml` holds the redirects for renamed pages.
 * Images live in `.gitbook/assets/`.
 
