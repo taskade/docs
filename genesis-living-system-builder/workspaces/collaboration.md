@@ -247,29 +247,8 @@ For confidential or one-on-one communications:
 ## Video Calls
 
 {% hint style="warning" %}
-Taskade removed built-in video calls on January 19, 2026. The lists below describe the old feature. To meet live, use your usual meeting tool, and keep the notes and tasks in the project.
+Taskade removed built-in video calls on January 19, 2026. To meet live, use your usual meeting tool, and keep the notes and tasks in the project.
 {% endhint %}
-
-**Integrated Video Calling**
-
-* Start video calls directly from any project
-* No need for external meeting tools
-* Seamless integration with project context
-* Call history linked to project discussions
-
-**Video Call Features**
-
-* **Screen Sharing**: Share your screen for reviews and walkthroughs
-* **Multi-Platform Support**: Works on desktop, web, and mobile
-* **Project Context**: Discuss tasks while viewing the project
-* **Recording**: Capture important meetings for later reference
-
-**Use Cases**
-
-* **Project Reviews**: Walk through tasks and deliverables
-* **Brainstorming Sessions**: Collaborate on ideas in real-time
-* **Client Presentations**: Share progress with stakeholders
-* **Training Sessions**: Onboard new team members
 
 ## Presence & Availability
 
@@ -402,14 +381,6 @@ Add an extra layer of security to any shared content. Password protection needs 
 | **Executive Briefings**  | Leadership communication        | AI-generated summaries, priority alerts | C-suite coordination |
 | **Client Collaboration** | External stakeholder engagement | Guest access, password protection       | Client projects      |
 | **Emergency Channels**   | Crisis communication            | Instant alerts, escalation protocols    | Incident response    |
-
-### **Advanced Video Conferencing**
-
-**Integration Capabilities**
-
-* **Calendar Sync**: Automatic meeting scheduling across platforms
-* **Project Linking**: Meetings automatically linked to relevant projects
-* **Follow-up Automation**: Action items become tasks with assignments
 
 ### **Global Team Coordination**
 
