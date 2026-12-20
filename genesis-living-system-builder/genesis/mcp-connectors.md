@@ -39,7 +39,7 @@ AI TOOL STARTS       TASKADE STARTS
 | Path | What it does | Plan |
 | --- | --- | --- |
 | Hosted MCP server | Your AI tool connects to `https://www.taskade.com/mcp` and works in your workspace | Every plan, Free included, with a daily limit on tool calls |
-| Open-source server | The `taskade/mcp` server runs on your computer with a personal access token | Same as the hosted server by default. Every plan with `--legacy` |
+| Open-source server | The `taskade/mcp` server runs on your computer with a personal access token | Same as the hosted server by default. With `--legacy`, each tool follows the access rules of the API operation that it calls |
 | Automation calls out | An automation uses the MCP Client connector to call a remote MCP server | Every plan, Free included |
 | Taskade EVE calls out | Taskade EVE uses a server from the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) tab of your workspace in chat | Every plan. Chat uses AI credits |
 | Custom agent calls out | A custom agent uses its **MCP Client** tool with a server from the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) tab of your workspace | Every plan. Chat uses AI credits |
@@ -108,7 +108,7 @@ MCP has no separate fee. If your AI tool starts an automation run, the run count
 <details>
 <summary>Which plans include MCP?</summary>
 
-The hosted Taskade MCP server is on every plan, Free included, with a daily limit on tool calls (100 a day on Free). The open-source `taskade/mcp` server on your computer works the same way, and on every plan with `--legacy`. An automation can call a remote MCP server on every plan, Free included, and so can Taskade EVE through the MCP servers tab. A custom agent can call a remote MCP server too, with its **MCP Client** tool.
+The hosted Taskade MCP server is on every plan, Free included, with a daily limit on tool calls (100 a day on Free). The open-source `taskade/mcp` server on your computer works the same way. With `--legacy`, each of its tools follows the access rules of the API operation that it calls. An automation can call a remote MCP server on every plan, Free included, and so can Taskade EVE through the MCP servers tab. A custom agent can call a remote MCP server too, with its **MCP Client** tool.
 </details>
 
 <details>

@@ -1,5 +1,5 @@
 ---
-description: Connect a custom domain to a published Taskade Genesis app on Pro and up. Add a CNAME and an SSL record, and Taskade turns on HTTPS for you.
+description: Connect a custom domain to a published Taskade Genesis app on Starter and up. Add a CNAME and an SSL record, and Taskade turns on HTTPS for you.
 ---
 
 # Put Your App on Your Own Domain
@@ -213,7 +213,7 @@ admin.yourcompany.com    → Administrative interface
 api.yourcompany.com      → API endpoints
 ```
 
-Each subdomain needs its own CNAME record and its own Taskade settings. Each one counts toward the limit of your plan: up to 10 per workspace on Pro, subspaces included, and unlimited on Business and up.
+Each subdomain needs its own CNAME record and its own Taskade settings. Each one counts toward the limit of your plan: up to 3 per workspace on Starter and up to 10 on Pro, subspaces included, and unlimited on Business and up.
 
 To add one more domain:
 
@@ -612,7 +612,7 @@ Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
 
 ### Which Taskade plans include custom domains?
 
-Custom domains work on Pro (up to 10 for each workspace) and on Business and up (unlimited). Buying a domain inside Taskade needs a paid plan, and a bought domain does not count toward the limit. See [taskade.com/pricing](https://www.taskade.com/pricing).
+Custom domains work on Starter (up to 3 for each workspace), on Pro (up to 10) and on Business and up (unlimited). Buying a domain inside Taskade needs a paid plan, and a bought domain does not count toward the limit. See [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ### What DNS record does a Taskade custom domain need?
 

@@ -85,7 +85,7 @@ Always test the isolation before you go live. Sign in as a test client, and make
 
 A portal at `portal.yourbrand.com` looks like your own software, not a generic link. When you connect your domain, clients sign in and work under your brand. They do not see Taskade in the URL.
 
-To connect a subdomain such as `portal.yourbrand.com` (Pro and up), follow [Custom Domains & Branding](../space-apps-guide/custom-domains.md). The same page shows how to add your logo and colors (custom colors need Business and up) and how to turn on automatic HTTPS.
+To connect a subdomain such as `portal.yourbrand.com` (Starter and up), follow [Custom Domains & Branding](../space-apps-guide/custom-domains.md). The same page shows how to add your logo and colors (custom colors need Business and up) and how to turn on automatic HTTPS.
 
 <figure><img src="https://www.taskade.com/static_images/newsletter-gifs/custom-open-graph-split-horizontal-16-9-2026-04-10.gif" alt="App Branding settings for a client portal: page title, description, Open Graph image, and the Google and Facebook link previews"><figcaption><p>Set the title, description and social preview image of your app in the Branding settings. The screen can look different in the current app.</p></figcaption></figure>
 
@@ -126,7 +126,7 @@ Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps). T
 
 ### Does a client portal need a paid plan?
 
-No. App User sign-in and **Private entries** work on every plan, Free included. A custom domain such as `portal.yourbrand.com` needs Pro or above, and custom colors need Business or above.
+No. App User sign-in and **Private entries** work on every plan, Free included. A custom domain such as `portal.yourbrand.com` needs Starter or above, and custom colors need Business or above.
 
 ### Do my clients need a Taskade account?
 

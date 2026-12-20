@@ -48,7 +48,7 @@ Your app works. Before real customers or your team use it, do this checklist. Ea
 
 ### Which go-live items need a paid plan?
 
-A custom domain and a shared password need Pro or above. Hiding the "Powered by Taskade" badge needs any paid plan. App sign-in, **Private entries** and publishing work on every plan, Free included.
+A custom domain needs Starter or above, and a shared password needs Pro or above. Hiding the "Powered by Taskade" badge needs any paid plan. App sign-in, **Private entries** and publishing work on every plan, Free included.
 
 ### Do visitors to my live app use my AI credits?
 

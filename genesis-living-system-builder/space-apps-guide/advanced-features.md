@@ -1027,7 +1027,7 @@ Taskade hosts each Taskade Genesis app with HTTPS on by default. App sign-in con
 
 ### Which advanced features need a paid plan?
 
-[AI Teams](../ai-features/agent-teams.md), automation webhooks, an app password and a custom domain need Pro or above. [App Analytics](../genesis/app-analytics.md) needs Business or above. Premium [integrations](https://www.taskade.com/integrations) need a paid plan, and app sign-in works on every plan.
+[AI Teams](../ai-features/agent-teams.md), automation webhooks and an app password need Pro or above. A custom domain needs Starter or above. [App Analytics](../genesis/app-analytics.md) needs Business or above. Premium [integrations](https://www.taskade.com/integrations) need a paid plan, and app sign-in works on every plan.
 
 ### Does a visitor's chat with my app's agent use my AI credits?
 

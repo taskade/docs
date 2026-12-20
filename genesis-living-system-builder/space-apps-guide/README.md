@@ -269,7 +269,7 @@ Taskade Genesis adds these speed features to each Space App:
 
 ### Custom Domains & SSL
 
-You can connect your own domain on Pro and up. Pro includes up to 10 per workspace, and Business and up include an unlimited number.
+You can connect your own domain on Starter and up. Starter includes up to 3 per workspace, Pro includes up to 10, and Business and up include an unlimited number.
 
 1. Open the app settings and go to **Launch → Domains**.
 2. Under **Connect a domain you own**, click **Connect**.
@@ -459,7 +459,7 @@ No. You describe the app in plain English, and Taskade Genesis writes the code. 
 
 ### Which plan do I need to publish a Space App?
 
-You can build and publish a Space App on every plan, Free included. A custom domain needs Pro or above, and App Analytics needs Business or above. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
+You can build and publish a Space App on every plan, Free included. A custom domain needs Starter or above, and App Analytics needs Business or above. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ***
 

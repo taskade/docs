@@ -91,7 +91,7 @@ Your app uses AI, and AI uses credits. Before you launch, match your plan and yo
 
 ### Which plan do I need to run a business on Taskade Genesis?
 
-You can build an app, publish it and add App User sign-in on every plan, Free included. Free holds 3 apps in each workspace and includes 10 automation runs in each billing period. A custom domain needs Pro and up: compare plans on [taskade.com/pricing](https://www.taskade.com/pricing).
+You can build an app, publish it and add App User sign-in on every plan, Free included. Free holds 3 apps in each workspace and includes 10 automation runs in each billing period. A custom domain needs Starter and up: compare plans on [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ### Do my customers need a Taskade account?
 

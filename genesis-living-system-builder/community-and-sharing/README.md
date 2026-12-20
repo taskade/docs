@@ -213,7 +213,7 @@ Buyers pay to get their own private copy of the app. Read [Paid Apps](publish-an
 | **🔒 Access Control** | Buyers get their own private copy of the app |
 | **📊 Analytics** | Built-in counts of views, likes, and installs |
 | **💳 Payment Processing** | Taskade runs the checkout and the payouts |
-| **🎨 Custom Branding** | Your logo, colors (Business+), and domain (Pro+) |
+| **🎨 Custom Branding** | Your logo, colors (Business+), and domain (Starter+) |
 
 ***
 

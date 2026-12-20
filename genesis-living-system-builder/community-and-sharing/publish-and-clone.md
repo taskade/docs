@@ -403,7 +403,7 @@ These rules apply to each method:
 
 ### Which plan do I need to publish a Taskade Genesis app?
 
-You can publish an app on every plan, Free included, and App User sign-in also works on every plan. A password and a custom domain need Pro and up. App Analytics, SEO settings and custom colors need Business and up: compare plans on [taskade.com/pricing](https://www.taskade.com/pricing).
+You can publish an app on every plan, Free included, and App User sign-in also works on every plan. A custom domain needs Starter and up, and a password needs Pro and up. App Analytics, SEO settings and custom colors need Business and up: compare plans on [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ### How do I stop people from cloning my app?
 

@@ -112,7 +112,7 @@ No. You describe the app in plain English, and Taskade EVE builds the screens, t
 
 ### Where does a Taskade Genesis app run?
 
-Taskade hosts each app at a live link, so the app needs no separate server or backend. The app keeps its data in the projects of your workspace. On Pro and up, you can connect your own domain.
+Taskade hosts each app at a live link, so the app needs no separate server or backend. The app keeps its data in the projects of your workspace. On Starter and up, you can connect your own domain.
 
 ### Can I move an app out of Taskade?
 
