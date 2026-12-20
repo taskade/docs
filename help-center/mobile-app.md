@@ -188,14 +188,6 @@ Taskade Genesis turns one prompt into a live, hosted app with its own data, AI a
 
 <figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-mobile-film-v2.gif" alt="The Taskade mobile app: describe an app in the prompt box, and Taskade Genesis builds it on the phone."><figcaption><p>Describe an app on your phone, and Taskade Genesis builds it.</p></figcaption></figure>
 
-### Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
-* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
-* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
-
 ### Clone a ready app
 
 Clone a ready App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then make it yours:

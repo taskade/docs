@@ -351,14 +351,6 @@ Custom Fields:
 
 Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The app keeps its data in projects like the ones in this chapter.
 
-### Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
-* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
-* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
-
 ### Clone a ready app
 
 Clone a ready App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then make it yours:

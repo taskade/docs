@@ -591,14 +591,6 @@ People often use custom domains for these purposes:
 
 ***
 
-## Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work. Publish the app, then connect your domain in **Launch > Domains**.
-
-* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
-* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
-* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
-
 ## Clone a ready app
 
 Clone an App Kit, publish your copy, and put it on your own domain.

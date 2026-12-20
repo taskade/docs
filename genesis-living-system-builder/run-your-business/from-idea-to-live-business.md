@@ -29,15 +29,7 @@ Start with the problem, not the software. Tell Taskade Genesis what you do, who 
 
 → Full guide: [Getting Started with Taskade Genesis](../genesis/getting-started.md)
 
-### Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
-* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
-* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
-
-For more tested prompts, read [Examples & Templates](../genesis/examples-and-templates.md) and [Create Your First App](https://help.taskade.com/en/articles/11957643-create-your-first-app) in the help center.
+For tested prompts, read [Examples & Templates](../genesis/examples-and-templates.md) and [Create Your First App](https://help.taskade.com/en/articles/11957643-create-your-first-app) in the help center.
 
 ### Clone a ready app
 

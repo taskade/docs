@@ -52,15 +52,7 @@ I run a [INDUSTRY] and [USERS] need to [PROBLEM] because [CONTEXT]. They should 
 - **Device usage:** "Busy parents who primarily use mobile phones"
 - **Context of use:** "Staff who need to quickly enter data between customer interactions"
 
-### Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
-* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
-* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
-
-Each of these prompts names the data, a schedule and a business rule. For more examples, read [Your First Taskade Genesis Prompt](https://help.taskade.com/en/articles/12068507-your-first-taskade-genesis-prompt) and [A Maker's Guide to AI Prompts](https://help.taskade.com/en/articles/11958560-a-maker-s-guide-to-ai-prompts) in the help center.
+For more prompt examples, read [Your First Taskade Genesis Prompt](https://help.taskade.com/en/articles/12068507-your-first-taskade-genesis-prompt) and [A Maker's Guide to AI Prompts](https://help.taskade.com/en/articles/11958560-a-maker-s-guide-to-ai-prompts) in the help center.
 
 ## Testing Your App
 

@@ -311,14 +311,6 @@ Taskade Genesis turns one prompt into a live, hosted app with its own data, AI a
 * **AI agents** answer questions and write drafts from the projects and files that you add as knowledge. Read [AI Agents Getting Started](../genesis-living-system-builder/ai-features/ai-agents-getting-started.md).
 * **Automations** run the next steps for you when a trigger fires, for example a schedule or a new task. Read [Chapter 4: Automation](index/04_automation.md).
 
-### Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
-* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
-* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
-
 <figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1110-prompt-demo.gif" alt="Taskade Genesis turns a one-sentence prompt into a live CRM app with leads, deals and follow-up dates."><figcaption><p>Taskade Genesis turns the prompt "Build a CRM for my business with leads, deals and follow-up dates." into a live CRM app (sample data).</p></figcaption></figure>
 
 ### Clone a ready app
