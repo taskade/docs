@@ -62,7 +62,7 @@ If you pin an agent or automation **to one tier**, it stays on that tier until y
 | An automation that runs many times and must be fast and cheap | **Instant** or **Standard** |
 | An agent that designs workflows, apps or complex plans | **Thinking** |
 | An agent that audits, compares data or controls other agents | **Reasoning** |
-| You tested the models and prefer one model | One model from **All Models**. Each row shows its credit cost and its plan badge, if it has one. |
+| You tested the models and prefer one model | One model from **All Models**. Each row shows its plan badge, if it has one. |
 
 If you pin an agent to **one model**, TSK-1 does not route its requests. The agent always uses that model. Each model in the picker shows the plan that it needs. Claude runs on your own API key (BYOK) in custom agents on Pro and up.
 
@@ -70,9 +70,9 @@ If you pin an agent to **one model**, TSK-1 does not route its requests. The age
 
 ## Credits
 
-Each tier has its own credit rate. The model picker in the app shows the rates. Auto bills at the rate of the tier that it selects. A pinned custom model bills at the rate of that model.
+Each tier has its own credit rate, and the rates can change. The model menu shows no credit number. It marks the tiers that use more credits with **Uses more credits**. Auto bills at the rate of the tier that it selects. A pinned custom model bills at the rate of that model.
 
-Read [Credits & Billing](../../account-management/credits-and-billing.md) for the current rates.
+Read [Credits & Billing](../../account-management/credits-and-billing.md) for how AI credits work.
 
 ***
 
@@ -109,7 +109,7 @@ Clone a ready app from the Taskade App Factory, then make it yours.
 
 ### Which AI model runs behind each TSK-1 tier?
 
-Taskade does not name a model for a tier. Each tier runs on frontier models from top AI labs, and Taskade can change those models with no change to your settings.
+Taskade does not name a model for a tier. Each tier runs on frontier models from top AI labs, and Taskade can change those models with no change to your settings. The models behind the tiers and **Auto** change often. For the models that you can pick now and their TSK-1 benchmark results, read the [AI model directory](https://www.taskade.com/models) and the [TSK-1 benchmark](https://www.taskade.com/tsk).
 
 ### Can I use TSK-1 on the Free plan?
 
@@ -132,7 +132,7 @@ A new agent uses **Auto** on every plan. To pin a tier, pick it in the model pic
 | [AI Agents Getting Started](ai-agents-getting-started.md) | Make your first agent and choose a TSK-1 tier |
 | [Agent Knowledge & Memory](agent-knowledge.md) | Give agents context from your projects |
 | [Multi-Agent Collaboration](multi-agents.md) | Make agents work together with TSK-1 Reasoning |
-| [Credits & Billing](../../account-management/credits-and-billing.md) | The credit cost of each tier |
+| [Credits & Billing](../../account-management/credits-and-billing.md) | How AI credits work for each tier |
 | [AI Agent Teams](agent-teams.md) | Build a team of agents for complex work |
 | [Automations Overview](../automation/README.md) | Use AI steps in automations |
 
