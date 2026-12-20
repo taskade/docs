@@ -28,6 +28,27 @@ These endpoints create, read, copy, complete, and restore the Projects that form
 
 ## Summary of Endpoints
 
+<!-- endpoint-index:start -->
+
+Every path starts with `https://www.taskade.com/api/v1`. The page of each operation has a plain-text request and response section below its interactive block.
+
+| Operation | Method | Path | Page |
+| --- | --- | --- | --- |
+| Get Project | `GET` | `/projects/{projectId}` | [get-project.md](get-project.md) |
+| Complete Project | `POST` | `/projects/{projectId}/complete` | [complete-project.md](complete-project.md) |
+| Restore Project | `POST` | `/projects/{projectId}/restore` | [restore-project.md](restore-project.md) |
+| Copy Project | `POST` | `/projects/{projectId}/copy` | [copy-project.md](copy-project.md) |
+| Create Project | `POST` | `/projects` | [create-project.md](create-project.md) |
+| Create From Template | `POST` | `/projects/from-template` | [create-from-template.md](create-from-template.md) |
+| Get Project Members | `GET` | `/projects/{projectId}/members` | [get-project-members.md](get-project-members.md) |
+| Get Project Fields | `GET` | `/projects/{projectId}/fields` | [get-project-fields.md](get-project-fields.md) |
+| Get Share Link | `GET` | `/projects/{projectId}/shareLink` | [get-share-link.md](get-share-link.md) |
+| Update Share Link | `PUT` | `/projects/{projectId}/shareLink` | [update-share-link.md](update-share-link.md) |
+| Get Project Blocks | `GET` | `/projects/{projectId}/blocks` | [get-project-block.md](get-project-block.md) |
+| Get Project Tasks | `GET` | `/projects/{projectId}/tasks` | [get-project-tasks.md](get-project-tasks.md) |
+
+<!-- endpoint-index:end -->
+
 ### Get Project
 
 {% openapi src="../../../.gitbook/assets/api-0.1.0.json" path="/projects/{projectId}" method="get" expanded="true" %}
