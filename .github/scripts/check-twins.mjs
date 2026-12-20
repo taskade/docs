@@ -18,7 +18,7 @@
 //           and the Source, Section, Updated, and "Index of all pages" lines), without
 //           any "- Updated:" line, and with whitespace normalized.
 //   facts   the fact tokens of the body: numbers with a unit, ranges with a unit
-//           (2-5 minutes), plan gates, plan numbers, the cells of a plan table,
+//           (2-5 minutes, 5-minute), plan gates, plan numbers, the cells of a plan table,
 //           **bold UI labels**, UI paths (A → B) in bold or in link text, and
 //           `backticked names`. The check ignores fenced code blocks, images, link
 //           targets, and each bare URL (a URL that is not in inline code). A URL in
@@ -124,8 +124,9 @@ const NUM_RANGE = new RegExp(
   String.raw`(?<![\w.$/#-])(${NUMBER})(?:[ \u00a0]?[-\u2013\u2014][ \u00a0]?|[ \u00a0]to[ \u00a0])(${NUMBER})(?![\d-])[ \u00a0]?(${UNIT})(?![\w-])` + PER_PART,
   'gi',
 );
+// A hyphen can join a number and its unit: "5-minute window" gives "5 minute".
 const NUM_UNIT = new RegExp(
-  String.raw`(?<![\w.$/#-])(${NUMBER})(?![\d-])(?:[ \u00a0]?(${UNIT})(?![\w-]))?` + PER_PART,
+  String.raw`(?<![\w.$/#-])(${NUMBER})(?:-(?=(?:${UNIT})(?![\w-]))|(?![\d-]))(?:[ \u00a0]?(${UNIT})(?![\w-]))?` + PER_PART,
   'gi',
 );
 // "the 2026 automation landscape": a calendar year in front of a unit word is not a quantity.
@@ -229,7 +230,9 @@ export function factTokens(markdown) {
 
   text = text.replace(/`([^`\n]+)`/g, (_, code) => {
     const name = code.trim();
-    if (name.length <= 60 && /[A-Za-z0-9]/.test(name)) facts.add(`\`${name.replace(ISO_DATE, '<date>')}\``);
+    // A long snippet is example text. A URL is a name at any length.
+    const short = name.length <= 60 || /^https?:\/\/\S+$/.test(name);
+    if (short && /[A-Za-z0-9]/.test(name)) facts.add(`\`${name.replace(ISO_DATE, '<date>')}\``);
     return ' ';
   });
 
