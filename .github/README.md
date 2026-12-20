@@ -1,8 +1,19 @@
 # Taskade documentation
 
+Describe an app in one prompt, and Taskade Genesis builds it as a live app with its data in projects, its AI agents and its automations. You can share the app with a link, put it on your own domain (Starter and up), let visitors sign in, or start from a ready App Kit.
+
+## Where to start
+
+* Build an app from a prompt: [taskade.com/create](https://www.taskade.com/create)
+* Start from a ready App Kit: [taskade.com/apps](https://www.taskade.com/apps)
+* Read how Taskade Genesis works: [Taskade Genesis overview](https://docs.taskade.com/taskade-genesis/genesis)
+* Connect your AI agent to Taskade: [Connect an AI Agent](https://docs.taskade.com/quick-start/ai-agents)
+
+## About this repository
+
 This repository is the source of [docs.taskade.com](https://docs.taskade.com), the documentation for Taskade, Taskade Genesis and Taskade EVE. GitBook syncs the `main` branch to the site, and GitHub shows this file only on the repository page.
 
-## Links
+## Developer links
 
 | Resource | Link |
 | --- | --- |
