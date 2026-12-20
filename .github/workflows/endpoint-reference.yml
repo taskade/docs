@@ -27,5 +27,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Self-test of the marker rules
+        run: node .github/scripts/gen-endpoint-md.mjs --self-test
       - name: Plain-text endpoint sections match the OpenAPI file
         run: node .github/scripts/gen-endpoint-md.mjs --check

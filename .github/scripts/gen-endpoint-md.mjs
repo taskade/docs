@@ -7,8 +7,9 @@
 // from .gitbook/assets/api-0.1.0.json and writes a collapsed <details> section directly
 // after its block, between two marker comments, so that a rerun replaces it.
 //
-//   node .github/scripts/gen-endpoint-md.mjs           # write the sections
-//   node .github/scripts/gen-endpoint-md.mjs --check   # exit 1 and list the files that are out of date
+//   node .github/scripts/gen-endpoint-md.mjs              # write the sections
+//   node .github/scripts/gen-endpoint-md.mjs --check      # exit 1 and list the files that are out of date
+//   node .github/scripts/gen-endpoint-md.mjs --self-test  # test the marker rules on sample pages
 //
 // Pages: every .md file under apis-living-system-development/comprehensive-api-guide/
 // and apis-living-system-development/bundles.md.
@@ -22,10 +23,15 @@
 //
 // A $ref that does not resolve is skipped with a warning, and its row has the type "unknown".
 // A page that has a generated section and no {% openapi %} block loses the section.
+//
+// Markers: each generated part starts with a start marker and ends with an end marker. A page
+// that has a start marker with no end marker, or an end marker with no start marker, stops the
+// script with exit 1 before it writes a file. A section that lost both markers (for example
+// after a GitBook edit) is found by its <summary> line, and a rerun replaces it.
 // Rerun the script after a change to the OpenAPI file or to a {% openapi %} block, and commit
 // the result.
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { join, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('../..', import.meta.url));
@@ -388,6 +394,8 @@ function sample(schema, name, ctx, state, depth = 0, parent = '') {
     if (s.format === 'date') return '2026-12-31';
     if (s.format === 'date-time') return '2026-12-31T15:30:00Z';
     if (s.format === 'uri' || s.format === 'url') return 'https://example.com';
+    // The file name in the URL of an upload example is the name of the file that curl sends.
+    if (name === 'filename' && state.filename) return state.filename;
     return SAMPLE_TEXT[name] ?? 'example';
   }
   return undefined;
@@ -405,6 +413,14 @@ function fileExtension(contentType) {
   if (contentType.includes('zip')) return 'zip';
   if (contentType.includes('pdf')) return 'pdf';
   return 'bin';
+}
+
+// The file of an upload example. Its name agrees with the media type of the request body in
+// the OpenAPI file. application/octet-stream means a file of any type, so its example has a
+// neutral name.
+function uploadFile(contentType) {
+  const extension = fileExtension(contentType);
+  return extension === 'bin' ? 'file.bin' : SAMPLE_TEXT.filename.replace(/\.[^.]+$/, `.${extension}`);
 }
 
 function section(path, method, op) {
@@ -469,7 +485,8 @@ function section(path, method, op) {
   lines.push('');
 
   // curl.
-  const state = { usesEnv: false, pathVars: new Set() };
+  const upload = bodySchema && !jsonBody ? uploadFile(bodyType) : null;
+  const state = { usesEnv: false, pathVars: new Set(), filename: upload };
   let url = BASE_URL + path.replace(/\{([^}]+)\}/g, (_, n) => {
     state.pathVars.add(envName(n));
     return `$${envName(n)}`;
@@ -486,9 +503,9 @@ function section(path, method, op) {
     curl.push(`  -H "Content-Type: ${bodyType}"`);
     curl.push(`  -d ${shellBody(value ?? {}, state.usesEnv)}`);
   } else if (bodySchema) {
-    const file = SAMPLE_TEXT.filename;
-    curl.push('  -H "Content-Type: application/pdf"');
-    curl.push(`  --data-binary @${file}`);
+    // The media type of the request body in the OpenAPI file, not a fixed type.
+    curl.push(`  -H "Content-Type: ${bodyType}"`);
+    curl.push(`  --data-binary @${upload}`);
   }
   if (download) curl.push(`  -o download.${fileExtension(okType)}`);
   lines.push('```bash');
@@ -556,7 +573,7 @@ function listPages() {
   const out = [];
   const walk = (dir) => {
     for (const name of readdirSync(join(ROOT, dir)).sort()) {
-      const rel = join(dir, name);
+      const rel = posix.join(dir, name);
       if (statSync(join(ROOT, rel)).isDirectory()) walk(rel);
       else if (name.endsWith('.md')) out.push(rel);
     }
@@ -567,12 +584,49 @@ function listPages() {
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+const MARKER_PAIRS = [
+  [START, END],
+  [INDEX_START, INDEX_END],
+];
+
+// One generated part: a start marker, then text that holds no other start marker, then the end
+// marker. Without that limit, a page that lost one end marker matched from its start marker to
+// the end marker of the next section, and the hand-written text between them was deleted.
+const generatedPart = (start, end) =>
+  new RegExp(`\\n*${escapeRe(start)}(?:(?!${escapeRe(start)})[\\s\\S])*?${escapeRe(end)}`, 'g');
+
+// The marker problems of a page. Each start marker must have an end marker after it, before
+// the next start marker. An empty list means that strip() can remove each generated part.
+function markerProblems(text) {
+  const problems = [];
+  const lineOf = (index) => text.slice(0, index).split('\n').length;
+  for (const [start, end] of MARKER_PAIRS) {
+    const marks = [...text.matchAll(new RegExp(`${escapeRe(start)}|${escapeRe(end)}`, 'g'))];
+    const starts = marks.filter((m) => m[0] === start).length;
+    const ends = marks.length - starts;
+    const lost = [];
+    let open = null;
+    for (const m of marks) {
+      if (m[0] === start) {
+        if (open) lost.push(`the start marker on line ${lineOf(open.index)} has no end marker`);
+        open = m;
+      } else {
+        if (!open) lost.push(`the end marker on line ${lineOf(m.index)} has no start marker`);
+        open = null;
+      }
+    }
+    if (open) lost.push(`the start marker on line ${lineOf(open.index)} has no end marker`);
+    if (lost.length) problems.push(`${starts} start markers (${start}) and ${ends} end markers (${end}): ${lost.join(', ')}`);
+  }
+  return problems;
+}
+
 // Removes every generated part, so that the text is the hand-written page again.
 // A <details> with our summary and no markers (for example after a GitBook edit) is removed too.
 function strip(text) {
   return text
-    .replace(new RegExp(`\\n*${escapeRe(START)}[\\s\\S]*?${escapeRe(END)}`, 'g'), '')
-    .replace(new RegExp(`\\n*${escapeRe(INDEX_START)}[\\s\\S]*?${escapeRe(INDEX_END)}`, 'g'), '')
+    .replace(generatedPart(START, END), '')
+    .replace(generatedPart(INDEX_START, INDEX_END), '')
     .replace(
       new RegExp(`\\n*<details>\\s*<summary>${escapeRe(SUMMARY)}</summary>[\\s\\S]*?</details>\\n*`, 'g'),
       (m, offset, all) => (offset + m.length === all.length ? '\n' : '\n\n'),
@@ -620,8 +674,10 @@ function withIndex(file, text, pages) {
     if (!op) continue;
     const key = `${block.method} ${block.path}`;
     const candidates = pages.get(key) ?? [];
-    const target = candidates.find((p) => dirname(p) === dirname(file)) ?? candidates[0];
-    const link = target ? `[${relative(dirname(file), target)}](${relative(dirname(file), target)})` : '—';
+    const target = candidates.find((p) => posix.dirname(p) === posix.dirname(file)) ?? candidates[0];
+    // posix.relative, so that the link is the same on every operating system.
+    const href = target ? posix.relative(posix.dirname(file), target) : '';
+    const link = target ? `[${href}](${href})` : '—';
     const name = headingBefore(text, block.start) || op.description || op.operationId;
     rows.push(`| ${cell(name)} | \`${block.method.toUpperCase()}\` | \`${block.path}\` | ${link} |`);
   }
@@ -644,9 +700,63 @@ function withIndex(file, text, pages) {
   return `${text.slice(0, at)}${sep}${table}${h2 ? '' : '\n\n'}${text.slice(at)}`;
 }
 
+// ---------------------------------------------------------------- self-test
+
+// Sample pages that prove the marker rules. No file is read or written.
+function selfTest() {
+  const block = (path) => `{% openapi src="${SPEC_FILE}" path="${path}" method="get" %}\n[${SPEC_FILE}](${SPEC_FILE})\n{% endopenapi %}`;
+  const details = `<details>\n\n<summary>${SUMMARY}</summary>\n\n**Request:** \`GET /a\`\n\n</details>`;
+  const part = `${START}\n\n${details}\n\n${END}`;
+  const index = `${INDEX_START}\n\n| Operation | Method | Path | Page |\n| --- | --- | --- | --- |\n\n${INDEX_END}`;
+  const second = `### Generate Agent in Folder\n\n${block('/b')}`;
+  const written = `# Folders\n\n### Get Folder Agents\n\n${block('/a')}\n\n### Generate Agent in Folder\n\n${block('/b')}\n`;
+  const generated = `# Folders\n\n### Get Folder Agents\n\n${block('/a')}\n\n${part}\n\n### Generate Agent in Folder\n\n${block('/b')}\n\n${part}\n`;
+  const withoutEnd = generated.replace(END, '');
+  const withoutStart = generated.replace(START, '');
+  const withoutMarkers = generated.replace(START, '').replace(END, '');
+  const withIndexPart = `# Folders\n\n## Summary\n\n${index}\n\n${block('/a')}\n`;
+  const cases = [
+    ['a complete page has no marker problem', markerProblems(generated).length === 0],
+    ['a complete page strips to the hand-written page', strip(generated) === written],
+    ['a lost end marker is a problem', markerProblems(withoutEnd).length === 1],
+    ['a lost end marker names its counts', /^2 start markers .* and 1 end markers /.test(markerProblems(withoutEnd)[0] ?? '')],
+    ['a lost end marker does not delete the next heading and block', strip(withoutEnd).includes(second)],
+    ['a lost start marker is a problem', markerProblems(withoutStart).length === 1],
+    ['a lost start marker does not delete the next heading and block', strip(withoutStart).includes(second)],
+    ['an end marker before its start marker is a problem', markerProblems(`${END}\n\n${START}\n`).length === 1],
+    ['a section with no markers has no marker problem', markerProblems(withoutMarkers).length === 0],
+    ['a section with no markers is removed, so that a rerun replaces it', strip(withoutMarkers) === written],
+    ['a complete index strips to the hand-written page', strip(withIndexPart) === `# Folders\n\n## Summary\n\n${block('/a')}\n`],
+    ['a lost index end marker is a problem', markerProblems(withIndexPart.replace(INDEX_END, '')).length === 1],
+  ];
+  const failed = cases.filter(([, ok]) => !ok);
+  for (const [name] of failed) console.error(`self-test failed: ${name}`);
+  if (failed.length) process.exit(1);
+  console.log(`self-test passed (${cases.length} cases)`);
+  process.exit(0);
+}
+
+if (process.argv.includes('--self-test')) selfTest();
+
 const check = process.argv.includes('--check');
 const files = listPages();
-const sources = new Map(files.map((f) => [f, strip(readFileSync(join(ROOT, f), 'utf8'))]));
+const originals = new Map(files.map((f) => [f, readFileSync(join(ROOT, f), 'utf8')]));
+
+// A page with a lost marker stops the run here, before a file is written.
+let markerErrors = 0;
+for (const [file, text] of originals) {
+  for (const problem of markerProblems(text)) {
+    markerErrors += 1;
+    console.error(`error: ${file}: ${problem}.`);
+    if (process.env.GITHUB_ACTIONS) console.log(`::error file=${file}::A generated section lost a marker: ${problem}.`);
+  }
+}
+if (markerErrors) {
+  console.error('No file was written. In each page above, add the lost marker again, or delete the marker that is left together with its <details> block. Then run node .github/scripts/gen-endpoint-md.mjs.');
+  process.exit(1);
+}
+
+const sources = new Map(files.map((f) => [f, strip(originals.get(f))]));
 
 // Single-operation pages, for the Page column of an index.
 const pages = new Map();
@@ -675,7 +785,7 @@ for (const [file, text] of sources) {
       sectionPages += 1;
     }
   }
-  const current = readFileSync(join(ROOT, file), 'utf8');
+  const current = originals.get(file);
   if (next === current) continue;
   stale.push(file);
   if (!check) writeFileSync(join(ROOT, file), next);

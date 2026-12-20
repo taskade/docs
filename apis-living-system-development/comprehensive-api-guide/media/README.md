@@ -134,10 +134,10 @@ curl -L "https://www.taskade.com/api/v1/medias/$MEDIA_ID/download" \
 | raw body | body | string (binary) | Yes | The raw file bytes. Set Content-Type to the type of the file. |
 
 ```bash
-curl -X POST "https://www.taskade.com/api/v1/medias/spaces/$SPACE_ID/upload?filename=report.pdf" \
+curl -X POST "https://www.taskade.com/api/v1/medias/spaces/$SPACE_ID/upload?filename=file.bin" \
   -H "Authorization: Bearer $TASKADE_TOKEN" \
-  -H "Content-Type: application/pdf" \
-  --data-binary @report.pdf
+  -H "Content-Type: application/octet-stream" \
+  --data-binary @file.bin
 ```
 
 **Response `200`** (Uploaded media file details) has the fields `ok`, `item`. Example from the OpenAPI file:
