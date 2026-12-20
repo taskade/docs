@@ -7,7 +7,7 @@ description: >-
 
 This page lists each change to the public Taskade developer contract: endpoints, parameters, MCP tools, webhook events, authentication, limits and deprecations. Product release notes are at [taskade.com/changelog](https://www.taskade.com/changelog).
 
-Each entry gives the date, the exact name, one sentence, and the release note that covers the change. The newest month comes first. For changes before August 2026, read the [Changelog (2026)](changelog-2026/README.md) archive.
+Each dated entry gives the date, the exact name, one sentence, and the release note that covers the change. The newest month comes first. For changes before August 2026, read the [Changelog (2026)](changelog-2026/README.md) archive.
 
 {% hint style="info" %}
 The live specs always show the current contract: [Action API v2](https://www.taskade.com/api/documentation/v2), [REST API v1](https://www.taskade.com/api/documentation/v1), and the hosted MCP tool list at [tools.json](https://www.taskade.com/.well-known/mcp/tools.json).
@@ -25,8 +25,8 @@ The live specs always show the current contract: [Action API v2](https://www.tas
 * 2026-12-08 · `list_my_apps` · This new tool lists your apps with the live link, the publish state and a health line for each, or gives the details of one app. [v6.329.0](https://www.taskade.com/changelog/v6.329.0)
 * 2026-12-08 · `app_versions` · This new tool lists the versions of an app and restores an earlier version after a preview and a yes from the user. [v6.329.0](https://www.taskade.com/changelog/v6.329.0)
 * 2026-12-08 · `export_app` · This new tool returns a short-lived download link to the App Kit file of an app, the same file that **Publish** gives. [v6.329.0](https://www.taskade.com/changelog/v6.329.0)
-* 2026-12-08 · `create_automation` and `add_automation_step` · These tools now add filters, branches, loops, waits and **Wait for approval** steps, and a new automation can start from a form or a webhook. [v6.329.0](https://www.taskade.com/changelog/v6.329.0)
-* 2026-12-08 · `create_automation` · For an automation that starts from a webhook, the tool gets the webhook address but never its secret token. [v6.329.0](https://www.taskade.com/changelog/v6.329.0)
+* 2026-12-08 · `add_automation_step` · This tool now adds a filter, a branch, a loop, a wait or a **Wait for approval** step to an automation that is off, also inside a loop or one path of a branch. [v6.329.0](https://www.taskade.com/changelog/v6.329.0)
+* 2026-12-08 · `create_automation` · A new automation can now start from a form or a webhook, and for a webhook start the tool gets the webhook address but never its secret token. [v6.329.0](https://www.taskade.com/changelog/v6.329.0)
 * 2026-12-04 · `search` and `fetch` · ChatGPT deep research can now search your Taskade workspace and read your projects as a source. [v6.326.0](https://www.taskade.com/changelog/v6.326.0)
 * 2026-12-04 · `set_app_list_private` · The workspace owner can ask an AI tool to make one list of an app **Signed-in users only**, and the tool never opens a list. [v6.326.0](https://www.taskade.com/changelog/v6.326.0)
 * 2026-12-04 · MCP prompts · The server now offers **Get started**, **Build an app** and **Clone an App Kit**, and a client can show them as ready commands. [v6.326.0](https://www.taskade.com/changelog/v6.326.0)
@@ -45,7 +45,7 @@ The live specs always show the current contract: [Action API v2](https://www.tas
 * 2026-11-19 · `app_users` · This new tool shows the workspace owner who has an account in an app, and sets open or invite-only sign-up. [v6.315.0](https://www.taskade.com/changelog/v6.315.0)
 * 2026-11-16 · `listTasks` `fields` and `filter` · `listTasks` and `list_tasks` can now give the field values of each task by name, and keep only the rows that match a filter. [v6.314.0](https://www.taskade.com/changelog/v6.314.0)
 * 2026-11-16 · `set_field` · A connected AI tool can now add or rename a custom field, and the Action API has the same operation as `setField`. [v6.314.0](https://www.taskade.com/changelog/v6.314.0)
-* 2026-11-16 · `create_task` `fields` · A connected AI tool can now add a task with its field values, and `createTask` takes the same `fields` key. [v6.314.0](https://www.taskade.com/changelog/v6.314.0)
+* 2026-11-16 · `create_task` `fields` · A connected AI tool can now add a task with its field values, and each task of a `createTask` call takes the same `fields` key. [v6.314.0](https://www.taskade.com/changelog/v6.314.0)
 * 2026-11-16 · `create_project` `view` and `rename_project` · A connected AI tool can now choose the view of a new project and rename a project, and `createProject` takes the same `view` key. [v6.314.0](https://www.taskade.com/changelog/v6.314.0)
 * 2026-11-16 · Password fields · Taskade no longer sends a saved Password value to the API. [v6.314.0](https://www.taskade.com/changelog/v6.314.0)
 * 2026-11-12 · Text fields · The MCP server and the Public API now save a number-only value in a Text field, and quoted text keeps every digit of a long number. [v6.311.0](https://www.taskade.com/changelog/v6.311.0)
@@ -79,6 +79,6 @@ The live specs always show the current contract: [Action API v2](https://www.tas
 
 The live contract has these items today, but no release note gives their date.
 
-* `client_secret_basic` · The OAuth token endpoint accepts HTTP Basic client authentication, as the [server metadata](https://www.taskade.com/.well-known/oauth-authorization-server) lists. See [Authentication](../apis-living-system-development/developers/authentication.md#client-authentication-at-the-token-endpoint). [taskade.com/changelog](https://www.taskade.com/changelog)
-* `X-Taskade-Signature-V2` · Taskade signs the `X-Taskade-Timestamp` value and the raw body of each signed webhook delivery, so a receiver can refuse an old copy. See [Webhooks](../apis-living-system-development/webhooks.md). [taskade.com/changelog](https://www.taskade.com/changelog)
-* Free plan daily limit · On a Free workspace, the API calls of a personal access token share the daily limit of the hosted MCP server: 100 write calls and 200 calls in all for each person. [taskade.com/changelog](https://www.taskade.com/changelog)
+* `client_secret_basic` · The OAuth token endpoint accepts HTTP Basic client authentication, as the [server metadata](https://www.taskade.com/.well-known/oauth-authorization-server) lists. See [Authentication](../apis-living-system-development/developers/authentication.md#client-authentication-at-the-token-endpoint).
+* `X-Taskade-Signature-V2` · Taskade signs the `X-Taskade-Timestamp` value and the raw body of each signed webhook delivery, so a receiver can refuse an old copy. See [Webhooks](../apis-living-system-development/webhooks.md#validate-delivery-signatures).
+* Free plan daily limit · On a Free workspace, the API calls of a personal access token share the daily limit of the hosted MCP server: 100 write calls and 200 calls in all for each person. The description of the [Action API v2 spec](https://www.taskade.com/api/documentation/v2) states this limit.

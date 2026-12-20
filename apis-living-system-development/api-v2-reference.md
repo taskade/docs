@@ -315,7 +315,7 @@ print(res.json()["item"]["id"])
 { "ok": true, "item": { "id": "Pj8sK2nV4wQx6ZbE", "name": "Q2 Planning" } }
 ```
 
-The response can also have a `warnings` array. Each entry names one `kind` of content that the import did not keep, for example `html` or `table`, with a `count` and the `firstLine` of the first case. An empty array means that the import kept everything.
+The response can also have a `warnings` array. Each entry names one `kind` of content that the import did not keep, for example `html` or `table`, with a `count`. An entry can also have `firstLine`, the Markdown line of the first case. An empty array means that the import kept everything.
 
 ---
 
@@ -337,7 +337,8 @@ The cursors and `limit` apply to the filtered list.
 
 `filter` takes these operators:
 
-* Comparison: `$eq`, `$ne`, `$gt`, `$gte`, `$lt`, `$lte`, and `$exists`.
+* Comparison: `$eq`, `$ne`, `$gt`, `$gte`, `$lt`, and `$lte`.
+* Presence: `$exists`.
 * Text match: `$regex`. It finds a plain substring and ignores case. It is not a regular expression.
 * Logic: `$and` and `$or`.
 

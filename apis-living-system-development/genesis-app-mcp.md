@@ -346,7 +346,7 @@ You are done when the client calls `list_spaces` and shows your workspaces. The 
 
 ## The MCP toolset
 
-The tables below list every tool that the hosted server exposes: workspace, project, task, agent, automation, app-editing, app, app access, App Kit, Taskade EVE, search, and guide tools. The public tool list at `https://www.taskade.com/.well-known/mcp/tools.json` gives the same names and a `count`. On December 21, 2026, the count was 73. The server also exposes a `taskade://getting-started` resource that an MCP client can read as a quickstart.
+The tables below list every tool that the hosted server exposes: workspace, project, task, agent, automation, app-editing, app, app access, App Kit, Taskade EVE, search, and guide tools. The public tool list at `https://www.taskade.com/.well-known/mcp/tools.json` gives the same names and the current `count` of tools. The server also exposes a `taskade://getting-started` resource that an MCP client can read as a quickstart.
 
 Most tools mirror an [Action API v2](api-v2-reference.md) operation. The MCP-native tools are `inspect_space`, `read_project`, `list_automations`, `write_file`, `run_flow`, `get_flow_runs`, `switch_automation`, `edit_automation`, `app_access`, `app_users`, `list_my_kits`, `publish_kit_version`, `search_kits`, and `clone_kit`. These tools are MCP-native too: `list_automation_pieces`, `create_automation`, `add_automation_step`, `learn_taskade`, `build_app`, `get_build`, `set_app_list_private`, `search`, `fetch`, `list_my_apps`, `app_versions`, and `export_app`.
 
