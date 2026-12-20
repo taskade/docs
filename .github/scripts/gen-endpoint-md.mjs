@@ -46,6 +46,7 @@ const START = '<!-- endpoint-reference:start -->';
 const END = '<!-- endpoint-reference:end -->';
 const INDEX_START = '<!-- endpoint-index:start -->';
 const INDEX_END = '<!-- endpoint-index:end -->';
+const INDEX_HEADER = '| Operation | Method | Path | Page |';
 const BLOCK = /\{%\s*openapi\b([^%]*)%\}[\s\S]*?\{%\s*endopenapi\s*%\}/g;
 
 const spec = JSON.parse(readFileSync(join(ROOT, SPEC_FILE), 'utf8'));
@@ -646,11 +647,15 @@ function strip(text) {
     );
 }
 
-// A generated block that strip() cannot remove: its </details> is lost. A write would leave the
-// broken block on the page and add a second section below it.
+// Generated text that strip() cannot remove: a block that lost its </details>, or an index
+// table that lost both markers. A write would leave that text on the page and add a second
+// copy next to it.
 function leftoverProblems(text) {
-  const at = strip(text).indexOf(SUMMARY_LINE);
-  return at === -1 ? [] : [`a "${SUMMARY}" block has no </details> before the next {% openapi %} block or <details>`];
+  const rest = strip(text);
+  const problems = [];
+  if (rest.includes(SUMMARY_LINE)) problems.push(`a "${SUMMARY}" block has no </details> before the next {% openapi %} block or <details>`);
+  if (rest.includes(INDEX_HEADER)) problems.push(`an operation index table has no ${INDEX_START} and ${INDEX_END} markers around it`);
+  return problems;
 }
 
 function blocksOf(text) {
@@ -706,7 +711,7 @@ function withIndex(file, text, pages) {
     '',
     `Every path starts with \`${BASE_URL}\`. The page of each operation has a plain-text request and response section below its interactive block.`,
     '',
-    '| Operation | Method | Path | Page |',
+    INDEX_HEADER,
     '| --- | --- | --- | --- |',
     ...rows,
     '',
@@ -727,7 +732,7 @@ function selfTest() {
   const block = (path) => `{% openapi src="${SPEC_FILE}" path="${path}" method="get" %}\n[${SPEC_FILE}](${SPEC_FILE})\n{% endopenapi %}`;
   const details = `<details>\n\n<summary>${SUMMARY}</summary>\n\n**Request:** \`GET /a\`\n\n</details>`;
   const part = `${START}\n\n${details}\n\n${END}`;
-  const index = `${INDEX_START}\n\n| Operation | Method | Path | Page |\n| --- | --- | --- | --- |\n\n${INDEX_END}`;
+  const index = `${INDEX_START}\n\n${INDEX_HEADER}\n| --- | --- | --- | --- |\n\n${INDEX_END}`;
   const second = `### Generate Agent in Folder\n\n${block('/b')}`;
   const written = `# Folders\n\n### Get Folder Agents\n\n${block('/a')}\n\n### Generate Agent in Folder\n\n${block('/b')}\n`;
   const generated = `# Folders\n\n### Get Folder Agents\n\n${block('/a')}\n\n${part}\n\n### Generate Agent in Folder\n\n${block('/b')}\n\n${part}\n`;
@@ -757,6 +762,8 @@ function selfTest() {
     ['a section with no markers is removed, so that a rerun replaces it', strip(withoutMarkers) === written],
     ['a complete index strips to the hand-written page', strip(withIndexPart) === `# Folders\n\n## Summary\n\n${block('/a')}\n`],
     ['a lost index end marker is a problem', markerProblems(withIndexPart.replace(INDEX_END, '')).length === 1],
+    ['an index table with no markers is a problem', leftoverProblems(withIndexPart.replace(INDEX_START, '').replace(INDEX_END, '')).length === 1],
+    ['a complete index has no table that is left', leftoverProblems(withIndexPart).length === 0],
   ];
   const failed = cases.filter(([, ok]) => !ok);
   for (const [name] of failed) console.error(`self-test failed: ${name}`);
@@ -782,7 +789,7 @@ for (const [file, text] of originals) {
   }
 }
 if (markerErrors) {
-  console.error('No file was written. In each page above, add the lost marker or the lost </details> again, or delete what is left of the generated block. Then run node .github/scripts/gen-endpoint-md.mjs.');
+  console.error('No file was written. In each page above, add the lost marker or the lost </details> again, or delete what is left of the generated block or table. Then run node .github/scripts/gen-endpoint-md.mjs.');
   process.exit(1);
 }
 
