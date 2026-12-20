@@ -1,9 +1,11 @@
 ---
 description: >-
-  Connect Claude, Cursor and other AI tools to your Taskade workspace through the hosted MCP server. Call other MCP servers from automations.
+  MCP connectors link AI tools to your Taskade workspace through the hosted MCP server, and let automations and Taskade EVE call other MCP servers.
 ---
 
 # MCP Connectors
+
+This page explains Taskade MCP (Model Context Protocol) connectors: how AI tools work in your workspace, and how Taskade calls other MCP servers.
 
 ## Overview
 
@@ -74,6 +76,8 @@ Through the hosted server, your AI tool works with the three parts of Workspace 
 
 ## Edit Your Taskade Genesis App Over MCP
 
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 Your AI tool can change the source files of a Taskade Genesis app. It can write only in the `app/` folder:
 
 - Read a file before you edit it. An edit against an old copy can fail.
@@ -137,6 +141,18 @@ Your AI tool connects to your workspace. It can use the projects, tasks and agen
 Yes. MCP does not depend on the model. Each AI tool that supports MCP can connect to Taskade, with all models.
 </details>
 
+<details>
+<summary>What is an MCP connector?</summary>
+
+An MCP connector links an AI tool or an automation to an MCP server, so it can use the data and actions of another app. In Taskade, the hosted MCP server lets your AI tool in, and the MCP Client connector lets an automation call out.
+</details>
+
+<details>
+<summary>Can I add a custom MCP connector?</summary>
+
+Yes: open **Connections** > **MCP servers**, click **Add connector** > **Custom MCP server**, and paste the address in **Remote MCP server URL**. Taskade EVE then uses the tools of that server in chat, and an automation can call it with the MCP Client connector. Add only servers from developers that you trust.
+</details>
+
 ## Related guides
 
 - [Taskade MCP Server](https://www.taskade.com/learn/connect/mcp-server). Connect Claude, ChatGPT, Cursor, or VS Code
@@ -146,6 +162,11 @@ Yes. MCP does not depend on the model. Each AI tool that supports MCP can connec
 - [Agents and External MCP Servers](https://www.taskade.com/learn/connect/mcp-client). How an agent hands an outside MCP call to an automation
 - [Tools for AI Agents](https://www.taskade.com/learn/agents/agent-tools). The built-in agent tools
 - [MCP Developer Docs](https://www.taskade.com/docs/mcp). Client setup, [advanced usage](../../apis-living-system-development/workspace-mcp-advanced.md), and [connector details](../../apis-living-system-development/workspace-mcp-advanced.md#outbound-mcp-the-mcp-client-connector)
+- [Which Taskade MCP Do I Want?](../../apis-living-system-development/mcp-overview.md). Pick the MCP path by what starts the work
+- [Hosted Taskade MCP](../../apis-living-system-development/genesis-app-mcp.md). Connect an MCP client to the server at `https://www.taskade.com/mcp`
+- [Automations Overview](../automation/README.md). How a trigger starts an automation and its steps do the work
+- [MCP Connectors (Model Context Protocol)](https://help.taskade.com/en/articles/13929698-mcp-connectors-model-context-protocol). This guide in the help center
+- [Taskade integrations](https://www.taskade.com/integrations). The 100+ integrations for an app with no MCP server
 
 ---
 

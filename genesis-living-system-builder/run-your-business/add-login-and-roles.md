@@ -1,11 +1,13 @@
 ---
 description: >-
-  Add secure sign-in and access control to your Taskade Genesis app so the right people
-  see the right things — no code, no third-party auth provider.
+  A Taskade Genesis app gets login from GenesisAuth on every plan, per-user rows
+  from Private entries, and an Admin or Member role for each user.
 keywords: add login, access control, RBAC, app users, SSO, no-code
 ---
 
 # Add login and roles to your app
+
+Login and roles in a Taskade Genesis app come from GenesisAuth sign-in, **Private entries** for per-user rows, and App User roles (Admin or Member). Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 A Taskade Genesis app can have real user accounts and secure sign-in. [GenesisAuth](../community-and-sharing/genesis-auth.md) supplies them. You do not configure sign-in. You describe it when you build the app, for example *"users can sign in to see their own dashboard"*. Taskade Genesis then adds the sign-in screen and the session management.
 
@@ -107,12 +109,54 @@ GenesisAuth works on apps at your own web address, with no more settings. Sign-i
 
 ***
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+
+After the build, follow [Give each user only their own rows](#give-each-user-only-their-own-rows) and test with a second account.
+
+## Clone a ready app
+
+Clone an App Kit, then ask Taskade Genesis to *"add sign-in for users"* while you edit the app.
+
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Does app sign-in need a paid plan?
+
+No. App Users and app sign-in work on every plan, Free included. A link with one shared password needs Pro or above.
+
+### Does sign-in keep the records of each user private?
+
+No. Sign-in confirms who a visitor is. To show each person only their own rows, turn on **Private entries**, and then test the app with a second account.
+
+### Can workspace SSO sign people in to my app?
+
+No. Workspace SSO (Business and up) signs your team in to Taskade. It does not sign people in to a published app, so add each person on the **App Users** tab.
+
+### How fast does a role change take effect?
+
+A signed-in person gets the new role within 15 minutes. The workspace owner changes the role in the **Role** column of the **App users** table.
+
+***
+
 ## Next steps
 
 * New to building? Start with [Getting Started](../genesis/getting-started.md).
 * Read the full [GenesisAuth](../community-and-sharing/genesis-auth.md) page for access control and security best practices.
 * Connect a [custom domain](../space-apps-guide/custom-domains.md) for sign-in at your own address.
 * See login and roles in real apps: [Build a client portal](build-a-client-portal.md) and [Build an ops dashboard](build-an-ops-dashboard.md).
+* Read [Publish & Clone](../community-and-sharing/publish-and-clone.md) for the publish options, password links and listings.
+* Read the help center guide: [Publish and Clone Your Apps](https://help.taskade.com/en/articles/12165353-publish-and-clone-your-apps).
+* Start a new app with sign-in at [taskade.com/create](https://www.taskade.com/create).
 
 ---
 

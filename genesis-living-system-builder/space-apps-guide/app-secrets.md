@@ -1,9 +1,11 @@
 ---
 description: >-
-  Keep API keys and tokens in a safe store for each space, and use them in Taskade Genesis app code. The real credentials never leave the server.
+  App Secrets store API keys and tokens for a Taskade Genesis app. Your code uses an alias, and the server adds the real key to each outside call.
 ---
 
 # App Secrets & External API Calls
+
+App Secrets is the encrypted key store of a Taskade Genesis app, so your app calls outside APIs with no key in its code. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 **Connect your Taskade Genesis app to other services: weather APIs, payment providers, CRMs or any HTTP endpoint. Your credentials never show in the source code of your app.**
 
@@ -114,6 +116,49 @@ This guard runs on each publish, and you cannot skip it. It is a safety rule, no
 - **Change credentials regularly**: Update the secret value in the store. Your app code uses the alias and gets the new value at once.
 - **Give the smallest access**: If the external API has limited tokens (read-only, one resource), use the smallest access that your app needs.
 - **Never write secret aliases in logs or output**: The alias name can show which services your app connects to.
+
+***
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work. After the build, add the keys that the app needs under **Developer > Secrets**.
+
+* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+
+## Clone a ready app
+
+Clone an App Kit, then add your own keys to the copy under **Developer > Secrets**.
+
+* [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7)
+* [Simple Store Manager](https://www.taskade.com/apps/all/simple-store-manager-ujtqojrsimcct6io)
+* [Inventory Management Dashboard](https://www.taskade.com/apps/all/inventory-management-dashboard-94o8cjl33yz7z8ke)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### How do I keep a SendGrid API key out of my app code?
+
+Save the key as a secret, for example with the key `SENDGRID_API_KEY`. Your app code uses only that alias. The publish guard blocks a publish when it finds a credential in the code.
+
+### Can automations use App Secrets?
+
+Yes. When you add a secret in a workspace with an app, pick **Automations** under **Who uses this secret?**. Then pick the key in an automation step, such as **Create HMAC Signature**. Anyone who can edit automations in the workspace can use the secret in a step, but nobody can read its value.
+
+### Do I need a secret to connect Gmail or Slack?
+
+No. Connect Gmail, Slack, Notion and other popular apps in **Connections**, with no key to paste. The **Secrets** tab links to **Connections**. Premium integrations need a paid plan. Use a secret for a service that has no connection. Read [Integration Options](../automation/integrations.md).
+
+***
+
+## Related guides
+
+* [Add Login & Roles](../run-your-business/add-login-and-roles.md): sign-in and per-user rows for the app that uses your keys.
+* [Go-Live Checklist](../run-your-business/go-live-checklist.md): the checks to do before you publish.
+* Help center: [What is Taskade Genesis?](https://help.taskade.com/en/articles/13930547-what-is-taskade-genesis) lists App Secrets with the other app features.
+* See the [100+ integrations](https://www.taskade.com/integrations) that Taskade connects to.
 
 ---
 

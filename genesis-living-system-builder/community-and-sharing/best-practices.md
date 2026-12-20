@@ -5,6 +5,10 @@ description: >-
 
 # Best Practices for Genesis Success
 
+This page lists best practices to write prompts for Taskade Genesis, test your app, make changes and run the app for real users.
+
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 These tips come from Taskade Genesis users who build good apps. Use them to build better apps in less time.
 
 ## Writing Effective Prompts
@@ -47,6 +51,16 @@ I run a [INDUSTRY] and [USERS] need to [PROBLEM] because [CONTEXT]. They should 
 - **Technical comfort level:** "Elderly clients who prefer simple interfaces"
 - **Device usage:** "Busy parents who primarily use mobile phones"
 - **Context of use:** "Staff who need to quickly enter data between customer interactions"
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
+* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
+* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
+
+Each of these prompts names the data, a schedule and a business rule. For more examples, read [Your First Taskade Genesis Prompt](https://help.taskade.com/en/articles/12068507-your-first-taskade-genesis-prompt) and [A Maker's Guide to AI Prompts](https://help.taskade.com/en/articles/11958560-a-maker-s-guide-to-ai-prompts) in the help center.
 
 ## Testing Your App
 
@@ -319,6 +333,15 @@ I run a [INDUSTRY] and [USERS] need to [PROBLEM] because [CONTEXT]. They should 
 - **Build connected systems** where apps work together.
 - **Help other team members** build their own apps.
 
+### Clone a ready app
+
+Clone a free App Kit to see how a finished app is built before you write your own prompt:
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq)
+* [Overdue Invoice Chaser](https://www.taskade.com/apps/all/overdue-invoice-chaser-x5fx6vls0v5484g7)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
 ---
 
 ## Quick Reference Checklist
@@ -346,6 +369,20 @@ I run a [INDUSTRY] and [USERS] need to [PROBLEM] because [CONTEXT]. They should 
 - [ ] Keep security and privacy in mind
 - [ ] Share your results and learn from others
 - [ ] Look for more apps that you can build
+
+## Frequently asked questions
+
+### What makes a good Taskade Genesis prompt?
+
+A good prompt names your industry, your users, the problem and what must happen automatically. Add business rules, such as a cancellation window, and describe the full user journey. Read [A Maker's Guide to AI Prompts](../genesis/prompt-guide.md).
+
+### What do I do if a change breaks my app?
+
+If the preview shows an app error, click **Fix with AI**. To go back, open **Version history** and click **Restore Version** on a version that works. A restore keeps your data, and [Debugging Genesis Apps](../genesis/debugging-genesis-apps.md) has more steps.
+
+### How do I make sure that each user sees only their own data?
+
+Publish the app with **Each person signs in**, turn on **Private entries** and pick the owner field. Then sign in with a second account and make sure that it shows only its own rows. Read [Add login and roles](../run-your-business/add-login-and-roles.md).
 
 ---
 

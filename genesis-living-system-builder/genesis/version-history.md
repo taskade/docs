@@ -1,9 +1,11 @@
 ---
 description: >-
-  View, compare, and restore Taskade Genesis app versions, with auto vs manual publish controls and the Code tab.
+  Taskade Genesis version history saves versions of your app as you build, so you can preview one, restore it, and choose when the restore goes live.
 ---
 
 # Genesis Version History
+
+Taskade Genesis version history keeps saved versions of your app, so you can preview one, restore it, and choose when the restore goes live. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 ---
 
@@ -136,6 +138,45 @@ Prefer **Manual** publish for any Genesis app in active use. It gives you a revi
 | **Restore before re-building** | If something breaks, restore instead of trying to fix — it's faster |
 | **Note your milestones** | Remember which versions represent stable, working states |
 | **Experiment boldly** | Version history is your safety net — try radical redesigns knowing you can always go back |
+
+---
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+
+Taskade Genesis saves versions while it builds and while you change the app. If a change breaks the app, restore an earlier version, or follow [Debugging Genesis Apps](./debugging-genesis-apps.md). For the full loop from prompt to app, see [Getting Started with Taskade Genesis](./getting-started.md).
+
+## Clone a ready app
+
+An App Kit is a working Taskade Genesis app with its projects, AI agents and automations. Clone one, then change it by chat. If a change does not work, restore an earlier version of your copy.
+
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+* [Project Portal](https://www.taskade.com/apps/all/project-portal-jxoj7dbpp8d2rqdo)
+
+Find more App Kits in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Does restoring a version delete my app data?
+
+No. A restore brings back the design and code of the app. Your projects, agents and automations stay as they are.
+
+### Can I undo a restore?
+
+Yes. A restore creates a new version, and Taskade keeps the versions between the current version and the restored version. Open **Version history** again and restore the newer version.
+
+### Does a restore change the live app at once?
+
+Only with **Auto Publishing**. With **Manual Publishing**, the restore updates the draft, and the live app keeps its version until you click **Publish restored version**. A new app that Taskade EVE builds starts in **Manual Publishing**.
+
+### Who can restore a version of an app?
+
+A restore needs the same workspace permission as publishing the app. For more help, read [Taskade Genesis Version History](https://help.taskade.com/en/articles/12269476-taskade-genesis-version-history) in the help center.
 
 ---
 

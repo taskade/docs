@@ -7,6 +7,8 @@ description: >-
 
 GenesisAuth gives each Taskade Genesis app real user accounts and secure sign-in. You write no code. You do not configure a sign-in service from another company, and you do not manage servers.
 
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 ---
 
 ## What Is GenesisAuth
@@ -127,12 +129,55 @@ You do not need these details to use GenesisAuth. They help if you review the se
 * **Monitor sign-in activity** on the App Users tab and in the activity log of your workspace.
 * **Rotate workspace tokens.** If you also give access to the app through the [Public API](../../apis-living-system-development/developers/authentication.md), rotate the tokens at regular intervals.
 
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-03-agent-custom-tools-commands.gif" alt="Publish Agent settings with the Tool Permissions tab, where each tool is hidden from the public, then the public agent chat on a website"><figcaption><p>For a public agent, keep each sensitive tool hidden from the public on the Tool Permissions tab.</p></figcaption></figure>
+
+---
+
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
+* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+
+## Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps). Then ask Taskade EVE to *"add sign-in for users"*. If each user must see only their own rows, turn on **Private entries**.
+
+* [Client Portal](https://www.taskade.com/apps/all/client-portal-hvtxle0ywh5dqtt2)
+* [Team Capacity Planner](https://www.taskade.com/apps/all/team-capacity-planner-qttq6maivthotsm4)
+
+---
+
+## Frequently asked questions
+
+### Does GenesisAuth need a paid plan?
+
+No. GenesisAuth, App User sign-in and the **App Users** tab work on every plan, Free included. A shared password for a link needs Pro or above, and Workspace SSO needs Business or above.
+
+### Do the users of my app need a Taskade account?
+
+No. Each person who uses your published app signs in with an app account for that app. A Taskade workspace account does not open an app account, also for your teammates.
+
+### How do I stop one person from signing in to my app?
+
+Open the **App Users** tab and disable the account of that person. A disabled account keeps its history, and you can enable it again later. To remove the account for good, delete it.
+
 ---
 
 ## Related
 
 {% content-ref url="publish-and-clone.md" %}
 [publish-and-clone.md](publish-and-clone.md)
+{% endcontent-ref %}
+
+{% content-ref url="../run-your-business/build-a-client-portal.md" %}
+[build-a-client-portal.md](../run-your-business/build-a-client-portal.md)
+{% endcontent-ref %}
+
+{% content-ref url="../run-your-business/go-live-checklist.md" %}
+[go-live-checklist.md](../run-your-business/go-live-checklist.md)
 {% endcontent-ref %}
 
 {% content-ref url="../space-apps-guide/custom-domains.md" %}
@@ -142,6 +187,8 @@ You do not need these details to use GenesisAuth. They help if you review the se
 {% content-ref url="../../apis-living-system-development/developers/authentication.md" %}
 [authentication.md](../../apis-living-system-development/developers/authentication.md)
 {% endcontent-ref %}
+
+On the help center, read [Publish and Clone Your Apps](https://help.taskade.com/en/articles/12165353-publish-and-clone-your-apps) for the publish and sign-in settings.
 
 ---
 

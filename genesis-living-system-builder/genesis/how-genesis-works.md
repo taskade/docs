@@ -1,13 +1,17 @@
 ---
 description: >-
-  How Taskade Genesis turns plain-English prompts into live apps using Workspace DNA: projects, AI agents, automations, Taskade EVE, and Intelligence Score.
+  Taskade Genesis turns a plain-English prompt into a live app built on Workspace DNA: projects for memory, AI agents for intelligence, automations for execution.
 ---
 
 # How Genesis Works: Workspace DNA
 
+Taskade Genesis builds each app on Workspace DNA: projects hold the data, AI agents do the thinking, and automations take action.
+
 ---
 
 ## Overview
+
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 This guide explains how **Taskade Genesis** works. Taskade Genesis turns a plain-language description into a full, working business app. In this guide, you learn about:
 
@@ -62,6 +66,14 @@ Taskade Genesis works for each industry. You describe the problem, and it builds
 | "Create an AI help desk" | Ticket submission, AI routing, knowledge base, SLA tracking, satisfaction surveys | Your support categories, team structure, common problems |
 | "Build an inventory tracker" | Product database, stock levels, supplier management, automatic reorders, sales patterns | Your product catalog, supplier data, reorder history |
 | "Create a course platform" | Video hosting, quizzes, progress tracking, certificates, engagement analytics | Your course content, learning paths, assessment rules |
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
 
 ---
 
@@ -128,6 +140,8 @@ In Taskade Genesis, "Memory" means **living context**. This information keeps it
 | **Inventory Management** | Product database, stock levels, supplier data, reorder history, sales patterns |
 | **CRM** | Lead database, interaction logs, deal pipeline, qualification scores, conversion history |
 | **Help Desk** | Ticket database, agent assignments, SLA timers, resolution logs, satisfaction ratings |
+
+<figure><img src="https://www.taskade.com/newsletters/uploads/1777449897.gif" alt="Knowledge base app with a knowledge graph page, and the Wiki Articles project that holds its data in table view"><figcaption><p>A Taskade Genesis knowledge base app reads its articles from a project in the same workspace (sample data). The screen can look different in the current app.</p></figcaption></figure>
 
 > **Deep dive:** [Projects & Databases: The Memory Pillar](../workspaces/projects-databases.md)
 
@@ -299,6 +313,15 @@ You can package a Taskade Genesis workspace as a **Bundle (Kit)**. A bundle is a
 
 > **Think of a bundle as a "Workspace DNA transplant."** It holds a full system (apps, agents, automations, and data) that another person can install and change.
 
+### Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps) to see Workspace DNA in a working app. The kit brings its projects, AI agents and automations with it.
+
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq)
+* [Sales Pipeline Dashboard](https://www.taskade.com/apps/all/sales-pipeline-dashboard-j1n0746e1z0olf6r)
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-14-app-kits-share-publish.gif" alt="App Kit page for a recipe planner that previews the app and lists its projects, agent and automations, with a Clone App Kit button"><figcaption><p>An App Kit page shows the app and everything that comes with it before you clone it. The screen can look different in the current app.</p></figcaption></figure>
+
 ---
 
 ## Memory Architecture: 5 Memory Types
@@ -314,6 +337,22 @@ Your Workspace DNA puts memory into 5 layers:
 | **Learning Memory** | Insights and patterns over time | Performance trends, customer behavior patterns |
 
 > AI agents and Taskade Genesis apps use all 5 memory layers to give answers that are accurate and that use context.
+
+---
+
+## Frequently asked questions
+
+### What is Workspace DNA in Taskade?
+
+Workspace DNA is the base of each Taskade Genesis app: projects for Memory, AI agents for Intelligence and automations for Execution. The app reads from these three parts and writes its results back to them. The short version is on the [Workspace DNA](workspace-dna.md) page.
+
+### Do I need projects in my workspace before I build an app?
+
+No. From one prompt, Taskade Genesis builds the app screens, the projects, the AI agents and the automations. If your workspace already has projects, documents and agents, the app can start from them.
+
+### Does restoring an earlier app version undo my data?
+
+No. A restore from **Version history** brings back the design and code of the app. It does not roll back the projects, agents and automations of the workspace. See [Version History](version-history.md).
 
 ---
 
@@ -345,6 +384,8 @@ You now know the DNA of your workspace. Choose your next step:
 | [Publish and Clone Your Apps](../community-and-sharing/publish-and-clone.md) | Deploy, share, and distribute your apps |
 | [Taskade AI Credits](../../account-management/credits-and-billing.md) | Credits, models, and usage |
 | [Build on Taskade (Developer Hub)](../../apis-living-system-development/developer-home.md) | APIs, SDKs, and MCP for access with code |
+
+On the help center, read [How Taskade Genesis Works: Workspace DNA](https://help.taskade.com/en/articles/12578949-how-taskade-genesis-works-workspace-dna).
 
 ---
 

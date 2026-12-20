@@ -5,11 +5,15 @@ description: >-
 
 # Getting Started
 
+This page shows how to build, test and publish your first Taskade Genesis app from one plain-English prompt.
+
 **This guide takes you from an idea to a working business app in about 5 minutes.**
 
 ***
 
 ## What is Taskade Genesis?
+
+Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 Taskade Genesis turns one prompt into a working app. It makes the screens and connects them to your workspace. To change the app, you describe the change in plain English.
 
@@ -108,6 +112,16 @@ I'm a business consultant and need potential clients to request proposals throug
 
 **Your turn:** Write your app description with the template.
 
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+
+For more prompt patterns, read [A Maker's Guide to AI Prompts](prompt-guide.md).
+
 ***
 
 ## Step 3: Build Your App with Genesis (1 minute)
@@ -137,6 +151,8 @@ Taskade Genesis builds four layers of your app:
 * **🤖 AI Agents**: assistants that learn your business and help users
 * **⚡ Automations**: connections to email, Slack, and other tools
 * **🖥️ App UI**: the pages, forms, and dashboards that your users see
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-10-23-one-prompt-one-app.gif" alt="A prompt builds a marketing dashboard app, then its workspace shows the data projects, a Marketing Insights Agent and three automations"><figcaption><p>One prompt gives you the app and the projects, agent and automations that run it (sample data). The screen can look different in the current app.</p></figcaption></figure>
 
 ***
 
@@ -346,6 +362,18 @@ Each of these apps started as one plain-English prompt:
 
 **What you get:** A stock tracker that sends you an email before an item runs out. It also suggests reorders.
 
+## Clone a ready app
+
+To start from a working app, clone a free App Kit, then change it by chat.
+
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+* [Neon CRM Dashboard](https://www.taskade.com/apps/all/neon-crm-dashboard-nsrm12wns3e1cgni)
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/app-kit-layout-split-horizontal-16-9-2026-04-10.gif" alt="App Kit page for a recipe planner on phone and desktop: a live app preview, the kit's projects, agent and automations, and a Clone button"><figcaption><p>An App Kit page shows the app and everything that comes with it before you clone it. The screen can look different in the current app.</p></figcaption></figure>
+
 ***
 
 ## What's Next?
@@ -390,6 +418,7 @@ Turn your 5-minute app into a business that you run.
 * **Video Tutorials:** [youtube.com/taskade](https://youtube.com/taskade)
 * **Community:** [taskade.com/apps](https://www.taskade.com/apps)
 * **Email Support:** [support@taskade.com](mailto:support@taskade.com)
+* **Help center articles:** [Create Your First App](https://help.taskade.com/en/articles/11957643-create-your-first-app) and [What is Taskade Genesis?](https://help.taskade.com/en/articles/13930547-what-is-taskade-genesis)
 
 ***
 
@@ -429,6 +458,20 @@ They should [SPECIFIC STEPS], and when they do,
 * Improve prompts: [Living System Best Practices](../community-and-sharing/best-practices.md)
 * Publish professionally: [Custom Domains & Branding](../space-apps-guide/custom-domains.md)
 * Fix common problems: [Living System Troubleshooting](../community-and-sharing/troubleshooting.md)
+
+## Frequently asked questions
+
+### Is Taskade Genesis free to use?
+
+Yes, Taskade Genesis works on every plan, and a Free workspace holds up to 3 Taskade Genesis apps. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+
+### Do I need to write code to build an app?
+
+No. You describe the app in plain English, and Taskade Genesis builds the screens, the data, the AI agents and the automations. To change the app, you describe the change in the chat.
+
+### Can I undo a change to my app?
+
+Yes: open **Version history** and click **Restore Version** on a version that works. The restore brings back the design and code of the app, and your data stays as it is. Read [Genesis Version History](version-history.md).
 
 ---
 
