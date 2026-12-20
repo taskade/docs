@@ -28,8 +28,22 @@ To use Taskade and not edit these docs, start here. The full guide is [getting-s
 * Use relative links between pages, for example `../automation/README.md`.
 * Use GitBook blocks for callouts: `{% hint style="info" %}` … `{% endhint %}`.
 * Many pages have a twin on [taskade.com/docs](https://www.taskade.com/docs) or [taskade.com/learn](https://www.taskade.com/learn). The last line of the page names it (`_This page is also published at …_` or `_Step-by-step guide on taskade.com/learn: …_`). A hint on each REST API v1 page links its generated reference. When you change a fact, change both, or open an issue.
-* After you add or remove a twin footer, run `node .github/scripts/check-twins.mjs --update`. After you bring a page up to date with its twin, run `node .github/scripts/check-twins.mjs --update <twin-url>`. Commit `.github/twins.lock.json`. A weekly job opens a "Twin page drift" issue when a twin changes on taskade.com.
+* After you add, remove, or bring up to date a twin, run the twin check. See [Twin check](#twin-check).
 * Never commit a token, a password, an internal URL, or a customer name. Use placeholders such as `<paste-your-token-here>`.
+
+## Twin check
+
+`.github/twins.lock.json` keeps two values for each twin: a hash of the article body of the taskade.com Markdown copy, and the fact tokens of that body. A fact token is a number or a range with a unit, a plan gate, a **bold UI label**, a UI path, or a `backticked name`. A URL in inline code is a fact token. Other URLs are not. An ISO date in inline code reads as `<date>`, so an example date does not count as a fact. The header block of the copy and its `- Updated:` line are not part of the body.
+
+| Command | When to run it |
+| --- | --- |
+| `node .github/scripts/check-twins.mjs --offline` | Before a pull request. It checks that the footers and the lock agree. It uses no network. |
+| `node .github/scripts/check-twins.mjs` | To see which twins changed a fact on taskade.com. It prints the added and removed fact tokens. |
+| `node .github/scripts/check-twins.mjs --update` | After you add or remove a twin footer. It adds new twins to the lock and drops removed ones. |
+| `node .github/scripts/check-twins.mjs --update <twin-url>` | After you bring a page up to date with its twin. It records the current hash and fact tokens of that twin. |
+| `node .github/scripts/check-twins.mjs --update --all` | After a change to the script. It records the current hash and fact tokens of every twin. |
+
+Commit `.github/twins.lock.json` after each `--update`. A weekly job runs the check. If the fact tokens of a twin change, the job opens or updates the "Twin page drift" issue with the added and removed tokens. A change of wording only does not open the issue. When the check passes, the job closes the issue.
 
 ## Product facts
 

@@ -242,4 +242,4 @@ Revoke the token at [taskade.com/settings/api](https://www.taskade.com/settings/
 
 ---
 
-_This page is also published at [taskade.com/docs/mcp/workspace-mcp-advanced](https://www.taskade.com/docs/mcp/workspace-mcp-advanced)._
+_This page is also published at [taskade.com/docs/mcp/local-advanced](https://www.taskade.com/docs/mcp/local-advanced)._

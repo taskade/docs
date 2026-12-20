@@ -117,7 +117,7 @@ Auto Top-Up buys credits for you before your balance runs out in the middle of a
 
 ### Turn On Auto Top-Up
 
-1. Open [Settings → Credits](https://www.taskade.com/settings/usage) in a web browser.
+1. Open [Settings → Usage](https://www.taskade.com/settings/usage) in a web browser.
 2. Find the **Auto-reload** row on the **Credits** card.
 3. Turn on the switch.
 4. To change the amounts, click **Manage**, then **Change settings**.
@@ -155,7 +155,7 @@ Taskade shows your credit use in these places:
 
 To see what used your credits:
 
-1. Open [Settings → Credits](https://www.taskade.com/settings/usage).
+1. Open [Settings → Usage](https://www.taskade.com/settings/usage).
 2. Expand **Usage this month**.
 3. Read the **Where your credits went** list. It shows the credits of the last 30 days by source: **Taskade EVE builds and edits**, **Agents**, **Automations**, and **Other (files, voice, images)**. Only the person who pays for a paid plan sees it.
 4. To see each day and each model, click **See where credits went**.

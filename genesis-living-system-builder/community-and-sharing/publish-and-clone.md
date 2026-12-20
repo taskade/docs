@@ -48,7 +48,7 @@ Then set who can find the app, under **More options**:
 
 | Visibility | Who Can Open It | Who Can Find It |
 |---|---|---|
-| **Listed** (**Show in public listings** on) | Anyone who can open it | Public listings and search. The Taskade App Factory after approval ([see Publish to the Taskade App Factory](#publish-to-the-taskade-app-factory)) |
+| **Listed** (**Show in public listings** on) | Anyone who can open it | Public listings and search. The Taskade App Factory after you submit it ([see Publish to the Taskade App Factory](#publish-to-the-taskade-app-factory)) |
 | **Unlisted** (called Secret in earlier versions) | Anyone with the link | Nobody. Only people with the link can open it |
 | **Draft / unpublished** | Your workspace team only, inside Taskade | Nobody |
 
@@ -111,10 +111,10 @@ To remove the password, pick **Anyone with the link** under **Who can open it**.
 Share your app with the whole Taskade community:
 
 1. Under **More options**, turn on **Show in public listings**.
-2. Click **Publish to Community**.
-3. Wait for approval. Your app goes into the community approval queue.
+2. Open the app menu (**⋯**) and click **Publish app**. The **Submit to Community** dialog opens.
+3. Click **Submit**.
 
-After approval, your app shows in the public Taskade App Factory.
+The dialog reads "Goes live right away. No review needed." Your app shows in the public Taskade App Factory at once.
 
 ### Community App Metrics
 
@@ -127,7 +127,7 @@ Taskade tracks these numbers for each published community app:
 | **Installs** | How many people cloned your app |
 | **Intelligence Score** | How complete the Workspace DNA of your app is (0–100) |
 
-> **Community status:** Pending → Approved or Rejected. You can withdraw your app at any time.
+> **Community status:** A submitted app goes live at once. Nobody reviews it first. You can remove your app from the community at any time.
 
 ---
 

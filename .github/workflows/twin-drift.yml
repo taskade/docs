@@ -4,8 +4,11 @@ name: twin-drift
 # are tracked in .github/twins.lock.json. See .github/scripts/check-twins.mjs.
 #
 # - Pull request: the footers and the lock must agree (no network).
-# - Every Monday, and on demand: fetch each twin. If one changed since the last
-#   review, open or update the "Twin page drift" issue.
+# - Every Monday, and on demand: fetch each twin. If the fact tokens of a twin
+#   changed since the last review, open or update the "Twin page drift" issue.
+#   The issue lists the added and removed fact tokens of each twin. A change of
+#   wording only does not open the issue. When the check passes, this job closes
+#   the issue.
 
 on:
   pull_request:
@@ -57,11 +60,14 @@ jobs:
           number=$(gh issue list --state open --search "in:title \"$title\"" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
           if [ "$CODE" = "0" ]; then
             if [ -n "$number" ]; then
-              gh issue close "$number" --comment "No drift: every twin matches .github/twins.lock.json."
+              gh issue close "$number" --comment "No drift: the fact tokens of every twin match .github/twins.lock.json."
             fi
           elif [ -n "$number" ]; then
-            gh issue edit "$number" --body-file drift.md
-            gh issue comment "$number" --body "The drift report was updated on $(date -u +%Y-%m-%d)."
+            current=$(gh issue view "$number" --json body --jq .body)
+            if [ "$current" != "$(cat drift.md)" ]; then
+              gh issue edit "$number" --body-file drift.md
+              gh issue comment "$number" --body "The drift report was updated on $(date -u +%Y-%m-%d)."
+            fi
           else
             gh issue create --title "$title" --body-file drift.md
           fi

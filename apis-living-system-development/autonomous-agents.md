@@ -163,9 +163,11 @@ The response holds the agent's final text in `summary`:
 
 ## Pattern: Self-Invoking Chain
 
-One agent reaches another agent **through an automation**. Taskade has no agent-as-a-tool type.
+One agent reaches another agent through a tool. Give Agent A the **Ask an agent** action of **Taskade AI** as a tool, or add an automation to Agent A as a tool. An automation lets you add more steps around the handoff.
 
-Link an automation to Agent A in its **Actions** → **Automation** sub-tab. Put an **Ask an agent** step in that automation, pointed at Agent B.
+Add the automation to Agent A in its **Actions** → **Tools** sub-tab. **New tool** creates a new automation for this. Put an **Ask an agent** step in that automation, pointed at Agent B.
+
+A new tool starts at **Manual Approval**. Set it to **Automatic Approval**, because a `promptAgent` call has no person who can approve a tool call. Then turn the automation on. An agent does not get an automation that is Off as a tool.
 
 ```mermaid
 sequenceDiagram
@@ -239,14 +241,14 @@ Watch each run. Taskade stops an automation that fails again and again.
 
 ### Run history
 
-The automation's **Runs** tab shows the **Run History**. Filter it with **All**, **Completed**, **Failed**, or **Running**.
+The automation's **Runs** tab shows the **Run History** of that automation. The **All Runs** tab of the workspace automations list shows the runs of every automation. Filter that list with **All**, **Completed**, **Failed**, **Running**, or **Waiting**. **Waiting** shows the runs that stop at a **Wait for approval** step.
 
 ### Credit usage
 
 AI steps use credits. These screens show where the credits go:
 
-- **Settings** → **Credits**: **Usage this month** for the account, with the **Where your credits went** list for the person who pays for a paid plan.
-- **App Settings** → **Insights** → **AI Usage**: the credits, tokens, and builds for one app.
+- **Settings** → **Usage**: **Where your credits went**, the credits of the account for the last 30 days, by area. Only the person who pays for a paid plan sees this list.
+- **App Settings** → **Insights** → **AI usage**: the credits, tokens, and builds for one app.
 
 ### Continue after a failed step
 
