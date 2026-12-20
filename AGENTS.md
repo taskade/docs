@@ -29,7 +29,7 @@ To search these docs from an MCP client, add `https://docs.taskade.com/~gitbook/
 
 ## Twin check
 
-`.github/twins.lock.json` keeps two values for each twin: a hash of the article body of the taskade.com Markdown copy, and the fact tokens of that body. A fact token is a number with a unit, a plan gate, a **bold UI label**, or a `backticked name`. The header block of the copy and its `- Updated:` line are not part of the body.
+`.github/twins.lock.json` keeps two values for each twin: a hash of the article body of the taskade.com Markdown copy, and the fact tokens of that body. A fact token is a number or a range with a unit, a plan gate, a **bold UI label**, a UI path, or a `backticked name`. A URL in inline code is a fact token. Other URLs are not. An ISO date in inline code reads as `<date>`, so an example date does not count as a fact. The header block of the copy and its `- Updated:` line are not part of the body.
 
 | Command | When to run it |
 | --- | --- |

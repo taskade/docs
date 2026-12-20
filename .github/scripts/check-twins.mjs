@@ -17,10 +17,14 @@
 //           block (the H1, "Read on taskade.com", "Build your own app", the summary,
 //           and the Source, Section, Updated, and "Index of all pages" lines), without
 //           any "- Updated:" line, and with whitespace normalized.
-//   facts   the fact tokens of the body: numbers with a unit, plan gates, plan
-//           numbers, the cells of a plan table, **bold UI labels**, link text that is
-//           a UI path (A → B), and `backticked names`. The check ignores fenced code
-//           blocks and URLs.
+//   facts   the fact tokens of the body: numbers with a unit, ranges with a unit
+//           (2-5 minutes), plan gates, plan numbers, the cells of a plan table,
+//           **bold UI labels**, UI paths (A → B) in bold or in link text, and
+//           `backticked names`. The check ignores fenced code blocks, images, link
+//           targets, and each URL that is not in inline code. A URL in inline code is
+//           a name that a reader copies, for example an API base URL, so it is a fact
+//           token. An ISO date in inline code reads as <date>, and a calendar year is
+//           not a quantity: an example date is not a product fact.
 //
 // A twin with a new hash but the same fact tokens changed its wording only. The
 // check counts it and does not report it as drift. A twin with changed fact tokens
@@ -114,10 +118,20 @@ const UNIT = [
   'emails?', 'messages?', 'subtasks?', 'blocks?', 'columns?', 'keys?', 'webhooks?',
 ].join('|');
 const PER = 'second|minute|hour|day|week|month|year|seat|member|user|workspace|app|request|run';
-const NUM_UNIT = new RegExp(
-  String.raw`(?<![\w.$/#-])(${NUMBER})(?![\d-])(?:[ \u00a0]?(${UNIT})(?![\w-]))?(?:[ \u00a0]?(?:per|a|each|every|/)[ \u00a0]?(${PER})s?\b)?`,
+const PER_PART = String.raw`(?:[ \u00a0]?(?:per|a|each|every|/)[ \u00a0]?(${PER})s?\b)?`;
+// A range keeps both ends: "2-5 minutes" and "1 to 5 minutes" give "2-5 minutes" and "1-5 minutes".
+const NUM_RANGE = new RegExp(
+  String.raw`(?<![\w.$/#-])(${NUMBER})(?:[ \u00a0]?[-\u2013\u2014][ \u00a0]?|[ \u00a0]to[ \u00a0])(${NUMBER})(?![\d-])[ \u00a0]?(${UNIT})(?![\w-])` + PER_PART,
   'gi',
 );
+const NUM_UNIT = new RegExp(
+  String.raw`(?<![\w.$/#-])(${NUMBER})(?![\d-])(?:[ \u00a0]?(${UNIT})(?![\w-]))?` + PER_PART,
+  'gi',
+);
+// "the 2026 automation landscape": a calendar year in front of a unit word is not a quantity.
+const YEAR = /^20[23]\d$/;
+// An ISO date, a date with a time, or a year and month, in inline code: `[due:: 2026-12-20]`, `Uploads/2026-11`.
+const ISO_DATE = /(?<![\w-])(?:19|20)\d{2}-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\d|3[01])(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})?)?)?(?![\w-])/g;
 const PLAN_GATE = new RegExp(
   String.raw`\b(${PLAN})\b(?: plans?)? (?:and|or) (?:up|above|higher|later|a higher plan|any higher plan)\b`,
   'g',
@@ -143,16 +157,19 @@ function cleanLabel(raw) {
 
 // A UI label starts with a capital letter and is short. Bold emphasis in a sentence
 // ("**only once**"), an inline heading ("**Note:**"), and a FAQ question are not labels.
-// A bold number is already a number token.
+// A bold number is already a number token. A UI path (A → B → C) is a label when each
+// of its parts is short.
 function isUiLabel(label) {
-  if (!label || label.length > 60 || label.split(' ').length > 5) return false;
+  if (!label) return false;
+  const parts = label.split(' → ');
+  if (parts.length > 6 || parts.some((part) => !part || part.length > 60 || part.split(' ').length > 5)) return false;
   if (/[:?!]$/.test(label) || CALLOUT_LABEL.test(label)) return false;
   if (new RegExp(PLAN_GATE.source).test(label) || new RegExp(PLAN_ONLY.source).test(label)) return false; // a plan gate token
   return /^[A-Z]/.test(label) || label.includes('→');
 }
 
 function addNumber(facts, number, unit = '', per = '') {
-  let token = number.replace(/,/g, '');
+  let token = number.replace(/,/g, '').replace(/\s+/g, '');
   if (unit) token += unit === '%' ? '%' : ` ${/^[KMGT]B$/i.test(unit) ? unit.toUpperCase() : unit.toLowerCase()}`;
   if (per) token += ` per ${per.toLowerCase()}`;
   facts.add(token);
@@ -212,7 +229,7 @@ export function factTokens(markdown) {
 
   text = text.replace(/`([^`\n]+)`/g, (_, code) => {
     const name = code.trim();
-    if (name.length <= 60 && /[A-Za-z0-9]/.test(name)) facts.add(`\`${name}\``);
+    if (name.length <= 60 && /[A-Za-z0-9]/.test(name)) facts.add(`\`${name.replace(ISO_DATE, '<date>')}\``);
     return ' ';
   });
 
@@ -247,8 +264,13 @@ export function factTokens(markdown) {
   // | | Free | Starter |      gives "Starter · Workspace members: Up to 3"
   // | Members | 2 | Up to 3 |
   for (const [plan, label, value] of planTableCells(plain)) facts.add(`${plan} · ${cleanLabel(label)}: ${cleanLabel(value)}`);
-  for (const match of plain.matchAll(NUM_UNIT)) {
+  const numbers = plain.replace(NUM_RANGE, (_, from, to, unit, per) => {
+    addNumber(facts, `${from}-${to}`, unit, per);
+    return ' ';
+  });
+  for (const match of numbers.matchAll(NUM_UNIT)) {
     const [, number, unit, per] = match;
+    if (YEAR.test(number) && !per) continue;
     if (unit || per || number.startsWith('$')) addNumber(facts, number, unit, per);
   }
   return [...facts].sort((a, b) => a.localeCompare(b, 'en'));

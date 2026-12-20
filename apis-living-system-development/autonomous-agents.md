@@ -248,7 +248,7 @@ The automation's **Runs** tab shows the **Run History** of that automation. The 
 AI steps use credits. These screens show where the credits go:
 
 - **Settings** → **Usage**: **Where your credits went**, the credits of the account for the last 30 days, by area. Only the person who pays for a paid plan sees this list.
-- **App Settings** → **Insights** → **AI Usage**: the credits, tokens, and builds for one app.
+- **App Settings** → **Insights** → **AI usage**: the credits, tokens, and builds for one app.
 
 ### Continue after a failed step
 
