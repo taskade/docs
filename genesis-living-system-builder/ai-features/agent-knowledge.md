@@ -5,8 +5,6 @@ description: >-
 
 # Agent Knowledge & Memory
 
-Agent knowledge is the files, links, projects and notes that a Taskade AI agent reads to answer from your own data.
-
 ---
 
 ## Overview
@@ -247,7 +245,7 @@ Yes. The **Add knowledge to an agent** action gives an agent a file, a website, 
 | [AI Agent Teams](./agent-teams.md) | Put several agents with their own knowledge in one chat |
 | [Workspace DNA](../genesis/workspace-dna.md) | See how Memory, Intelligence and Execution connect |
 
-In the help center, read [Agent Knowledge & Memory](https://help.taskade.com/en/articles/9495190-agent-knowledge-memory) and [Add Knowledge to Agent (Automation Action)](https://help.taskade.com/en/articles/9994434-add-knowledge-to-agent-automation-action). To see what agents can do, visit [Taskade AI agents](https://www.taskade.com/ai/agents).
+On taskade.com/learn, read [Agent Knowledge & Memory](https://www.taskade.com/learn/agents/knowledge) and [Add Knowledge to Agent (Automation Action)](https://www.taskade.com/learn/automation/agent-knowledge). To see what agents can do, visit [Taskade AI agents](https://www.taskade.com/ai/agents).
 
 ---
 

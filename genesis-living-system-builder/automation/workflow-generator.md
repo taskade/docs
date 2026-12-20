@@ -5,8 +5,6 @@ description: >-
 
 # Workflow Generator
 
-The Taskade Workflow Generator builds a full automation, with triggers, branches, loops and integration steps, from one plain-English description.
-
 ---
 
 ## Overview
@@ -152,7 +150,7 @@ Yes. After you click **Create Automation**, change each trigger, action and cond
 
 ### When does a generated workflow start to run?
 
-A generated workflow starts to run after you set the automation to **On**. Examine the flow before you turn it on.
+A generated workflow starts to run after you switch the automation from **Off** to **Active**. Examine the flow before you turn it on.
 
 ### Do generated workflows run on the Free plan?
 
@@ -171,7 +169,7 @@ Yes. Automations run on every plan, and the Free plan includes 10 automation run
 | [AI Forms](./ai-forms.md) | Forms that start an automation, as in Form Mode |
 | [Integration Overview](./comprehensive-integration-guide.md) | Connect the apps that your flows use |
 
-In the help center, read [AI Workflow Generator](https://help.taskade.com/en/articles/9994539-ai-workflow-generator). To see what automations can do, visit [Taskade automations](https://www.taskade.com/automate).
+To see what automations can do, visit [Taskade automations](https://www.taskade.com/automate).
 
 ---
 

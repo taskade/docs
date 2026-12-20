@@ -5,8 +5,6 @@ description: >-
 
 # Tools for AI Agents
 
-Tools for AI agents in Taskade let an agent act in your projects, in connected apps and in your automations, not only write text.
-
 ---
 
 ## Overview
@@ -214,7 +212,7 @@ Set the tool to **Manual Approval** on the **Tools** sub-tab of the **Actions** 
 
 ### Can visitors of a public agent use its tools?
 
-Yes, if you allow it. Open the **Tool Permissions** sub-tab of **Publish**, and set each tool to **Visitors can use this** or **Off for visitors**. The sub-tab shows only when the agent has tools.
+Yes, if you allow it. Open the **Tool Permissions** sub-tab of **Publish**, and set each tool to **Visitors can use this** or **Off for visitors**. The sub-tab shows only when the agent has an automation tool.
 
 ### Can AI build a custom tool for my agent?
 
@@ -233,7 +231,7 @@ Yes. Open the [Workflow Generator](../automation/workflow-generator.md), pick th
 | [Integration Options](../automation/integrations.md) | The triggers, actions and plan of each app |
 | [Workflow Generator](../automation/workflow-generator.md) | Build a custom tool from plain English |
 
-Read [Tools for AI Agents](https://help.taskade.com/en/articles/9314171-tools-for-ai-agents) in the Taskade help center. See the apps that an agent can use on [taskade.com/integrations](https://www.taskade.com/integrations).
+See the apps that an agent can use on [taskade.com/integrations](https://www.taskade.com/integrations).
 
 ---
 

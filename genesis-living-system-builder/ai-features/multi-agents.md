@@ -191,7 +191,7 @@ Yes. Open **AI Teams**, click **Generate**, and describe the team in plain Engli
 
 ### Can two AI agents work together on research, writing and planning?
 
-Yes. Put a research agent and a writing agent in one [AI Team](agent-teams.md), or assign both agents to one project. In **Orchestrate** mode, the lead of the team reads the roles and picks the agent for each step.
+Yes. Put a research agent and a writing agent in one [AI Team](agent-teams.md), or assign both agents to one project. In **Orchestrate** mode, Taskade plans the steps and picks the agent for each step.
 
 ### Does each agent in a team use AI credits?
 
@@ -210,7 +210,7 @@ Yes. Each agent that replies uses AI credits. Thus a turn in **Everyone** mode c
 | [Autonomous Agents (API)](../../apis-living-system-development/autonomous-agents.md) | Orchestrate multi-agent systems from code |
 | [AI Agent Teams](./agent-teams.md) | Create a team, give each agent a role and pick a mode |
 
-Read [Multi-Agents](https://help.taskade.com/en/articles/9254706-multi-agents) and [AI Teams](https://help.taskade.com/en/articles/9586050-ai-teams) in the Taskade help center. Browse agent templates on [taskade.com/ai/agents](https://www.taskade.com/ai/agents).
+Read [Multi-Agents](https://www.taskade.com/learn/agents/multi-agents) and [AI Teams](https://www.taskade.com/learn/agents/ai-teams) on taskade.com/learn. Browse agent templates on [taskade.com/ai/agents](https://www.taskade.com/ai/agents).
 
 ---
 

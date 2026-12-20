@@ -5,8 +5,6 @@ description: >-
 
 # Taskade Autopilot
 
-This guide shows how Taskade Autopilot makes a workspace of projects, AI agents and automations from one prompt, and how you expand it.
-
 ---
 
 ## Overview
@@ -181,7 +179,6 @@ Yes. An Autopilot automation can use integrations, for example a Slack message f
 | [AI Agent Teams](agent-teams.md) | Make agents work together on one task |
 | [Automations Overview](../automation/README.md) | How triggers and actions run your work |
 | [Taskade Genesis Overview](../genesis/README.md) | Build a live app from one prompt |
-| [Taskade Autopilot help article](https://help.taskade.com/en/articles/11427825-taskade-autopilot) | The same guide on the help center |
 
 ---
 

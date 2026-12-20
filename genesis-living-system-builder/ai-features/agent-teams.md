@@ -6,8 +6,6 @@ description: >-
 
 # AI Agent Teams
 
-Taskade AI Teams group several custom AI agents in one chat, and the Pro, Business, Max and Enterprise plans include them.
-
 An AI Team puts several specialized agents in one chat. You send one message, and the mode that you pick decides which agents reply. In **Auto** mode, Taskade sends each message to the agent that fits it best.
 
 {% hint style="info" %}
@@ -172,7 +170,7 @@ No. All agents in a team must be in the same workspace.
 * [AI Agents Getting Started](ai-agents-getting-started.md): create single agents before you build teams.
 * [Automation Recipes](../automation/recipes.md): connect teams to automations.
 * [Multi-Agents](multi-agents.md): see how several agents work together in a project, a chat or an AI Team.
-* Help center: [AI Teams](https://help.taskade.com/en/articles/9586050-ai-teams), [AI Team Generator](https://help.taskade.com/en/articles/11761479-ai-team-generator) and [Ask Agent Team (Automation Action)](https://help.taskade.com/en/articles/11702371-ask-agent-team-automation-action).
+* On taskade.com/learn: [AI Teams](https://www.taskade.com/learn/agents/ai-teams), [AI Team Generator](https://www.taskade.com/learn/agents/team-generator) and [Ask Agent Team (Automation Action)](https://www.taskade.com/learn/automation/agent-team).
 * [Taskade AI agents](https://www.taskade.com/ai/agents): see what AI agents and AI Teams can do.
 
 ---

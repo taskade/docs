@@ -5,8 +5,6 @@ description: >-
 
 # Comprehensive Integrations
 
-Comprehensive Integrations lists the Taskade automation triggers and actions of popular apps, with the step ID and the properties of each step.
-
 This page lists popular integrations with their triggers and actions. Each row gives the step ID, the step name, and its properties. The list does not show every connector or every action.
 
 To see the full, current list, open the step picker in the automation editor. For step-by-step guides, read the [Taskade Automation learn center](https://www.taskade.com/learn/automation). Each integration below also has a setup page in the [Taskade Integrations directory](https://www.taskade.com/integrations).
@@ -561,7 +559,7 @@ Open the step picker in the automation editor, or browse the [Taskade Integratio
 * [Supported Integrations](./integrations.md): the integrations that automations and AI agents can use
 * [Advanced Automation Actions](./advanced-actions.md): loops, WhatsApp Business messages, HTTP response schemas and error handling
 * [AI Forms](./ai-forms.md): forms that start an automation on each submission
-* Help center: [Automation Actions](https://help.taskade.com/en/articles/8958470-automation-actions) and [Automation Triggers](https://help.taskade.com/en/articles/8958469-automation-triggers)
+* On taskade.com/learn: [Automation Actions](https://www.taskade.com/learn/automation/actions) and [Automation Triggers](https://www.taskade.com/learn/automation/triggers)
 * Automation templates: [taskade.com/automate](https://www.taskade.com/automate)
 
 ***

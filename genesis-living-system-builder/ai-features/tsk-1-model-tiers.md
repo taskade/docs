@@ -5,8 +5,6 @@ description: >-
 
 # TSK-1 Model Tiers
 
-TSK-1, the Taskade System Kernel, sends each AI request to one of four tiers, and **Auto** (TSK-Auto), the default, picks the tier for each request.
-
 TSK-1 is not one model. It is the layer that controls how AI models, memory, agents and workflows work together in your workspace. When you pick a tier, TSK-1 sends your request to the best model that is available for that tier.
 
 {% hint style="success" %}
@@ -138,7 +136,7 @@ A new agent uses **Auto** on every plan. To pin a tier, pick it in the model pic
 | [AI Agent Teams](agent-teams.md) | Build a team of agents for complex work |
 | [Automations Overview](../automation/README.md) | Use AI steps in automations |
 
-Read [AI Models & Credit Costs](https://help.taskade.com/en/articles/13930559-ai-models-credit-costs) in the Taskade help center. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
+Read [AI Models & Credit Costs](https://www.taskade.com/learn/genesis/model-credits) on taskade.com/learn. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ---
 

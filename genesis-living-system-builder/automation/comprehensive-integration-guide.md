@@ -5,8 +5,6 @@ description: >-
 
 # Integration Overview
 
-Taskade integrations connect your workspace to other apps, such as Slack, Gmail and Google Sheets, through the triggers and actions of automations.
-
 **Connect Taskade to the tools that you use, and let your automations do the work between them.**
 
 {% hint style="success" %}
@@ -161,7 +159,7 @@ Use these pages when you need help:
 * Troubleshooting: [Living System Troubleshooting](../community-and-sharing/troubleshooting.md)
 * Build a flow from one sentence: [Workflow Generator](workflow-generator.md)
 * Branches, loops and agent steps: [Advanced Automation Actions](advanced-actions.md)
-* Help center: [Automations: The Execution Pillar](https://help.taskade.com/en/articles/8958467-automations-the-execution-pillar)
+* On taskade.com/learn: [Automations: The Execution Pillar](https://www.taskade.com/learn/automation/automations-execution)
 * On taskade.com: [Taskade integrations](https://www.taskade.com/integrations) and [Taskade automations](https://www.taskade.com/automate)
 
 {% hint style="info" %}

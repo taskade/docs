@@ -5,8 +5,6 @@ description: >-
 
 # Image Generation
 
-Image generation in Taskade makes images from a text prompt in the Taskade EVE chat and saves each image to the Media of your workspace.
-
 ---
 
 ## Overview
@@ -146,7 +144,7 @@ Yes. Each generated image uses AI credits of the workspace. Taskade deducts the 
 
 ### Can a custom AI agent make images?
 
-Yes. Image generation is one of the built-in agent tools, so Taskade EVE and your custom agents can use it.
+No. Taskade EVE makes the images in the chat where you build your app. Custom agents do not have an image tool.
 
 ---
 
@@ -161,7 +159,7 @@ Yes. Image generation is one of the built-in agent tools, so Taskade EVE and you
 | [A Maker's Guide to AI Prompts](../genesis/prompt-guide.md) | Write clear prompts for Taskade Genesis apps |
 | [Getting Started](../genesis/getting-started.md) | Build your first Taskade Genesis app from one prompt |
 
-Read [Image Generation](https://help.taskade.com/en/articles/13428821-image-generation) in the Taskade help center. Start a new app on [taskade.com/create](https://www.taskade.com/create).
+Start a new app on [taskade.com/create](https://www.taskade.com/create).
 
 ---
 

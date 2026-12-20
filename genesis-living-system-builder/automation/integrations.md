@@ -1,11 +1,9 @@
 ---
 description: >-
-  Taskade integrations connect automations and AI agents to 100+ tools such as Slack, Gmail, GitHub, HubSpot and Stripe, with triggers, actions and webhooks.
+  Taskade integrations connect automations and AI agents to apps such as Slack, Gmail, GitHub, HubSpot and Stripe, with triggers, actions and webhooks.
 ---
 
 # Supported Integrations
-
-Taskade integrations let your automations and AI agents do the work in 100+ other apps, such as Slack, Gmail, Google Sheets, HubSpot and GitHub.
 
 You can connect Taskade automations to **100+ tools and services** for communication, productivity, AI, and development. Each integration gives you triggers, actions, or both. A trigger is an event that starts an automation. An action is a step that the automation does. Some connectors have only actions or only triggers.
 
@@ -561,11 +559,11 @@ Yes. An automation runs steps in connected apps on its own, for example it sends
 
 ### What if the app that I use is not in the list?
 
-Use the **HTTP Request** action, which works on every plan, to call the API of the app. To start a flow from an event in that app, send the event to the webhook trigger (Pro and up). You can also connect through Zapier, Make or n8n.
+Use the **HTTP Request** action, which works on every plan, to call the API of the app. To start a flow from an event in that app, send the event to the webhook trigger (Pro and up). You can also connect through Zapier.
 
 ### Can one automation use Google Sheets, SMTP email and a webhook?
 
-Yes. Start the automation with the webhook trigger, add a Google Sheets step, then send email through your own mail server with **Email (SMTP)**. The webhook trigger needs Pro and up, and Google Sheets and Email (SMTP) need a paid plan.
+Yes. Start the automation with the webhook trigger, add a Google Sheets step, then send email through your own mail server with the **Send Email** action of the **SMTP** connector. The webhook trigger needs Pro and up, and Google Sheets and SMTP need a paid plan.
 
 ### Can an automation retry a failed message?
 
@@ -580,7 +578,7 @@ Start with these guides:
 
 - [Integration Overview](comprehensive-integration-guide.md) and [Integrations by App](comprehensive-integrations.md) in these docs
 - [MCP Connectors](../genesis/mcp-connectors.md) for the MCP Client step
-- [Automation Actions](https://help.taskade.com/en/articles/8958470-automation-actions), [Webhooks (Automation Trigger)](https://help.taskade.com/en/articles/9494976-webhooks-automation-trigger) and [Zapier Integration](https://help.taskade.com/en/articles/8958540-zapier-integration) in the help center
+- [Automation Actions](https://www.taskade.com/learn/automation/actions), [Webhooks (Automation Trigger)](https://www.taskade.com/learn/automation/webhooks) and [Zapier Integration](https://www.taskade.com/learn/connect/zapier-integration) on taskade.com/learn
 - The integrations directory on [taskade.com/integrations](https://www.taskade.com/integrations)
 
 ### **Support**

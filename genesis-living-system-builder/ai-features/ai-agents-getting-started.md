@@ -5,8 +5,6 @@ description: >-
 
 # AI Agents Getting Started
 
-Taskade AI agents are custom AI assistants that learn from your documents and projects, answer questions, and do tasks in your workspace.
-
 An AI agent is an assistant that knows your business. You can give it your documents and projects. Then it answers questions and does tasks for you.
 
 ## What are AI Agents?
@@ -609,7 +607,7 @@ Do these steps to build your AI team:
 * [Watch tutorial videos](https://youtube.com/taskade) for step-by-step guides
 * [Join our community](https://taskade.com/community) to share and learn
 * [Taskade AI agents](https://www.taskade.com/ai/agents): see what custom AI agents can do
-* Help center: [Custom AI Agents: The Intelligence Pillar](https://help.taskade.com/en/articles/8958457-custom-ai-agents-the-intelligence-pillar) and [Tools for AI Agents](https://help.taskade.com/en/articles/9314171-tools-for-ai-agents)
+* On taskade.com/learn: [Custom AI Agents: The Intelligence Pillar](https://www.taskade.com/learn/agents/custom-agents) and [Tools for AI Agents](https://www.taskade.com/learn/agents/agent-tools)
 
 ## Taking It Further
 
@@ -676,7 +674,7 @@ You can build automations that have an AI agent at the center.
 **Supported Triggers for Agent Automations:**
 
 * Task creation, updates, and completion
-* Activity in projects and apps
+* Projects that are created, completed, or archived
 * Events from external services (Gmail, Slack, and more)
 * Time-based and scheduled triggers
 * Custom webhook and API triggers

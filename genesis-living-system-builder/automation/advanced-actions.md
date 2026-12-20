@@ -335,7 +335,7 @@ Yes. Automations run on every plan, Free included, with 10 runs per billing peri
 
 ### How do I run a failed automation again?
 
-Open the **Runs** tab of the automation, and open the failed run. Correct the cause, then click **↻**.
+Open the **Runs** tab of the automation, and open the failed run. Correct the cause, then click **Retry** (↻).
 
 ### Does Taskade retry an AI agent step?
 
@@ -346,7 +346,7 @@ No. Taskade runs an agent step one time only. The **Retry if this step fails** o
 * [Action & Trigger Reference](./actions.md): the actions and triggers of Taskade, with their properties
 * [Workflow Generator](./workflow-generator.md): build a flow from a plain-English description
 * [Comprehensive Integrations](./comprehensive-integrations.md): the step IDs and properties of popular integrations
-* Help center: [Loop](https://help.taskade.com/en/articles/10351362-loop-automation-action), [HTTP Request](https://help.taskade.com/en/articles/9421110-http-request-automation-action) and [WhatsApp Business Integration](https://help.taskade.com/en/articles/10351275-whatsapp-business-integration)
+* On taskade.com/learn: [Loop](https://www.taskade.com/learn/automation/loop-action), [HTTP Request](https://www.taskade.com/learn/automation/http-request) and [WhatsApp Business Integration](https://www.taskade.com/learn/connect/whatsapp)
 * Automation templates: [taskade.com/automate](https://www.taskade.com/automate)
 
 ---

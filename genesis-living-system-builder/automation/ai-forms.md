@@ -445,7 +445,7 @@ No. API v1 has no endpoint for form submissions. To send each submission to your
 * [Workflow Generator](./workflow-generator.md): build an automation from a plain-English description
 * [Automation Recipes](./recipes.md): ready flows that you can copy
 * [Comprehensive Integrations](./comprehensive-integrations.md): the step IDs and properties of popular integrations
-* Help center: [AI Forms (Automation Trigger)](https://help.taskade.com/en/articles/9711589-ai-forms-automation-trigger)
+* On taskade.com/learn: [AI Forms (Automation Trigger)](https://www.taskade.com/learn/automation/forms-trigger)
 * Automation templates: [taskade.com/automate](https://www.taskade.com/automate)
 
 ***

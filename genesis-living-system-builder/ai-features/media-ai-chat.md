@@ -176,7 +176,7 @@ Open the **Media** tab of your workspace. It lists the files that you upload, th
 | [Workspace DNA](../genesis/workspace-dna.md) | How projects, agents and automations share your data |
 | [AI Agents Getting Started](./ai-agents-getting-started.md) | Make an agent that answers from your files |
 
-Read [Media AI Chat](https://help.taskade.com/en/articles/8958462-media-ai-chat) and [Media Tab](https://help.taskade.com/en/articles/8958461-media-tab) in the Taskade help center.
+Read [Media AI Chat](https://www.taskade.com/learn/agents/media-chat) and [Media Tab](https://www.taskade.com/learn/agents/media-tab) on taskade.com/learn.
 
 ---
 

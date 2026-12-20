@@ -181,7 +181,7 @@ Yes. Describe the workflow in plain English in the [Workflow Generator](workflow
 * [Living System Troubleshooting](../community-and-sharing/troubleshooting.md): fix problems and get help
 * [AI Forms](ai-forms.md): start a flow when a person submits a form
 * [Tools for AI Agents](../ai-features/agent-tools.md): let an AI agent run an automation as a tool
-* [Automations: The Execution Pillar](https://help.taskade.com/en/articles/8958467-automations-the-execution-pillar): the same topic in the Taskade help center
+* [Automations: The Execution Pillar](https://www.taskade.com/learn/automation/automations-execution): the same topic on taskade.com/learn
 * [taskade.com/automate](https://www.taskade.com/automate): see what you can automate with Taskade
 
 {% hint style="info" %}

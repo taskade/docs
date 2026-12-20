@@ -130,7 +130,7 @@ The Free plan includes 1 AI agent, and Starter includes 3. Pro and higher plans 
 * [taskade.com/agents](https://www.taskade.com/agents): browse agent templates.
 * [AI Agent Teams](agent-teams.md): put several agents in one chat.
 * [Agent Knowledge & Memory](agent-knowledge.md): give an agent the projects and files that it answers from.
-* [Custom AI Agents: The Intelligence Pillar](https://help.taskade.com/en/articles/8958457-custom-ai-agents-the-intelligence-pillar): the same topic in the Taskade help center.
+* [Custom AI Agents: The Intelligence Pillar](https://www.taskade.com/learn/agents/custom-agents): the same topic on taskade.com/learn.
 * [taskade.com/create](https://www.taskade.com/create): build an app with agents from one prompt.
 
 {% hint style="info" %}

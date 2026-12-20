@@ -5,8 +5,6 @@ description: >-
 
 # Automation Recipes
 
-Taskade automation recipes are flow outlines for common workflows, such as blog publishing, lead capture and ticket routing, that you build in the automation editor.
-
 Use these recipes to build real automations. Each recipe has a flow outline, setup steps and ideas to change it.
 
 {% hint style="info" %}
@@ -732,7 +730,7 @@ Yes. Describe the workflow in plain English in the [Workflow Generator](workflow
 
 ### Where do I find each trigger and action of a recipe?
 
-The [Action & Trigger Reference](actions.md) lists each trigger and action. The [Integration Options](integrations.md) page shows the triggers, actions and plan of each app. For more examples, read [Prompt Library for Automations](https://help.taskade.com/en/articles/12332388-prompt-library-for-automations) in the help center, or see [taskade.com/automate](https://www.taskade.com/automate).
+The [Action & Trigger Reference](actions.md) lists each trigger and action. The [Integration Options](integrations.md) page shows the triggers, actions and plan of each app. For more examples, read [Prompt Library for Automations](https://www.taskade.com/learn/automation/prompts) on taskade.com/learn, or see [taskade.com/automate](https://www.taskade.com/automate).
 
 ***
 

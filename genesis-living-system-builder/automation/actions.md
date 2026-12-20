@@ -5,8 +5,6 @@ description: >-
 
 # Action & Trigger Reference
 
-This reference lists the Taskade automation actions: the task, AI agent, integration, logic and file steps that run after a trigger.
-
 Actions are the steps that an automation does. Each action connects to a service or to your workspace. It creates, updates, or reads data. You can put actions one after the other to make a workflow.
 
 ## Overview
@@ -23,7 +21,7 @@ You can connect actions in a chain. Add a condition to choose a path, and transf
 
 | Action | Description | Parameters |
 | --- | --- | --- |
-| **Create Project** | Creates a new project in your workspace or app | `name`, `folderId`, `template`, `defaultView` |
+| **Create Project** | Creates a new project in your workspace | `name`, `folderId`, `template`, `defaultView` |
 | **Add Task** | Adds a new task to a project | `projectId`, `title`, `content`, `assignee`, `dueDate` |
 | **Mark Task as Completed** | Marks a task as done | `taskId`, `completedBy`, `completionNote` |
 | **Create Project From Template** | Creates a project from a Taskade template or your own template | `templateId`, `name`, `folderId` |
@@ -84,7 +82,7 @@ You can connect actions in a chain. Add a condition to choose a path, and transf
 
 | Action | Description | Parameters |
 | --- | --- | --- |
-| **Create Project** | Creates a new project in your workspace or app. Example: Create a "Customer Feedback" project from a template | `name`, `folderId`, `template`, `defaultView` |
+| **Create Project** | Creates a new project in your workspace. Example: Create a "Customer Feedback" project from a template | `name`, `folderId`, `template`, `defaultView` |
 | **Create Project From Template** | Creates a project from a Taskade template or your own template. Example: Create a project from the "Support Workflow" template | `templateId`, `name`, `folderId` |
 | **Add Task** | Adds a new task to a project. Example: Add the task "Review feedback #123" | `projectId`, `title`, `content`, `assignee`, `dueDate` |
 | **Mark Task as Completed** | Marks a task as done. Example: Mark a task as done with a resolution note | `taskId`, `completedBy`, `completionNote` |
@@ -1306,7 +1304,7 @@ The Webhook trigger and the Pro integrations, for example Figma, Attio and Piped
 
 ### What happens when an action fails?
 
-On a step with the **Error Behavior** setting, select **Continue** or **Fail**. To end a run on purpose, add **Stop and mark as failed**. The **Runs** tab shows the input and the output of each step.
+By default, the run stops at the failed step. To let the run go on, check **Continue if this step fails** and select **Go to the next step**. To end a run on purpose, add **Stop and mark as failed**. The **Runs** tab shows the input and the output of each step.
 
 ### Do automation actions use AI credits?
 
@@ -1316,8 +1314,8 @@ AI steps, such as **Ask AI** and **Ask an agent**, use AI credits. The Utilities
 
 * [Automations Overview](README.md): how triggers and actions work together
 * [Integrations by App](comprehensive-integrations.md): the actions of each connected app
-* [Automation Actions](https://help.taskade.com/en/articles/8958470-automation-actions) and [Automation Triggers](https://help.taskade.com/en/articles/8958469-automation-triggers) on the help center
-* [Taskade automations](https://www.taskade.com/automate) and [100+ integrations](https://www.taskade.com/integrations) on taskade.com
+* [Automation Actions](https://www.taskade.com/learn/automation/actions) and [Automation Triggers](https://www.taskade.com/learn/automation/triggers) on taskade.com/learn
+* [Taskade automations](https://www.taskade.com/automate) and [Taskade integrations](https://www.taskade.com/integrations) on taskade.com
 
 ***
 
