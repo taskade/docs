@@ -125,6 +125,12 @@
       "account-management/credits-and-billing.md"
     ]
   },
+  "https://www.taskade.com/learn/account/byok": {
+    "sha256": "c65b28f535977aeb85ed79bdea999108fa29f9f8c967f91cc88b297beb2635ee",
+    "pages": [
+      "genesis-living-system-builder/ai-features/bring-your-own-key.md"
+    ]
+  },
   "https://www.taskade.com/learn/account/desktop-settings": {
     "sha256": "e5c7abf5b402c42469ccec6b753185329fd42bb15d1b045dfde275e5808772a0",
     "pages": [
