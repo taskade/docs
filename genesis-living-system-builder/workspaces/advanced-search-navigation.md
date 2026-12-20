@@ -196,7 +196,7 @@ Taskade opens the selected item.
 
 ## AI-Powered Search Intelligence
 
-A project whose title holds your words ranks first. Next come results that contain each word in full, then results that only start with your last word. Search also finds text inside your uploaded files.
+A project whose title holds your words ranks first. Next come results that contain each word in full, then results that only start with your last word. For a file, search matches its name, not the text inside it.
 
 Search does not answer questions. To ask a question about your work in plain language, ask an [AI agent](../ai-features/ai-agents-getting-started.md) instead. For example, ask "Which tasks are overdue in the marketing project?"
 

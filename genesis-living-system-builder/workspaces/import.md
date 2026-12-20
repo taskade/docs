@@ -111,7 +111,7 @@ Create `.md` files directly in Taskade and use them as project sources:
 |---|---|
 | **Project editor** | Format tasks, checklists, and paragraphs inline |
 | **Import/Export** | Convert `.md` files to projects and vice versa |
-| **AI Project** (AI Project Studio) | Add `.md` files as context for AI-generated projects |
+| **AI Project** | Add `.md` files as context for AI-generated projects |
 | **AI Agents** | Fine-tune agents using Markdown knowledge sources |
 | **Chat & Comments** | Format messages with Markdown syntax |
 | **Quick Add widget** | Add formatted notes and tasks |

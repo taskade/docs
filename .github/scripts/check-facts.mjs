@@ -48,7 +48,7 @@ const RULES = [
   },
   {
     id: 'custom-domain-gate',
-    fix: 'Custom domains are on Pro (up to 10 per workspace) and Business and up (unlimited).',
+    fix: 'Custom domains are on Starter and up: up to 3 per workspace on Starter, up to 10 on Pro, and unlimited on Business and up.',
     patterns: [
       /custom domains? (are )?available on the \*\*Business/i,
       /\*\*Custom domain\*\*[^\n]*\|\s*Business\+\s*\|/i,
@@ -272,7 +272,7 @@ function selfTest() {
     'SSO/SAML is on Business and up. SCIM is Enterprise-only.',
     'SSO/SAML is on Business and up, SCIM is on Enterprise only.',
     'SAML setup is Enterprise-only.'.replace('Enterprise-only', 'on Business and up'),
-    'Custom domains are on Pro and up.',
+    'Custom domains are on Starter and up.',
     'Multi-Agent Teams are available on Pro plans and up.',
     'TASKCADE INC.',
     'Every project supports 9 different views. facts-ok',
