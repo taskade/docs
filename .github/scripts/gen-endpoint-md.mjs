@@ -630,16 +630,27 @@ function markerProblems(text) {
   return problems;
 }
 
+const SUMMARY_LINE = `<summary>${SUMMARY}</summary>`;
+
 // Removes every generated part, so that the text is the hand-written page again.
 // A <details> with our summary and no markers (for example after a GitBook edit) is removed too.
+// That block ends at its own </details>: the match does not cross an {% openapi %} tag or the
+// start of another <details>, because the text after them is not part of the block.
 function strip(text) {
   return text
     .replace(generatedPart(START, END), '')
     .replace(generatedPart(INDEX_START, INDEX_END), '')
     .replace(
-      new RegExp(`\\n*<details>\\s*<summary>${escapeRe(SUMMARY)}</summary>[\\s\\S]*?</details>\\n*`, 'g'),
+      new RegExp(`\\n*<details>\\s*${escapeRe(SUMMARY_LINE)}(?:(?!${OPENAPI_TAG.source}|<details>)[\\s\\S])*?</details>\\n*`, 'g'),
       (m, offset, all) => (offset + m.length === all.length ? '\n' : '\n\n'),
     );
+}
+
+// A generated block that strip() cannot remove: its </details> is lost. A write would leave the
+// broken block on the page and add a second section below it.
+function leftoverProblems(text) {
+  const at = strip(text).indexOf(SUMMARY_LINE);
+  return at === -1 ? [] : [`a "${SUMMARY}" block has no </details> before the next {% openapi %} block or <details>`];
 }
 
 function blocksOf(text) {
@@ -725,6 +736,8 @@ function selfTest() {
   const withoutMarkers = generated.replace(START, '').replace(END, '');
   // The first section lost its end marker and the second section lost its start marker.
   const crossed = withoutEnd.replace(new RegExp(`${escapeRe(START)}(?![\\s\\S]*${escapeRe(START)})`), '');
+  // No section has a marker, and the first section also lost its </details>.
+  const allLost = generated.replaceAll(START, '').replaceAll(END, '').replace('</details>', '');
   const withIndexPart = `# Folders\n\n## Summary\n\n${index}\n\n${block('/a')}\n`;
   const cases = [
     ['a complete page has no marker problem', markerProblems(generated).length === 0],
@@ -737,6 +750,9 @@ function selfTest() {
     ['an end marker before its start marker is a problem', markerProblems(`${END}\n\n${START}\n`).length === 1],
     ['a marker pair with an OpenAPI block between its markers is a problem', markerProblems(crossed).length === 1],
     ['a marker pair with an OpenAPI block between its markers does not delete the heading and block', strip(crossed).includes(second)],
+    ['a block with no markers and no </details> is a problem', leftoverProblems(allLost).length === 1],
+    ['a block with no markers and no </details> does not delete the next heading and block', strip(allLost).includes(second)],
+    ['a complete page has no block that is left', leftoverProblems(generated).length === 0 && leftoverProblems(withoutMarkers).length === 0],
     ['a section with no markers has no marker problem', markerProblems(withoutMarkers).length === 0],
     ['a section with no markers is removed, so that a rerun replaces it', strip(withoutMarkers) === written],
     ['a complete index strips to the hand-written page', strip(withIndexPart) === `# Folders\n\n## Summary\n\n${block('/a')}\n`],
@@ -758,14 +774,15 @@ const originals = new Map(files.map((f) => [f, readFileSync(join(ROOT, f), 'utf8
 // A page with a lost marker stops the run here, before a file is written.
 let markerErrors = 0;
 for (const [file, text] of originals) {
-  for (const problem of markerProblems(text)) {
+  const markers = markerProblems(text);
+  for (const problem of markers.length ? markers : leftoverProblems(text)) {
     markerErrors += 1;
     console.error(`error: ${file}: ${problem}.`);
-    if (process.env.GITHUB_ACTIONS) console.log(`::error file=${file}::A generated section lost a marker: ${problem}.`);
+    if (process.env.GITHUB_ACTIONS) console.log(`::error file=${file}::A generated section is damaged: ${problem}.`);
   }
 }
 if (markerErrors) {
-  console.error('No file was written. In each page above, add the lost marker again, or delete the marker that is left together with its <details> block. Then run node .github/scripts/gen-endpoint-md.mjs.');
+  console.error('No file was written. In each page above, add the lost marker or the lost </details> again, or delete what is left of the generated block. Then run node .github/scripts/gen-endpoint-md.mjs.');
   process.exit(1);
 }
 
