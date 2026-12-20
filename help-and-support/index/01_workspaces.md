@@ -132,7 +132,7 @@ Each workspace runs on a plan. The plan sets how many members the workspace can 
 | **Starter**    | Individuals    | 3         | 10,000 credits/mo, premium integrations              |
 | **Pro**        | Small teams    | 10        | 50,000 credits/mo, AI Teams, custom domains, webhooks |
 | **Business**   | Growing teams  | Unlimited | 150,000 credits/mo, SSO/SAML, app analytics          |
-| **Max**        | Heavy AI use   | Unlimited | 400,000 credits/mo                                   |
+| **Max**        | Heavy AI use   | Unlimited | 600,000 credits/mo                                   |
 | **Enterprise** | Large orgs     | Unlimited | SCIM. Contact sales                                  |
 
 See [pricing](https://www.taskade.com/pricing) for current prices.

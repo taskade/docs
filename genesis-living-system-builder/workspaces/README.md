@@ -20,7 +20,7 @@ Workspaces are the containers that organize your teams, projects, and resources 
 
 * **Separate teams and projects**: Keep each team's projects, members, and files in their own workspace
 * **Access control**: Give each member a role, with role-based access from Owner to Viewer
-* **Built-in communication**: Chat, video calls, and notifications inside your projects
+* **Built-in communication**: Chat, comments, and notifications inside each of your projects
 * **Shared AI and automation**: AI agents, automations, and templates are available across the workspace
 * **Real-time sync**: Changes sync across the web, desktop, and mobile apps
 

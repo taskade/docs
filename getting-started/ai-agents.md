@@ -8,7 +8,7 @@ description: >-
 Taskade turns one prompt into a running app. Your own AI agent (Claude, Codex, Cursor, ChatGPT, VS Code, or any MCP client) can work in that app and its workspace through the hosted Taskade MCP server.
 
 {% hint style="info" %}
-**TL;DR:** Add `https://www.taskade.com/mcp` to your AI client and sign in with Taskade. Then give the agent [`taskade.com/SKILL.md`](https://www.taskade.com/SKILL.md). The workspace must be on a paid plan (Starter and up).
+**TL;DR:** Add `https://www.taskade.com/mcp` to your AI client and sign in with Taskade. Then give the agent [`taskade.com/SKILL.md`](https://www.taskade.com/SKILL.md). It works on every plan, Free included, with a daily limit on tool calls.
 {% endhint %}
 
 ```text
@@ -43,7 +43,7 @@ claude mcp add --transport http taskade https://www.taskade.com/mcp
 After you add the server, restart the client and sign in. Then ask the client to call `list_spaces`. If you get a response, the connection works. An empty list is also a response.
 
 {% hint style="warning" %}
-MCP access is part of every paid plan. A workspace on the Free plan does not appear in `list_spaces`. When the response has `hiddenForPlan` and a `hint`, the agent shows the hint to you.
+The hosted MCP server works on every plan, Free included, with a daily limit on tool calls (100 a day on Free). On Free, you need a verified email. When the response has `hiddenForPlan` and a `hint`, the agent shows the hint to you.
 {% endhint %}
 
 Full setup for each client, the tool list, and fixes: [Hosted Taskade MCP](../apis-living-system-development/genesis-app-mcp.md). The server has its own setup page at [taskade.com/mcp](https://www.taskade.com/mcp), and the developer docs are at [taskade.com/docs/mcp](https://www.taskade.com/docs/mcp).

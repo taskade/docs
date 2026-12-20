@@ -300,7 +300,7 @@ Each automation run counts toward the limit of runs for each billing period of y
 You do not have to build each flow step by step. Taskade can make an automation from a plain-English description:
 
 * **Taskade EVE**: Describe the result that you want. Taskade EVE writes the automation with its trigger, actions, and connected integrations.
-* **Workflow Generator**: Go to [taskade.com/create/flow](https://www.taskade.com/create/flow), or click **Add automation → Generate With AI** in the Automations tab. Describe the workflow and select a mode: Auto, Agent Tool, Workflow, or Form.
+* **Workflow Generator**: Go to [taskade.com/create/flow](https://www.taskade.com/create/flow), or click **Generate** in the Automations tab (on a narrow window, **New → Generate with AI**). Describe the workflow and select a mode: Auto, Agent Tool, Workflow, or Form.
 * **Generated flows**: A generated flow is a normal automation. You can open it in the flow editor and change its triggers, actions, and conditions.
 
 ---

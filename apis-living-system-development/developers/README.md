@@ -62,7 +62,7 @@ Each surface below reads or changes the same workspace data. Pick the row that m
 | **AI agents** | Create and manage agents. Add projects and media files as knowledge. Read the history of each conversation | [REST API v1 reference](https://www.taskade.com/docs/rest) |
 | **Prompt an agent** | Action API v2 adds `promptAgent`, with one verb for each endpoint | [Action API guide](../api-v2-reference.md) |
 | **Webhooks** | Signed event delivery to your endpoint, and inbound webhook triggers. Both need Pro and above | [Webhooks](../webhooks.md) |
-| **Hosted Taskade MCP** | Use your workspace from an MCP client, and edit Taskade Genesis app source from your IDE. Every paid plan | [Hosted MCP](../genesis-app-mcp.md) |
+| **Hosted Taskade MCP** | Use your workspace from an MCP client, and edit Taskade Genesis app source from your IDE. Every plan, Free included | [Hosted MCP](../genesis-app-mcp.md) |
 | **Workspace MCP** | [`@taskade/mcp-server`](https://github.com/taskade/mcp), a local MCP server for Claude, Cursor, and Claude Code | [Workspace MCP](../workspace-mcp.md) |
 | **TypeScript SDK** | Call the API from TypeScript with the built-in `fetch`. No package to install | [TypeScript SDK](../sdk-quickstart.md) |
 | **Bundles** | Export a whole app as a `.tsk` bundle (Pro and above), and import one into a workspace | [Bundles](../bundles.md) |
@@ -90,7 +90,7 @@ These links cover the specs, examples, and support channels.
 | [Taskade API overview](api.md) | Every endpoint group, with Node.js, Python, and cURL examples |
 | [API best practices](api.md#best-practices) | Security, performance, pagination, caching, and retry with backoff. The published budget is 40 requests per 60 seconds. REST API v1 also has a limit for each account. Read the `RateLimit-*` headers for the live values |
 | [Autonomous agents guide](../autonomous-agents.md) | Agent use cases and architecture patterns |
-| [Sample app](https://github.com/taskade/taskade-sample-app) | A Taskade Genesis app example |
+| [App Kit template](https://github.com/taskade/app-kit-template) | A template for your own Taskade Genesis App Kit: projects, AI agents, automations and app UI as files that you edit and import into a workspace |
 | [Integration Kit](https://github.com/taskade/integrations) | Open-source code of the Taskade app on Zapier and the n8n node (`n8n-nodes-taskade` on npm), built on the public API. It also holds a Make app that is not listed on Make yet |
 | [Taskade App Factory](https://www.taskade.com/apps) | Taskade Genesis App Kits built by the community |
 | [GitHub repository](https://github.com/taskade/docs) | Documentation contributions and feature requests |

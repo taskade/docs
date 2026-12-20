@@ -298,9 +298,9 @@ Each building block has an exact plan gate.
 | **Every few minutes** schedule | **Every paid plan** |
 | **Webhook Received** trigger and the webhook registration API | **Pro and above** |
 | AI Teams (**Ask an agent team**) | **Pro and above** |
-| Hosted Taskade MCP (inbound: Claude or Cursor reach your workspace) | **Every paid plan** |
+| Hosted Taskade MCP (inbound: Claude or Cursor reach your workspace) | **Every plan, Free included**, with a daily limit on tool calls |
 | MCP Client connector (outbound: an automation calls a remote MCP server) | **Every plan, Free included** |
-| An agent that connects to an outside MCP server | **Not available.** Use the MCP Client connector in an automation |
+| An agent that connects to an outside MCP server | **Every plan, Free included.** The agent uses its **MCP Client** tool with a server from the **MCP servers** tab |
 
 {% hint style="info" %}
 **Note:** Plan gates can change between releases. See [pricing](https://www.taskade.com/pricing) for the current matrix.

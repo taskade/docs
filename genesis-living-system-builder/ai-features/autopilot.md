@@ -96,7 +96,7 @@ After Autopilot makes your first workspace, you can add more parts to it.
 ### Generate New Automations
 
 1. In your workspace, go to the **Automations** tab.
-2. Click **Add automation** → **Generate With AI**.
+2. Click **Generate**. On a narrow window, click **New** → **Generate with AI**.
 3. Describe what the automation must do.
 4. Choose a generator mode:
    - **Auto** (default): The AI selects the best mode for your task

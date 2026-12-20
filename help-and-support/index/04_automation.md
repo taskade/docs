@@ -71,7 +71,7 @@ flowchart TD
 {% step %}
 #### Open the Automation Builder
 
-In your workspace, open **Automations** in the sidebar. Start from scratch, or click **Create with AI** and describe the flow. You can also select a template. Another way is to click **Automate** at the top of a project.
+In your workspace, open **Automations** in the sidebar. Click **Create** to start from a blank automation, or click **Generate** and describe the flow. You can also click **Templates** to select a template. Another way is to click **Automate** at the top of a project.
 {% endstep %}
 
 {% step %}
