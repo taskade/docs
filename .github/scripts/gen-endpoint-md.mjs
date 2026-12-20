@@ -589,14 +589,20 @@ const MARKER_PAIRS = [
   [INDEX_START, INDEX_END],
 ];
 
-// One generated part: a start marker, then text that holds no other start marker, then the end
-// marker. Without that limit, a page that lost one end marker matched from its start marker to
-// the end marker of the next section, and the hand-written text between them was deleted.
+// An {% openapi %} tag is hand-written text. A generated part never holds one.
+const OPENAPI_TAG = /\{%\s*openapi\b/;
+
+// One generated part: a start marker, then text that holds no other start marker and no
+// {% openapi %} tag, then the end marker. Without that limit, a page that lost one end marker
+// matched from its start marker to the end marker of the next section, and the hand-written
+// text between them was deleted.
 const generatedPart = (start, end) =>
-  new RegExp(`\\n*${escapeRe(start)}(?:(?!${escapeRe(start)})[\\s\\S])*?${escapeRe(end)}`, 'g');
+  new RegExp(`\\n*${escapeRe(start)}(?:(?!${escapeRe(start)}|${OPENAPI_TAG.source})[\\s\\S])*?${escapeRe(end)}`, 'g');
 
 // The marker problems of a page. Each start marker must have an end marker after it, before
-// the next start marker. An empty list means that strip() can remove each generated part.
+// the next start marker and before the next {% openapi %} tag. A pair with a tag between its
+// markers is the start of one section and the end of the next one: each section lost a marker.
+// An empty list means that strip() can remove each generated part.
 function markerProblems(text) {
   const problems = [];
   const lineOf = (index) => text.slice(0, index).split('\n').length;
@@ -612,6 +618,9 @@ function markerProblems(text) {
         open = m;
       } else {
         if (!open) lost.push(`the end marker on line ${lineOf(m.index)} has no start marker`);
+        else if (OPENAPI_TAG.test(text.slice(open.index, m.index))) {
+          lost.push(`the start marker on line ${lineOf(open.index)} and the end marker on line ${lineOf(m.index)} have an {% openapi %} block between them, so each of the two sections lost a marker`);
+        }
         open = null;
       }
     }
@@ -714,6 +723,8 @@ function selfTest() {
   const withoutEnd = generated.replace(END, '');
   const withoutStart = generated.replace(START, '');
   const withoutMarkers = generated.replace(START, '').replace(END, '');
+  // The first section lost its end marker and the second section lost its start marker.
+  const crossed = withoutEnd.replace(new RegExp(`${escapeRe(START)}(?![\\s\\S]*${escapeRe(START)})`), '');
   const withIndexPart = `# Folders\n\n## Summary\n\n${index}\n\n${block('/a')}\n`;
   const cases = [
     ['a complete page has no marker problem', markerProblems(generated).length === 0],
@@ -724,6 +735,8 @@ function selfTest() {
     ['a lost start marker is a problem', markerProblems(withoutStart).length === 1],
     ['a lost start marker does not delete the next heading and block', strip(withoutStart).includes(second)],
     ['an end marker before its start marker is a problem', markerProblems(`${END}\n\n${START}\n`).length === 1],
+    ['a marker pair with an OpenAPI block between its markers is a problem', markerProblems(crossed).length === 1],
+    ['a marker pair with an OpenAPI block between its markers does not delete the heading and block', strip(crossed).includes(second)],
     ['a section with no markers has no marker problem', markerProblems(withoutMarkers).length === 0],
     ['a section with no markers is removed, so that a rerun replaces it', strip(withoutMarkers) === written],
     ['a complete index strips to the hand-written page', strip(withIndexPart) === `# Folders\n\n## Summary\n\n${block('/a')}\n`],
