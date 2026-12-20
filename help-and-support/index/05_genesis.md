@@ -1,10 +1,12 @@
 ---
 description: >-
-  Build complete business apps from a plain-English description with Taskade Genesis: auto-generated databases, UIs, AI assistants, automations, and instant sharing.
+  Learn to build a business app from one prompt with Taskade Genesis, then share it with a link, publish it on your own domain and change it in a chat.
 title: 'Chapter 5: Taskade Genesis - Building Apps with AI'
 ---
 
 # Chapter 5: Taskade Genesis - Building Apps with AI
+
+You describe the app in one prompt, and Taskade Genesis builds its screens, its data (in projects), its AI agents and its automations. You can share the app with a link, put it on your own domain (Starter and up), let visitors sign in, or start from a ready App Kit.
 
 The earlier chapters covered workspaces, projects, AI agents, and automation. This chapter covers **Taskade Genesis**. Taskade Genesis builds a complete business app from a plain-English description.
 
@@ -170,6 +172,22 @@ Taskade Genesis works for most business processes.
 * **Customer insights**: customer data with trend reports
 * **Market research**: survey distribution with answer reports
 
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+
+### Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then ask Taskade EVE to change it:
+
+* [Appointment Booking System](https://www.taskade.com/apps/all/appointment-booking-system-te01cx15e4tv558x)
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+* [Inventory Management Dashboard](https://www.taskade.com/apps/all/inventory-management-dashboard-94o8cjl33yz7z8ke)
+
 ## The Power of Workspace DNA
 
 **Every app that Taskade Genesis builds uses the Workspace DNA of Chapter 1.**
@@ -317,6 +335,32 @@ You do not need to know these technical parts to build an app.
 **Well done.** You can now build a complete business app from a description.
 
 **Next:** [Chapter 6: Integrations](06_integrations.md) shows how to connect your apps and automations to 100+ business tools.
+
+## Frequently asked questions
+
+### Is Taskade Genesis free?
+
+Yes, the Free plan includes 3 Taskade Genesis apps. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+
+### Do I need to write code to build an app?
+
+No. You describe the app in plain English, and Taskade Genesis builds the data, the screens, the AI agents and the automations. On Pro and above, the Code tab shows the full code of the app.
+
+### Can people sign in to my Taskade Genesis app?
+
+Yes, App User sign-in works on every plan, Free included. Sign-in confirms who a visitor is. To show each user only their own rows, turn on **Private entries** under **Publish > More options**, then test the app with a second account. [Add login and roles to your app](../../genesis-living-system-builder/run-your-business/add-login-and-roles.md) shows each step.
+
+### Does a visit to my published app use AI credits?
+
+No. Page visits and form submissions on a published app use no credits. An AI agent chat or AI automation step that a visitor starts uses the credits of the workspace that owns the app.
+
+## Related pages
+
+* [Getting Started](../../genesis-living-system-builder/genesis/getting-started.md): build your first Taskade Genesis app, step by step.
+* [A Maker's Guide to AI Prompts](../../genesis-living-system-builder/genesis/prompt-guide.md): write prompts that give better apps.
+* [Publish and Clone Your Apps](../../genesis-living-system-builder/community-and-sharing/publish-and-clone.md): live links, custom domains and paid copies.
+* [What is Taskade Genesis?](https://help.taskade.com/en/articles/13930547-what-is-taskade-genesis) in the Taskade help center.
+* [Start building with Taskade Genesis](https://www.taskade.com/create) on taskade.com.
 
 ***
 

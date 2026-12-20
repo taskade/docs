@@ -1,9 +1,11 @@
 ---
 description: >-
-  Understand how Taskade AI credits work, what drives app costs, credit pack pricing, and Auto Top-Up that refills your balance before agents run dry.
+  Learn how Taskade AI credits pay for agent replies, AI automation steps and Taskade Genesis app builds, and how Monthly Credits, packs and Auto Top-Up work.
 ---
 
 # Credits & Billing
+
+Each paid plan includes Monthly Credits that reset on your billing date, and a credit pack adds Extra Credits that do not expire. On Free, you earn credits when you clone your first app, invite a teammate or refer a friend.
 
 ***
 
@@ -52,6 +54,8 @@ Max and Enterprise plans have credit limits for large bursts of work. Taskade do
 
 ## What Your App Will Cost
 
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+
 If you build and operate an app on Taskade Genesis, the important question is which parts of the app use credits. The second question is how that use grows with your app. Use this section to decide on a plan. Deeper model tiers use more credits. The model menu marks TSK-Thinking and TSK-Reasoning with **Uses more credits**. Published numbers change when models and prices change.
 
 ### What uses your credits
@@ -76,6 +80,22 @@ Do not buy too much on the first day. Watch your [usage page](credits-and-billin
 ### Keep your app running
 
 If customers use your published app, an agent with no credits stops in the middle of a chat. Turn on [**Auto Top-Up**](credits-and-billing.md#auto-top-up) to refill your balance before it gets to zero. Then your agent continues to answer your customers.
+
+### Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
+* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+
+### Clone a ready app
+
+Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then ask Taskade EVE to change it:
+
+* [Simple Store Manager](https://www.taskade.com/apps/all/simple-store-manager-ujtqojrsimcct6io)
+* [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
+* [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7)
 
 ***
 
@@ -212,6 +232,22 @@ A clone of a Taskade Genesis app uses no credits. AI use inside the cloned app u
 
 </details>
 
+<details>
+
+<summary>How much does Taskade cost?</summary>
+
+Taskade has a Free plan. Billed annually, the paid plans cost $6 a month for Starter, $10 for Pro, $25 for Business, $100 for Max and $250 for Enterprise. Billed monthly, they cost $12, $20, $50, $200 and $500. Each paid plan includes Monthly Credits. The [pricing page](https://www.taskade.com/pricing) shows the current prices.
+
+</details>
+
+<details>
+
+<summary>Does Taskade have a lifetime deal?</summary>
+
+When Taskade sells a lifetime plan, the [pricing page](https://www.taskade.com/pricing) shows the offer: one payment, with no renewal. A lifetime plan that you bought earlier keeps its original features, and its AI features use AI credits. The [Billing and Pricing FAQ](https://help.taskade.com/en/articles/8958631-billing-and-pricing-faq) in the Taskade help center has more answers.
+
+</details>
+
 ***
 
 ## Related
@@ -223,6 +259,10 @@ A clone of a Taskade Genesis app uses no credits. AI use inside the cloned app u
 {% content-ref url="../genesis-living-system-builder/ai-features/" %}
 [ai-features](../genesis-living-system-builder/ai-features/)
 {% endcontent-ref %}
+
+* [TSK-1 Model Tiers](../genesis-living-system-builder/ai-features/tsk-1-model-tiers.md): the tiers that **Auto** picks for each AI request.
+* [Billing and Pricing FAQ](https://help.taskade.com/en/articles/8958631-billing-and-pricing-faq) in the Taskade help center.
+* [AI Models & Credit Costs](https://help.taskade.com/en/articles/13930559-ai-models-credit-costs) in the Taskade help center.
 
 ---
 
