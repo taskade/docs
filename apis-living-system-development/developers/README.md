@@ -5,7 +5,7 @@ description: >-
 
 # Developer Overview
 
-Build applications, agents, and automations on Taskade from your own code. This page maps each developer surface, so you can pick the one that fits your task.
+Build applications, agents, and automations on Taskade from your own code, for example a script that creates a project for each new client. This page maps each developer surface, so you can pick the one that fits your task.
 
 **The Taskade developer platform is a set of HTTP and MCP surfaces that read and change your workspaces, projects, tasks, and agents.** One account credential works on every surface.
 
@@ -24,6 +24,8 @@ Your code can reach four product areas.
 - **Events:** [Webhooks](../webhooks.md) push an event to your service after a data change. You do not poll for changes.
 
 ## How Taskade Genesis differs from a code generator
+
+[Taskade Genesis](https://www.taskade.com/create) turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 **A code generator returns source code and a preview. Taskade Genesis returns a running app on a live workspace: the data, the agents, and the automations are part of the app.** This changes what your code connects to.
 
@@ -97,6 +99,20 @@ These links cover the specs, examples, and support channels.
 | [Status page](https://status.taskade.com/) | API uptime and service announcements |
 | [Contact support](https://www.taskade.com/contact) | Help from the Taskade team |
 
+## Frequently asked questions
+
+### Can I install a Taskade SDK from npm?
+
+No. `npm install @taskade/sdk` returns `404 Not Found`, because the package is not on the public npm registry. Call the Taskade API with the built-in `fetch`, as the [TypeScript SDK](../sdk-quickstart.md) page shows.
+
+### What are the rate limits of the Taskade API?
+
+The published budget is 40 requests per 60 seconds, and REST API v1 also has a limit for each account. Read the `RateLimit-*` response headers for the live values. Over the limit, the API returns `429` with the code `TOO_MANY_REQUESTS` and a `Retry-After` header in seconds. On a Free workspace, the calls of a personal access token also count in a daily limit: a write stops at 100 calls and a read at 200. See [Daily limit on the Free plan](https://www.taskade.com/docs/getting-started/action-api-guide#daily-limit-on-the-free-plan).
+
+### Can the Taskade API start an automation?
+
+No, neither API has automation endpoints. To start an automation from your code, send a request to its **Webhook Received** trigger (Pro and above). An MCP client can also call `run_flow` on the [hosted Taskade MCP](../genesis-app-mcp.md) for an automation that is On and starts **When asked**.
+
 ## Next steps
 
 - [Quickstart](https://www.taskade.com/docs/getting-started/quickstart): make your first call, create a project, and add a task.
@@ -104,6 +120,7 @@ These links cover the specs, examples, and support channels.
 - [Personal access tokens](personal-tokens.md): create and protect the token that every surface uses.
 - [Authentication](authentication.md): use OAuth 2.0 when your app acts for other users.
 - [Webhooks](../webhooks.md): get an event when data changes.
+- [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api): the help center guide to API tokens, the REST API and hosted MCP.
 
 ---
 
