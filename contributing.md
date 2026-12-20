@@ -123,6 +123,8 @@ All pull requests are automatically checked for:
 - Spelling and grammar
 - Code example syntax
 
+Each pull request runs the internal link check, `.github/scripts/check-links.mjs`. The check fails if a relative link or image, a `SUMMARY.md` entry or an `#anchor` has no target, or if a GitBook block has no end tag. You can run the same check on your computer with `node .github/scripts/check-links.mjs` from the root of the repository.
+
 ### **Manual Review**
 Our team reviews contributions for:
 - Technical accuracy

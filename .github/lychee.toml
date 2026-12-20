@@ -1,0 +1,38 @@
+# Configuration of the weekly external link check (.github/workflows/links.yml).
+# The report goes to the job summary. It never fails the job.
+# Relative links are checked on each pull request by .github/scripts/check-links.mjs.
+
+no_progress = true
+
+# Check only web links. The internal check covers the relative links.
+scheme = ["https", "http"]
+
+# Do not check links in fenced code or inline code. They are examples.
+include_verbatim = false
+include_mail = false
+
+# A site that wants a login, blocks robots or limits the rate is not a dead link.
+accept = ["200", "206", "301", "302", "307", "308", "401", "403", "405", "429"]
+
+timeout = 30
+max_retries = 3
+retry_wait_time = 5
+max_concurrency = 8
+max_redirects = 10
+user_agent = "Mozilla/5.0 (compatible; taskade-docs-link-check; +https://github.com/taskade/docs)"
+
+exclude_all_private = true
+
+exclude = [
+  # Hosts that block automated requests.
+  '^https?://([a-z0-9-]+\.)?linkedin\.com',
+  '^https?://(www\.)?x\.com',
+  '^https?://(www\.)?twitter\.com',
+  '^https?://app\.gitbook\.com',
+  # MCP endpoints. They answer MCP clients, not a plain GET request.
+  '^https://www\.taskade\.com/mcp/?$',
+  '^https://docs\.taskade\.com/~gitbook/mcp',
+  # Placeholder hosts in the examples.
+  '^https?://([a-z0-9-]+\.)*example\.(com|org|net)',
+  '^https?://your-',
+]

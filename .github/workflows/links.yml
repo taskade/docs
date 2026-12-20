@@ -1,0 +1,48 @@
+name: Check links
+
+# - Pull request and push to main: relative links, SUMMARY.md entries, #anchors and
+#   GitBook block tags must be correct (.github/scripts/check-links.mjs, no network).
+#   A problem fails the check.
+# - Every Monday, and on demand: lychee checks the external links (.github/lychee.toml).
+#   The report goes to the job summary. This job never fails and opens no issue.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '41 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  internal:
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Self-test
+        run: node .github/scripts/check-links.mjs --self-test
+      - name: Check internal links
+        run: node .github/scripts/check-links.mjs
+
+  external:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check external links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --config .github/lychee.toml './**/*.md'
+          format: markdown
+          output: lychee/report.md
+          jobSummary: true
+          fail: false
