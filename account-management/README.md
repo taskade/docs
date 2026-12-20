@@ -124,14 +124,6 @@ Account deletion is irreversible. Export any data you need before deleting your 
 
 Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. You can build apps on every plan, Free included.
 
-### Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
-* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
-* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
-
 ### Clone a ready app
 
 Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then change it to fit your team:

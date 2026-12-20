@@ -855,14 +855,6 @@ Receive intelligent responses based on the file's actual content
 
 Help center: [Real-Time Collaboration](https://help.taskade.com/en/articles/8958440-real-time-collaboration), [Chat and Messaging](https://help.taskade.com/en/articles/8958420-chat-and-messaging), [Project Comments](https://help.taskade.com/en/articles/8958421-project-comments).
 
-## Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Client portal with sign-in:** [Build a client portal for my business with client sign-in and private per-user data, so each client sees only their own projects, files and invoices. Add an admin view for my team, and tell me how to test it with a second account.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+business+with+client+sign-in+and+private+per-user+data%2C+so+each+client+sees+only+their+own+projects%2C+files+and+invoices.+Add+an+admin+view+for+my+team%2C+and+tell+me+how+to+test+it+with+a+second+account.)
-* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
-* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
-
 ## Clone a ready app
 
 Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Clone a portal App Kit to share project status with people outside your team:

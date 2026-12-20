@@ -406,14 +406,6 @@ Steps:
 
 ***
 
-## Start with one prompt
-
-Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
-* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
-* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
-
 ## Clone a ready app
 
 Clone a ready app from the Taskade App Factory, then make it yours.

@@ -119,14 +119,6 @@ This guard runs on each publish, and you cannot skip it. It is a safety rule, no
 
 ***
 
-## Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work. After the build, add the keys that the app needs under **Developer > Secrets**.
-
-* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
-* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
-* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
-
 ## Clone a ready app
 
 Clone an App Kit, then add your own keys to the copy under **Developer > Secrets**.

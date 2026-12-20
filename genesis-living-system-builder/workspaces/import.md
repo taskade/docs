@@ -210,15 +210,7 @@ The **Media** tab of an app holds the files that you upload. Ask Taskade EVE to 
 
 <figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-01-28-manage-files-with-ai.gif" alt="An app builder chat that reads the image files in the Media tab of a portfolio app and lists which ones can go on the page"><figcaption><p>Ask the app builder to use the files in your Media tab, and it finds them for you. The screen can look different in the current app.</p></figcaption></figure>
 
-## Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Invoice tracker:** [Build an invoice tracker with clients, amounts, due dates and payment status. Show overdue invoices and let me draft payment reminders.](https://www.taskade.com/create?prompt=Build+an+invoice+tracker+with+clients%2C+amounts%2C+due+dates+and+payment+status.+Show+overdue+invoices+and+let+me+draft+payment+reminders.)
-* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
-* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
-
-After the app is live, import your existing rows into its projects. A data project works like any other project. See [Projects & Databases](./projects-databases.md).
+After a Taskade Genesis app is live, import your existing rows into its projects. A data project works like any other project. See [Projects & Databases](./projects-databases.md).
 
 ## Clone a ready app
 

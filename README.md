@@ -44,11 +44,13 @@ Taskade puts four parts in one workspace: an AI app builder ([Taskade Genesis](h
 
 ### Start with one prompt
 
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+Open a prompt in Taskade. Change the words to fit your work.
 
-* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
-* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
-* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+* **Business app.** Asks what you need, then adds projects, agents and automations. [Open in Taskade](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **CRM.** Tracks leads, deals, follow-up dates and a sales pipeline. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Business dashboard.** Shows monthly income, expenses, unpaid invoices and charts. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+business+dashboard+that+shows+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+
+[See all starter prompts](genesis-living-system-builder/space-apps-guide/genesis-prompt-library.md)
 
 ### How Taskade fits together
 

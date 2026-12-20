@@ -238,14 +238,6 @@ Taskade Genesis turns one prompt into a live, hosted app with its own data, AI a
 
 <figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-22-neon-task-manager.gif" alt="A task manager app on a phone beside its Active Tasks project in Table view, where the Group menu groups the tasks by status"><figcaption><p>The tasks of a Taskade Genesis app live in a project that you can sort and group like any other project. The screen can look different in the current app.</p></figcaption></figure>
 
-## Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
-* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
-* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
-
 ## Clone a ready app
 
 Clone an App Kit, then open its projects in the view that fits each job:
