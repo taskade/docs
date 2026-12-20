@@ -126,7 +126,7 @@ The response is a JSON object with `"ok": true` and an `items` array of your pro
 Try creating a task:
 
 ```
-curl -X POST https://www.taskade.com/api/v1/projects/your_project_id/tasks/ \
+curl -X POST https://www.taskade.com/api/v1/projects/your_project_id/tasks \
   -H "Authorization: Bearer your_api_token_placeholder" \
   -H "Content-Type: application/json" \
   -d '{"tasks": [{"content": "API Test Task", "contentType": "text/markdown", "placement": "beforeend"}]}'
@@ -226,7 +226,7 @@ const page = await api.get(`/projects/${projectId}/tasks`, {
 // page.items, page.hasMore, page.nextCursor (pass it as `after` for the next page)
 
 // Create several tasks in one request
-const { item: newTasks } = await api.post(`/projects/${projectId}/tasks/`, {
+const { item: newTasks } = await api.post(`/projects/${projectId}/tasks`, {
   tasks: [
     { contentType: 'text/markdown', content: 'Design mockups', placement: 'beforeend' },
     { contentType: 'text/markdown', content: 'Write documentation', placement: 'beforeend' },
@@ -284,7 +284,7 @@ app.post('/webhook/taskade', (req, res) => {
 
 ```javascript
 // Create several tasks with one call
-await api.post(`/projects/${projectId}/tasks/`, {
+await api.post(`/projects/${projectId}/tasks`, {
   tasks: [
     { contentType: 'text/markdown', content: 'Follow-up task', placement: 'beforeend' },
     { contentType: 'text/markdown', content: 'Send summary', placement: 'beforeend' }

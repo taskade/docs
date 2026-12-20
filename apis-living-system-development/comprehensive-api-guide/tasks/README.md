@@ -22,7 +22,7 @@ Every path starts with `https://www.taskade.com/api/v1`. The page of each operat
 | Update Task | `PUT` | `/projects/{projectId}/tasks/{taskId}` | [update-task.md](update-task.md) |
 | Complete Task | `POST` | `/projects/{projectId}/tasks/{taskId}/complete` | [complete-task.md](complete-task.md) |
 | Uncomplete Task | `POST` | `/projects/{projectId}/tasks/{taskId}/uncomplete` | [uncomplete-task.md](uncomplete-task.md) |
-| Create Task | `POST` | `/projects/{projectId}/tasks/` | [create-task.md](create-task.md) |
+| Create Task | `POST` | `/projects/{projectId}/tasks` | [create-task.md](create-task.md) |
 | Move Task | `PUT` | `/projects/{projectId}/tasks/{taskId}/move` | [move-task.md](move-task.md) |
 | Get Task Assignees | `GET` | `/projects/{projectId}/tasks/{taskId}/assignees` | [get-task-assignees.md](get-task-assignees.md) |
 | Update Task Assignees | `PUT` | `/projects/{projectId}/tasks/{taskId}/assignees` | [update-task-assignees.md](update-task-assignees.md) |
@@ -72,7 +72,7 @@ Every path starts with `https://www.taskade.com/api/v1`. The page of each operat
 
 ### Create Task
 
-{% openapi src="../../../.gitbook/assets/api-0.1.0.json" path="/projects/{projectId}/tasks/" method="post" expanded="true" %}
+{% openapi src="../../../.gitbook/assets/api-0.1.0.json" path="/projects/{projectId}/tasks" method="post" expanded="true" %}
 [api-0.1.0.json](../../../.gitbook/assets/api-0.1.0.json)
 {% endopenapi %}
 
