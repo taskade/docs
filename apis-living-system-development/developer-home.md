@@ -5,8 +5,6 @@ description: >-
 
 # Developer Platform
 
-The Taskade Developer Platform connects your code and AI tools to Taskade through two HTTP APIs, MCP servers, signed webhooks and agent embeds.
-
 Use the Taskade APIs to connect your app to Taskade. You can also build automations or connect AI tools.
 
 For the fastest start, [get a token](#get-a-token). Then [make your first call](#make-your-first-call).
@@ -199,7 +197,9 @@ Yes. Taskade has two public HTTP APIs: [REST API v1](comprehensive-api-guide/REA
 
 ### Can I use the Taskade API on the Free plan?
 
-Yes. REST API v1 and Action API v2 work on every plan, Free included. Signed webhooks and bundle export need Pro or above, and a call that the plan does not include returns `402` with `PAYMENT_REQUIRED`.
+Yes. REST API v1 and Action API v2 work on every plan, Free included. On a Free workspace, the calls of a personal access token count in the daily MCP call limit of each person. Reads and writes add to one count. A write stops when the count reaches 100, and a read stops when it reaches 200. Calls with an OAuth access token do not count, and on a paid plan the calls of a token do not count. See [Daily limit on the Free plan](https://www.taskade.com/docs/getting-started/action-api-guide#daily-limit-on-the-free-plan).
+
+Signed webhooks and bundle export need Pro or above. A call that the plan does not include returns `402` with `PAYMENT_REQUIRED`.
 
 ### Where do I get a Taskade API key?
 
@@ -207,7 +207,7 @@ Create a personal access token at [taskade.com/settings/api](https://www.taskade
 
 ### What is the rate limit of the Taskade API?
 
-The published limit is 40 requests per 60 seconds for each IP address. Read the `RateLimit-Remaining` and `RateLimit-Reset` headers for your live budget. After a `429`, wait for the number of seconds in `Retry-After`. See [Rate limits](comprehensive-api-guide/README.md#rate-limits).
+The published budget is 40 requests per 60 seconds, and REST API v1 also has a limit for each account. Read the `RateLimit-Remaining` and `RateLimit-Reset` headers for your live budget. After a `429`, wait for the number of seconds in `Retry-After`. See [Rate limits](comprehensive-api-guide/README.md#rate-limits). On a Free workspace, a personal access token also has a [daily limit](https://www.taskade.com/docs/getting-started/action-api-guide#daily-limit-on-the-free-plan).
 
 ## Next steps
 

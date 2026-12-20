@@ -5,8 +5,6 @@ description: >-
 
 # SDK Cookbook
 
-The Taskade SDK Cookbook is a set of TypeScript recipes that call the Taskade API with plain `fetch`.
-
 Copy working patterns for a Taskade integration: agents, automations, projects, webhooks, bundles, errors, pagination, and tests. Each recipe uses plain `fetch` and one small helper.
 
 {% hint style="warning" %}

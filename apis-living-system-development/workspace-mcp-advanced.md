@@ -219,7 +219,7 @@ No. A [personal access token](developers/personal-tokens.md) has no scope and no
 
 ### What does `--legacy` change?
 
-With `--legacy`, the local server serves the REST API v1 tools of version 0.2 and calls the public API. It follows the access rules of each API operation, and it cannot edit app source.
+With `--legacy`, the local server serves the tools of version 0.2, which wrap REST API v1, and calls the public API. It follows the access rules of each API operation, and it cannot edit app source. On a Free workspace, these API calls count toward the daily limit of the Free plan.
 
 ### Can Workspace MCP edit a Taskade Genesis app?
 

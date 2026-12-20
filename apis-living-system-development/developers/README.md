@@ -107,7 +107,7 @@ No. `npm install @taskade/sdk` returns `404 Not Found`, because the package is n
 
 ### What are the rate limits of the Taskade API?
 
-The published budget is 40 requests per 60 seconds, and REST API v1 also has a limit for each account. Read the `RateLimit-*` response headers for the live values. Over the limit, the API returns `429` with the code `TOO_MANY_REQUESTS` and a `Retry-After` header in seconds.
+The published budget is 40 requests per 60 seconds, and REST API v1 also has a limit for each account. Read the `RateLimit-*` response headers for the live values. Over the limit, the API returns `429` with the code `TOO_MANY_REQUESTS` and a `Retry-After` header in seconds. On a Free workspace, the calls of a personal access token also count in a daily limit: a write stops at 100 calls and a read at 200. See [Daily limit on the Free plan](https://www.taskade.com/docs/getting-started/action-api-guide#daily-limit-on-the-free-plan).
 
 ### Can the Taskade API start an automation?
 

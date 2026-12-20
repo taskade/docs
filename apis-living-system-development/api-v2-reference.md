@@ -5,8 +5,6 @@ description: >-
 
 # Action API Guide
 
-This guide explains how to call the Taskade Action API v2: authentication, the calling convention, the main operations, pagination, rate limits and errors.
-
 The Taskade Action API **v2** is an **action-based** API. Each operation sends a JSON body with `POST` to a named endpoint.
 
 It is not a REST API. It has no `GET /workspaces` or `PUT /tasks/{id}` endpoints.

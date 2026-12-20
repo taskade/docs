@@ -1035,7 +1035,9 @@ The Taskade API is the public HTTP interface to Taskade. It has two versions, an
 
 ### Which Taskade plans can use the REST API?
 
-Every plan can call REST API v1, Free included. A plan limit can still stop one call, for example a bundle export on a plan below Pro. The API then returns `402` with `PAYMENT_REQUIRED` and, for some calls, a `featureId`.
+Every plan can call REST API v1, Free included. On a Free workspace, the calls of a personal access token count in a daily limit for each person, the same count as the daily MCP calls. A write stops when the count reaches 100, and a read (a `GET`) stops when it reaches 200. At the limit, the API returns `429` with `TOO_MANY_REQUESTS` and the `featureId` `mcp.call.limit.daily`. Calls with an OAuth access token and calls on a paid plan do not count. See [Daily limit on the Free plan](https://www.taskade.com/docs/getting-started/action-api-guide#daily-limit-on-the-free-plan).
+
+A plan limit can also stop one call, for example a bundle export on a plan below Pro. The API then returns `402` with `PAYMENT_REQUIRED` and, for some calls, a `featureId`.
 
 ### Can REST API v1 rename or delete a project?
 

@@ -115,6 +115,10 @@ Match the message to a fix.
 
 No. A personal access token works until you revoke it in the **Personal access tokens** list, or until a password reset revokes every token of the account.
 
+### Does a personal access token have a daily limit?
+
+On a Free workspace, yes. The API calls of a token count toward the daily MCP call limit of each person. Reads and writes add to one daily count. A write stops when the count reaches 100, and a read stops when it reaches 200. Calls with an OAuth access token do not count, and on a paid plan the calls of a token do not count. See [Daily limit on the Free plan](https://www.taskade.com/docs/getting-started/action-api-guide#daily-limit-on-the-free-plan).
+
 ### Can I limit what a personal access token can do?
 
 No. A personal access token has no scopes, so it can do everything that the account of its owner can do. When your app acts for other users, use [OAuth 2.0](authentication.md), where each user approves access.

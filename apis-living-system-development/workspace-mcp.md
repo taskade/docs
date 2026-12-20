@@ -244,7 +244,7 @@ Workspace MCP runs `@taskade/mcp-server` on your computer over stdio. Hosted Tas
 
 ### How do I keep the old tool names, such as `workspacesGet`?
 
-Add `--legacy` to `args`, or set `TASKADE_MCP_LEGACY=1`. You can also pin `@taskade/mcp-server@0.2.1`. Legacy mode stays for one major version.
+Add `--legacy` to `args`, or set `TASKADE_MCP_LEGACY=1`. You can also pin `@taskade/mcp-server@0.2.1`.
 
 ### Can I use Workspace MCP with ChatGPT?
 

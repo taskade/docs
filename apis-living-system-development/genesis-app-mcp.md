@@ -687,6 +687,10 @@ An error with no `structuredContent.error` is a general failure. Read its text.
 
 ## Frequently asked questions
 
+### Which plans can use the hosted Taskade MCP server?
+
+Every plan, Free included. The plan of each workspace sets the daily MCP calls of each person: Free 100, Starter 1,000, Pro 2,000, Business 5,000, Max and Enterprise 10,000. On Free, the account needs a verified email. On a Free workspace, the REST API v1 and Action API v2 calls of a personal access token count in the same daily count. The [Before you start](#before-you-start) table has the full rules.
+
 ### Do I need to install anything to use the hosted Taskade MCP server?
 
 No, if your MCP client supports remote servers over HTTP. Add `https://www.taskade.com/mcp` to the client, then sign in with OAuth 2.0 or send a personal access token. A client that runs only local stdio servers can use the `mcp-remote` bridge.

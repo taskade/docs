@@ -5,8 +5,6 @@ description: >-
 
 # TypeScript SDK
 
-The Taskade TypeScript SDK (`@taskade/sdk`) is in preview and is not on the public npm registry.
-
 Call the Taskade API from TypeScript with the built-in `fetch`. You do not need to install a package.
 
 {% hint style="warning" %}
