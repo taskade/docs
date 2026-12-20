@@ -6979,8 +6979,7 @@
                                   "size",
                                   "mimetype"
                                 ],
-                                "additionalProperties": true,
-                                "nullable": true
+                                "additionalProperties": true
                               }
                             },
                             "required": [

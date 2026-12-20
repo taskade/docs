@@ -459,7 +459,7 @@ These tools create an automation, or add a step to one, with the integrations th
 | --- | --- |
 | `list_automation_pieces` | List the integrations that an automation can use, and whether each one needs a connected account. Pass `piece` to read the starts (triggers) and steps (actions) of one integration, each with its fields |
 | `create_automation` | Create a new automation that is Off. Pass `spaceId`, `name`, an optional `start`, and `steps` in run order, up to 20 in one call. With no `start`, the automation starts **When asked**, so `run_flow` can run it when it is On |
-| `add_automation_step` | Add one step at the end of an automation that is Off. Pass `spaceId`, the `flowId` from `list_automations`, and `step` |
+| `add_automation_step` | Add one step to an automation that is Off, at its end or at the end of a loop or a branch path. Pass `spaceId`, the `flowId` from `list_automations`, and `step`. A step is an integration step or a `type`: `filter`, `branch`, `loop`, `wait`, or `approval`. For a loop or a branch path, also pass `parentStepId`, and `path` for a branch |
 
 The result names each part that the user must finish in Taskade before the automation can turn on (`toTurnOn`), and each step whose account the user must connect (`needsAccount`). Then turn the automation on with `switch_automation`, after the user says yes.
 

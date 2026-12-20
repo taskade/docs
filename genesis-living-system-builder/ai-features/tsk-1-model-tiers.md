@@ -109,7 +109,7 @@ Clone a ready app from the Taskade App Factory, then make it yours.
 
 ### Which AI model runs behind each TSK-1 tier?
 
-Taskade does not name a model for a tier. Each tier runs on frontier models from top AI labs, and Taskade can change those models with no change to your settings. The models behind the tiers and **Auto** change often. For the current models and their TSK-1 benchmark results, read the [AI model directory](https://www.taskade.com/models) and the [TSK-1 benchmark](https://www.taskade.com/tsk).
+Taskade does not name a model for a tier. Each tier runs on frontier models from top AI labs, and Taskade can change those models with no change to your settings. The models behind the tiers and **Auto** change often. For the models that you can pick now and their TSK-1 benchmark results, read the [AI model directory](https://www.taskade.com/models) and the [TSK-1 benchmark](https://www.taskade.com/tsk).
 
 ### Can I use TSK-1 on the Free plan?
 

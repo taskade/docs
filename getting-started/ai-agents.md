@@ -115,7 +115,7 @@ Taskade EVE, the app builder inside Taskade, builds a new app or changes an app.
 
 When the first build of a new app ends cleanly, the app goes live at an unlisted link. Later edits stay a draft until you click **Update**. To make the app public, click **Publish** in Taskade.
 
-Some jobs stay in Taskade: publish an app that is not live yet, change who can use the data of an app, connect an account, and put a step inside a branch or a loop of an automation.
+Some jobs stay in Taskade: publish an app that is not live yet, change who can use the data of an app, connect an account, and remove or move a step of an automation.
 
 ## App kits
 
