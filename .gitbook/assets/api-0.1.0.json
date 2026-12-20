@@ -3109,6 +3109,172 @@
             }
           }
         }
+      },
+      "post": {
+        "operationId": "taskCreate",
+        "tags": [
+          "Task"
+        ],
+        "description": "Create one or more tasks in a project",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tasks": {
+                    "type": "array",
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "contentType": {
+                              "type": "string",
+                              "enum": [
+                                "text/markdown",
+                                "text/plain"
+                              ]
+                            },
+                            "content": {
+                              "type": "string",
+                              "maxLength": 2000
+                            },
+                            "taskId": {
+                              "type": "string",
+                              "enum": [
+                                null
+                              ],
+                              "nullable": true
+                            },
+                            "placement": {
+                              "type": "string",
+                              "enum": [
+                                "afterbegin",
+                                "beforeend"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "contentType",
+                            "content",
+                            "placement"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "contentType": {
+                              "type": "string",
+                              "enum": [
+                                "text/markdown",
+                                "text/plain"
+                              ]
+                            },
+                            "content": {
+                              "type": "string",
+                              "maxLength": 2000
+                            },
+                            "taskId": {
+                              "type": "string"
+                            },
+                            "placement": {
+                              "type": "string",
+                              "enum": [
+                                "beforebegin",
+                                "afterbegin",
+                                "beforeend",
+                                "afterend"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "contentType",
+                            "content",
+                            "taskId",
+                            "placement"
+                          ],
+                          "additionalProperties": false
+                        }
+                      ]
+                    },
+                    "maxItems": 20
+                  }
+                },
+                "required": [
+                  "tasks"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "schema": {
+              "type": "string"
+            },
+            "in": "path",
+            "name": "projectId",
+            "required": true,
+            "description": "Unique identifier for the project."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Tasks created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "item": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Task"
+                      }
+                    }
+                  },
+                  "required": [
+                    "ok",
+                    "item"
+                  ],
+                  "additionalProperties": false,
+                  "description": "Tasks created"
+                },
+                "example": {
+                  "ok": true,
+                  "item": [
+                    {
+                      "id": "abc123DEF456",
+                      "text": "Follow up with client",
+                      "parentId": "abc123DEF456",
+                      "completed": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "Error description",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
       }
     },
     "/projects/{projectId}/tasks/{taskId}": {
@@ -3497,174 +3663,6 @@
                     "parentId": "abc123DEF456",
                     "completed": false
                   }
-                }
-              }
-            }
-          },
-          "4XX": {
-            "description": "Error description",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Error"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/projects/{projectId}/tasks/": {
-      "post": {
-        "operationId": "taskCreate",
-        "tags": [
-          "Task"
-        ],
-        "description": "Create one or more tasks in a project",
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "type": "object",
-                "properties": {
-                  "tasks": {
-                    "type": "array",
-                    "items": {
-                      "anyOf": [
-                        {
-                          "type": "object",
-                          "properties": {
-                            "contentType": {
-                              "type": "string",
-                              "enum": [
-                                "text/markdown",
-                                "text/plain"
-                              ]
-                            },
-                            "content": {
-                              "type": "string",
-                              "maxLength": 2000
-                            },
-                            "taskId": {
-                              "type": "string",
-                              "enum": [
-                                null
-                              ],
-                              "nullable": true
-                            },
-                            "placement": {
-                              "type": "string",
-                              "enum": [
-                                "afterbegin",
-                                "beforeend"
-                              ]
-                            }
-                          },
-                          "required": [
-                            "contentType",
-                            "content",
-                            "placement"
-                          ],
-                          "additionalProperties": false
-                        },
-                        {
-                          "type": "object",
-                          "properties": {
-                            "contentType": {
-                              "type": "string",
-                              "enum": [
-                                "text/markdown",
-                                "text/plain"
-                              ]
-                            },
-                            "content": {
-                              "type": "string",
-                              "maxLength": 2000
-                            },
-                            "taskId": {
-                              "type": "string"
-                            },
-                            "placement": {
-                              "type": "string",
-                              "enum": [
-                                "beforebegin",
-                                "afterbegin",
-                                "beforeend",
-                                "afterend"
-                              ]
-                            }
-                          },
-                          "required": [
-                            "contentType",
-                            "content",
-                            "taskId",
-                            "placement"
-                          ],
-                          "additionalProperties": false
-                        }
-                      ]
-                    },
-                    "maxItems": 20
-                  }
-                },
-                "required": [
-                  "tasks"
-                ],
-                "additionalProperties": false
-              }
-            }
-          }
-        },
-        "parameters": [
-          {
-            "schema": {
-              "type": "string"
-            },
-            "in": "path",
-            "name": "projectId",
-            "required": true,
-            "description": "Unique identifier for the project."
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Tasks created",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "ok": {
-                      "type": "boolean",
-                      "enum": [
-                        true
-                      ]
-                    },
-                    "item": {
-                      "type": "array",
-                      "items": {
-                        "$ref": "#/components/schemas/Task"
-                      }
-                    }
-                  },
-                  "required": [
-                    "ok",
-                    "item"
-                  ],
-                  "additionalProperties": false,
-                  "description": "Tasks created"
-                },
-                "example": {
-                  "ok": true,
-                  "item": [
-                    {
-                      "id": "abc123DEF456",
-                      "text": "Follow up with client",
-                      "parentId": "abc123DEF456",
-                      "completed": false
-                    }
-                  ]
                 }
               }
             }
@@ -8153,7 +8151,7 @@
         }
       }
     },
-    "/agents/{agentId}/convos/": {
+    "/agents/{agentId}/convos": {
       "get": {
         "operationId": "agentConvosGet",
         "tags": [

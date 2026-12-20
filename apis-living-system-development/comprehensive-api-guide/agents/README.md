@@ -43,7 +43,7 @@ Every path starts with `https://www.taskade.com/api/v1`. The page of each operat
 | Add Media to Agent Knowledge | `POST` | `/agents/{agentId}/knowledge/media` | [add-media-to-agent-knowledge.md](add-media-to-agent-knowledge.md) |
 | Remove Project from Agent Knowledge | `DELETE` | `/agents/{agentId}/knowledge/project/{projectId}` | [remove-project-from-agent-knowledge.md](remove-project-from-agent-knowledge.md) |
 | Remove Media from Agent Knowledge | `DELETE` | `/agents/{agentId}/knowledge/media/{mediaId}` | [remove-media-from-agent-knowledge.md](remove-media-from-agent-knowledge.md) |
-| Get Agent Conversations | `GET` | `/agents/{agentId}/convos/` | [get-agent-convos.md](get-agent-convos.md) |
+| Get Agent Conversations | `GET` | `/agents/{agentId}/convos` | [get-agent-convos.md](get-agent-convos.md) |
 | Get Specific Agent Conversation | `GET` | `/agents/{agentId}/convos/{convoId}` | [get-agent-convo.md](get-agent-convo.md) |
 
 <!-- endpoint-index:end -->
@@ -116,7 +116,7 @@ Every path starts with `https://www.taskade.com/api/v1`. The page of each operat
 
 ### Get Agent Conversations
 
-{% openapi src="../../../.gitbook/assets/api-0.1.0.json" path="/agents/{agentId}/convos/" method="get" expanded="true" %}
+{% openapi src="../../../.gitbook/assets/api-0.1.0.json" path="/agents/{agentId}/convos" method="get" expanded="true" %}
 [api-0.1.0.json](../../../.gitbook/assets/api-0.1.0.json)
 {% endopenapi %}
 

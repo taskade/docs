@@ -182,7 +182,7 @@ A task is one item in a project. It can have assignees, a date, a note, and fiel
 
 | Endpoint | What it does |
 | --- | --- |
-| [`POST /projects/{projectId}/tasks/`](https://www.taskade.com/docs/rest/task-create) | Create up to 20 tasks |
+| [`POST /projects/{projectId}/tasks`](https://www.taskade.com/docs/rest/task-create) | Create up to 20 tasks |
 | [`GET /projects/{projectId}/tasks/{taskId}`](https://www.taskade.com/docs/rest/task-get) | Get one task |
 | [`PUT /projects/{projectId}/tasks/{taskId}`](https://www.taskade.com/docs/rest/task-put) | Update a task |
 | [`DELETE /projects/{projectId}/tasks/{taskId}`](https://www.taskade.com/docs/rest/task-delete) | Delete a task |
@@ -220,7 +220,7 @@ An AI agent answers chats and runs work with its own instructions and knowledge.
 | [`POST /agents/{agentId}/knowledge/media`](https://www.taskade.com/docs/rest/agent-knowledge-media-create) | Add a media file to the agent knowledge |
 | [`DELETE /agents/{agentId}/knowledge/project/{projectId}`](https://www.taskade.com/docs/rest/agent-knowledge-project-remove) | Remove a project from the knowledge |
 | [`DELETE /agents/{agentId}/knowledge/media/{mediaId}`](https://www.taskade.com/docs/rest/agent-knowledge-media-remove) | Remove a media file from the knowledge |
-| [`GET /agents/{agentId}/convos/`](https://www.taskade.com/docs/rest/agent-convos-get) | List the agent conversations |
+| [`GET /agents/{agentId}/convos`](https://www.taskade.com/docs/rest/agent-convos-get) | List the agent conversations |
 | [`GET /agents/{agentId}/convos/{convoId}`](https://www.taskade.com/docs/rest/agent-convo-get) | Get one conversation |
 
 ### Media
@@ -325,7 +325,7 @@ async function getProjectTasks(projectId) {
 
 // Create a task at the end of a project
 async function createTask(projectId, content) {
-  const response = await fetch(`${API_BASE}/projects/${projectId}/tasks/`, {
+  const response = await fetch(`${API_BASE}/projects/${projectId}/tasks`, {
     method: 'POST',
     headers,
     body: JSON.stringify({

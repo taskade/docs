@@ -487,9 +487,12 @@ function verifyTaskadeWebhook(
       .update(`${timestamp}.`)
       .update(rawBody)
       .digest("hex");
+  // Compare the byte lengths first: timingSafeEqual throws when they differ.
+  const expectedBytes = Buffer.from(expected);
+  const signatureBytes = Buffer.from(signature);
   const isMatch =
-    expected.length === signature.length &&
-    crypto.timingSafeEqual(Buffer.from(expected), Buffer.from(signature));
+    expectedBytes.length === signatureBytes.length &&
+    crypto.timingSafeEqual(expectedBytes, signatureBytes);
   if (!isMatch) return false;
 
   const ageSeconds = Math.abs(Date.now() / 1000 - Number(timestamp));

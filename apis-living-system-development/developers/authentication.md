@@ -201,12 +201,12 @@ export AUTH_CODE="code_from_the_redirect"
 ```bash
 curl -s -X POST https://www.taskade.com/oauth2/token \
   -H "Content-Type: application/x-www-form-urlencoded" \
-  -d "grant_type=authorization_code" \
-  -d "code=$AUTH_CODE" \
-  -d "code_verifier=$code_verifier" \
-  -d "client_id=$CLIENT_ID" \
-  -d "client_secret=$CLIENT_SECRET" \
-  -d "redirect_uri=$REDIRECT_URI"
+  --data-urlencode "grant_type=authorization_code" \
+  --data-urlencode "code=$AUTH_CODE" \
+  --data-urlencode "code_verifier=$code_verifier" \
+  --data-urlencode "client_id=$CLIENT_ID" \
+  --data-urlencode "client_secret=$CLIENT_SECRET" \
+  --data-urlencode "redirect_uri=$REDIRECT_URI"
 ```
 
 A public client uses this form and omits the `client_secret` line.
@@ -219,10 +219,10 @@ A public client uses this form and omits the `client_secret` line.
 curl -s -X POST https://www.taskade.com/oauth2/token \
   -u "$CLIENT_ID:$CLIENT_SECRET" \
   -H "Content-Type: application/x-www-form-urlencoded" \
-  -d "grant_type=authorization_code" \
-  -d "code=$AUTH_CODE" \
-  -d "code_verifier=$code_verifier" \
-  -d "redirect_uri=$REDIRECT_URI"
+  --data-urlencode "grant_type=authorization_code" \
+  --data-urlencode "code=$AUTH_CODE" \
+  --data-urlencode "code_verifier=$code_verifier" \
+  --data-urlencode "redirect_uri=$REDIRECT_URI"
 ```
 
 The `Authorization: Basic` header carries the client ID and the secret, so the body has no `client_id` or `client_secret`.
@@ -230,6 +230,8 @@ The `Authorization: Basic` header carries the client ID and the secret, so the b
 {% endtab %}
 
 {% endtabs %}
+
+`--data-urlencode` encodes each value. A `+` or an `&` in a code, a secret or a redirect URI then arrives unchanged.
 
 The response has both tokens:
 
@@ -259,10 +261,10 @@ export REFRESH_TOKEN="your_stored_refresh_token"
 ```bash
 curl -s -X POST https://www.taskade.com/oauth2/token \
   -H "Content-Type: application/x-www-form-urlencoded" \
-  -d "grant_type=refresh_token" \
-  -d "refresh_token=$REFRESH_TOKEN" \
-  -d "client_id=$CLIENT_ID" \
-  -d "client_secret=$CLIENT_SECRET"
+  --data-urlencode "grant_type=refresh_token" \
+  --data-urlencode "refresh_token=$REFRESH_TOKEN" \
+  --data-urlencode "client_id=$CLIENT_ID" \
+  --data-urlencode "client_secret=$CLIENT_SECRET"
 ```
 
 {% endtab %}
@@ -273,8 +275,8 @@ curl -s -X POST https://www.taskade.com/oauth2/token \
 curl -s -X POST https://www.taskade.com/oauth2/token \
   -u "$CLIENT_ID:$CLIENT_SECRET" \
   -H "Content-Type: application/x-www-form-urlencoded" \
-  -d "grant_type=refresh_token" \
-  -d "refresh_token=$REFRESH_TOKEN"
+  --data-urlencode "grant_type=refresh_token" \
+  --data-urlencode "refresh_token=$REFRESH_TOKEN"
 ```
 
 {% endtab %}

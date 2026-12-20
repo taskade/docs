@@ -322,7 +322,7 @@ GET /projects/{projectId}/tasks/{taskId}
 To create a task under a parent, add `"taskId"` and use a placement of `beforebegin`, `afterbegin`, `beforeend`, or `afterend`. Without `taskId`, placement must be `afterbegin` or `beforeend`.
 
 ```bash
-curl -s -X POST "https://www.taskade.com/api/v1/projects/$PROJECT_ID/tasks/" \
+curl -s -X POST "https://www.taskade.com/api/v1/projects/$PROJECT_ID/tasks" \
   -H "Authorization: Bearer $TASKADE_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"tasks": [{"contentType": "text/markdown", "content": "New task content", "placement": "beforeend"}]}'
@@ -343,7 +343,7 @@ The response returns each task that you created, with its `id`:
 // Create multiple tasks. Reads the token from TASKADE_TOKEN.
 const createTasks = async (projectId, tasks) => {
   const response = await fetch(
-    `https://www.taskade.com/api/v1/projects/${projectId}/tasks/`,
+    `https://www.taskade.com/api/v1/projects/${projectId}/tasks`,
     {
       method: 'POST',
       headers: {
@@ -637,7 +637,7 @@ DELETE /agents/{agentId}/knowledge/media/{mediaId}
 #### Get agent conversations
 
 ```http
-GET /agents/{agentId}/convos/?limit=20&page=1
+GET /agents/{agentId}/convos?limit=20&page=1
 ```
 
 #### Get specific conversation

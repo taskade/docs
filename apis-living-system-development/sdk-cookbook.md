@@ -213,7 +213,7 @@ Create the object that the trigger watches. For example, a new task starts an au
 
 ```typescript
 // Creating the task is enough. The automation's trigger does the rest.
-await fetch("https://www.taskade.com/api/v1/projects/PROJECT_ID/tasks/", {
+await fetch("https://www.taskade.com/api/v1/projects/PROJECT_ID/tasks", {
   method: "POST",
   headers: {
     Authorization: `Bearer ${process.env.TASKADE_TOKEN}`,
@@ -282,7 +282,7 @@ The v1 call below adds tasks to the project. Each entry needs `contentType`, `co
 {% endhint %}
 
 ```typescript
-await fetch(`https://www.taskade.com/api/v1/projects/${project.id}/tasks/`, {
+await fetch(`https://www.taskade.com/api/v1/projects/${project.id}/tasks`, {
   method: "POST",
   headers: {
     Authorization: `Bearer ${process.env.TASKADE_TOKEN}`,
