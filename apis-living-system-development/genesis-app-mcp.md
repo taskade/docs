@@ -62,6 +62,9 @@ Your workspace role sets what each tool can do:
 | Put an agent on a public link with `enable_public_agent_access` | The same permission as **Share > Public** of the agent in Taskade |
 | Read who can use the lists of an app with `app_access` | Permission to edit the app |
 | List the accounts of an app and set its sign-up mode with `app_users` | Owner of the workspace |
+| List your apps and their health with `list_my_apps` | Any member. Editor or above also sees the page files of an app |
+| List or restore the versions of an app with `app_versions` | Editor or above |
+| Export an app as a .tsk file with `export_app` | Owner or Admin of the workspace, on Pro and above |
 | Read the role instructions of an agent with `get_agent` or `inspect_space` | Permission to edit agents. Other members see the agent name and metadata |
 
 {% hint style="info" %}
@@ -80,6 +83,10 @@ Every client uses the same endpoint and the same two sign-in options.
 | Sign-in for header-based clients | `Authorization: Bearer <personal access token>` |
 | OAuth discovery | `https://www.taskade.com/.well-known/oauth-protected-resource/mcp` |
 | API catalog (RFC 9727) | `https://www.taskade.com/.well-known/api-catalog`. It links this server, the REST API v1 spec, and the Action API v2 spec |
+| Public tool list | `https://www.taskade.com/.well-known/mcp/tools.json`. It needs no sign-in. It gives the `count` of tools, and the name, the title, and the read-only, destructive, and open-world hints of each tool |
+| Server card | `https://www.taskade.com/.well-known/mcp/server-card.json`. It gives the server name and version, the transport, the capabilities (tools, resources, and prompts), and the sign-in schemes `oauth2` and `bearer` |
+| MCP Registry name | `io.github.taskade/mcp-server` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=taskade). The entry lists this server as a `streamable-http` remote, and the local `@taskade/mcp-server` package |
+| Setup page | [taskade.com/mcp](https://www.taskade.com/mcp) in a browser |
 
 ## What you can do
 
@@ -97,6 +104,7 @@ A connected client can read your workspace and make changes in it.
 | New automations | Create an automation that starts Off, with a start and a line of steps. Add one step to an automation that is Off: an integration step, a filter, a branch, a loop, a wait, or an approval. The step goes at the end of the automation, or at the end of a loop or a branch path | [Create automations](#create-automations) |
 | Taskade EVE | Ask Taskade EVE to build a new app or to change an app, and follow the build. Nothing runs until the user approves the request in Taskade | [Build with Taskade EVE](#build-with-taskade-eve) |
 | App kits | Find an App Kit and copy it into a workspace as a new app. List the App Kits that you published, and publish a new version | [App kits](#app-kits) |
+| Apps | List your apps with a health line for each, list or restore the versions of an app, and export an app as a .tsk file | [Apps](#apps) |
 | App access | Read who can use each list of an app, list the accounts of an app, and set whether anyone can sign up | [App access and sign-in](#app-access-and-sign-in) |
 | Guides | Read short Taskade guides: how a workspace fits together, and step-by-step recipes | [Browse & app editing](#browse-and-app-editing) |
 
@@ -341,11 +349,11 @@ You are done when the client calls `list_spaces` and shows your workspaces. The 
 
 ## The MCP toolset
 
-The tables below list every tool that the hosted server exposes: workspace, project, task, agent, automation, app-editing, app access, App Kit, Taskade EVE, and guide tools. The server also exposes a `taskade://getting-started` resource that an MCP client can read as a quickstart.
+The tables below list every tool that the hosted server exposes: workspace, project, task, agent, automation, app-editing, app, app access, App Kit, Taskade EVE, search, and guide tools. The public tool list at `https://www.taskade.com/.well-known/mcp/tools.json` gives the same names and the current `count` of tools. The server also exposes a `taskade://getting-started` resource that an MCP client can read as a quickstart.
 
-Most tools mirror an [Action API v2](api-v2-reference.md) operation. The MCP-native tools are `inspect_space`, `read_project`, `list_automations`, `write_file`, `run_flow`, `get_flow_runs`, `switch_automation`, `edit_automation`, `app_access`, `app_users`, `list_my_kits`, `publish_kit_version`, `search_kits`, and `clone_kit`. These tools are MCP-native too: `list_automation_pieces`, `create_automation`, `add_automation_step`, `learn_taskade`, `build_app`, `get_build`, `set_app_list_private`, `search`, and `fetch`.
+Most tools mirror an [Action API v2](api-v2-reference.md) operation. The MCP-native tools are `inspect_space`, `read_project`, `list_automations`, `write_file`, `run_flow`, `get_flow_runs`, `switch_automation`, `edit_automation`, `app_access`, `app_users`, `list_my_kits`, `publish_kit_version`, `search_kits`, and `clone_kit`. These tools are MCP-native too: `list_automation_pieces`, `create_automation`, `add_automation_step`, `learn_taskade`, `build_app`, `get_build`, `set_app_list_private`, `search`, `fetch`, `list_my_apps`, `app_versions`, and `export_app`.
 
-Every tool states the MCP hints `readOnlyHint`, `destructiveHint`, and `openWorldHint`. A client can use the hints to approve read tools without a prompt and to ask before a write. The tools whose effects can reach outside the workspace state `openWorldHint: true`: `prompt_agent`, `run_flow`, `switch_automation`, `edit_automation`, `publish_kit_version`, `clone_kit`, `enable_public_agent_access`, and `build_app`.
+Every tool states the MCP hints `readOnlyHint`, `destructiveHint`, and `openWorldHint`. A client can use the hints to approve read tools without a prompt and to ask before a write. The public tool list gives the same hints. These tools state `openWorldHint: true`, because their effects can reach outside the workspace: `prompt_agent`, `get_share_link`, `enable_share_link`, `enable_public_agent_access`, `write_file`, `run_flow`, `switch_automation`, `edit_automation`, `publish_kit_version`, `app_users`, `clone_kit`, `build_app`, `export_app`, and `app_versions`.
 
 The server also adds two Taskade keys to the `_meta` of a tool. A client that does not know them ignores them.
 
@@ -385,6 +393,8 @@ Most tools take a `spaceId`. Call `list_spaces` first to find it. That list is *
 | `list_media` | The media files in a workspace (id, kind) |
 | `list_agents` | The AI agents in a workspace (id, name) with cursor pagination |
 | `list_automations` | The automations in a workspace (id, name) with cursor pagination |
+| `search` | Search your projects. ChatGPT deep research uses it to find projects in your workspace |
+| `fetch` | Read one project. ChatGPT deep research uses it to read a project as a source |
 
 ### Task writes
 
@@ -518,6 +528,16 @@ A paid kit keeps its price. You can publish 5 versions of one kit in an hour.
 The copy turns on each finished automation of the kit that starts on a schedule or on a Taskade event. Their AI steps use credits, and a step can send email or act in a connected app. Tell the user. Call `list_automations` to see them, and `switch_automation` to turn one off.
 {% endhint %}
 
+### Apps
+
+These tools check your Taskade Genesis apps, restore an earlier version, and make a backup:
+
+| Tool | What it does |
+| --- | --- |
+| `list_my_apps` | Read only. List your apps in one request. Each app comes back with its live link, its publish state, and one line on its health. Ask about one app to get its pages, lists, agents, and automations, with a fix in one sentence for each problem |
+| `app_versions` | List the versions of an app, with the same numbers as **Version history** in Taskade, or restore an earlier version. A restore shows a preview first and waits for the user to say yes. The restore adds a new version, so the user can undo it |
+| `export_app` | Export one app as a .tsk file, the same App Kit file that **Publish** gives you in Taskade. It returns a short-lived download link, so save the file at once |
+
 ### App access and sign-in
 
 These tools show who can use the data of a Taskade Genesis app, and who can create an account on it.
@@ -555,6 +575,16 @@ workspace/
 ```
 
 You can write files in the `app/` directory only. Taskade rejects `write_file` against `projects/`, `agents/`, `automations/`, or `media/`. Use the structured tools in the earlier tables to create projects, edit tasks, manage agents, and create or change automations.
+
+### Prompts
+
+The server also offers three MCP prompts. A client that lists ready commands can show them to the user:
+
+* **Get started**
+* **Build an app**
+* **Clone an App Kit**
+
+The server card sets `listChanged: true` for tools, resources, and prompts. The server can change each list, and a client can get the new list when the server tells it of a change.
 
 ## Example workflows
 

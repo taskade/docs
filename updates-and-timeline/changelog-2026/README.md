@@ -7,8 +7,8 @@ description: >-
 
 This section lists the changes for developers from January to July 2026: the API, MCP, the SDK, automations, and Taskade Genesis. For releases before 2026, read the [Changelog archive](../../changelog/README.md).
 
-{% hint style="success" %}
-**Release notes after July 2026** are at [taskade.com/changelog](https://www.taskade.com/changelog), one page per release. Release newsletters are at [taskade.com/blog/updates](https://www.taskade.com/blog/updates).
+{% hint style="info" %}
+**The dated pages end at July 26, 2026.** We keep them as an archive. For later changes to the API, MCP tools, webhooks, and authentication, read [API and MCP Changes](../api-and-mcp-changes.md). For product release notes, read [taskade.com/changelog](https://www.taskade.com/changelog), one page per release. Release newsletters are at [taskade.com/blog/updates](https://www.taskade.com/blog/updates).
 {% endhint %}
 
 ## Months

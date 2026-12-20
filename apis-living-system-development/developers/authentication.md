@@ -156,7 +156,7 @@ sequenceDiagram
 
 1. **Redirect** the user to `/oauth2/authorize` with `client_id`, `redirect_uri`, `response_type=code`, `code_challenge`, and `code_challenge_method=S256`. If the token must reach the hosted MCP server, add `scope=mcp`. Taskade supports no other scope. The REST and Action APIs ignore the scope.
 2. **Exchange** the returned `code` at `/oauth2/token` with `grant_type=authorization_code` and your `code_verifier`.
-   - For confidential apps, also send `client_secret`.
+   - For confidential apps, also send the client secret, in the body or in an HTTP Basic header. See [Client authentication at the token endpoint](#client-authentication-at-the-token-endpoint).
    - For public clients, omit `client_secret`.
 3. Store the **`access_token`** and **`refresh_token`**. The access token is valid for **1 hour**.
 
@@ -174,13 +174,31 @@ code_challenge=$(printf '%s' "$code_verifier" \
 
 Send `code_challenge` (with `code_challenge_method=S256`) on the authorize request. Then send the original `code_verifier` on the token exchange that follows.
 
+### Client authentication at the token endpoint
+
+The token endpoint accepts three client authentication methods. The server metadata lists them in `token_endpoint_auth_methods_supported`:
+
+| Method | Who uses it | How to send the client credentials |
+| --- | --- | --- |
+| `client_secret_post` | A confidential app | Send `client_id` and `client_secret` as form fields in the request body |
+| `client_secret_basic` | A confidential app | Send the client ID and the client secret in an `Authorization: Basic` header. `curl -u "$CLIENT_ID:$CLIENT_SECRET"` makes this header |
+| `none` | A public client | Send `client_id` in the body and no secret. Use PKCE |
+
+The examples below show the two forms for a confidential app.
+
 ### Exchange the code for tokens
 
 Your redirect URI receives the authorization code in the `code` query parameter. Save the code. Then exchange it in the same terminal that has `code_verifier`:
 
 ```bash
 export AUTH_CODE="code_from_the_redirect"
+```
 
+{% tabs %}
+
+{% tab title="Secret in the body (client_secret_post)" %}
+
+```bash
 curl -s -X POST https://www.taskade.com/oauth2/token \
   -H "Content-Type: application/x-www-form-urlencoded" \
   -d "grant_type=authorization_code" \
@@ -191,7 +209,29 @@ curl -s -X POST https://www.taskade.com/oauth2/token \
   -d "redirect_uri=$REDIRECT_URI"
 ```
 
-A public client omits the `client_secret` line. The response has both tokens:
+A public client uses this form and omits the `client_secret` line.
+
+{% endtab %}
+
+{% tab title="HTTP Basic (client_secret_basic)" %}
+
+```bash
+curl -s -X POST https://www.taskade.com/oauth2/token \
+  -u "$CLIENT_ID:$CLIENT_SECRET" \
+  -H "Content-Type: application/x-www-form-urlencoded" \
+  -d "grant_type=authorization_code" \
+  -d "code=$AUTH_CODE" \
+  -d "code_verifier=$code_verifier" \
+  -d "redirect_uri=$REDIRECT_URI"
+```
+
+The `Authorization: Basic` header carries the client ID and the secret, so the body has no `client_id` or `client_secret`.
+
+{% endtab %}
+
+{% endtabs %}
+
+The response has both tokens:
 
 ```json
 {
@@ -210,7 +250,13 @@ Access tokens expire after one hour. Exchange the stored refresh token for a new
 
 ```bash
 export REFRESH_TOKEN="your_stored_refresh_token"
+```
 
+{% tabs %}
+
+{% tab title="Secret in the body (client_secret_post)" %}
+
+```bash
 curl -s -X POST https://www.taskade.com/oauth2/token \
   -H "Content-Type: application/x-www-form-urlencoded" \
   -d "grant_type=refresh_token" \
@@ -219,7 +265,23 @@ curl -s -X POST https://www.taskade.com/oauth2/token \
   -d "client_secret=$CLIENT_SECRET"
 ```
 
-Every refresh request must send `client_id`. A confidential app must also send `client_secret`, the same as on the code exchange. A public client omits the `client_secret` line.
+{% endtab %}
+
+{% tab title="HTTP Basic (client_secret_basic)" %}
+
+```bash
+curl -s -X POST https://www.taskade.com/oauth2/token \
+  -u "$CLIENT_ID:$CLIENT_SECRET" \
+  -H "Content-Type: application/x-www-form-urlencoded" \
+  -d "grant_type=refresh_token" \
+  -d "refresh_token=$REFRESH_TOKEN"
+```
+
+{% endtab %}
+
+{% endtabs %}
+
+Every refresh request must send the client ID, in the body or in the Basic header. A confidential app must also send its client secret, the same as on the code exchange. A public client sends `client_id` in the body and omits the `client_secret` line.
 
 The response has the same shape as the code exchange. It has a **new** `refresh_token`, and the old refresh token stops working:
 
@@ -275,7 +337,7 @@ The token endpoint returns OAuth errors with status `400`, in the RFC 6749 shape
 | `"error_description": "Missing code_verifier"` | The token request has no `code_verifier` | Send the verifier that produced the `code_challenge`. |
 | `"error_description": "Invalid code_verifier"` | The verifier does not match the `code_challenge` | Keep the verifier from the authorize step, and send it without changes. |
 | `Invalid code_challenge_method` on the authorize request | The authorize request sent a `code_challenge` with a method other than `S256` | Send `code_challenge_method=S256`. |
-| `"error_description": "Invalid client credentials"` | A confidential app sent no `client_secret`, or a wrong one, on the code exchange or the refresh | Send the `client_secret` of your OAuth app on both token requests. |
+| `"error_description": "Invalid client credentials"` | A confidential app sent no `client_secret`, or a wrong one, on the code exchange or the refresh | Send the `client_secret` of your OAuth app on both token requests, in the body or in the `Authorization: Basic` header. |
 | `"code": "UNAUTHORIZED"` after the user reset the password | A password reset revokes every OAuth grant, access token, and personal access token of the account | Send the user through the authorize step again. |
 | `"error_description": "Refresh token not found"` | The refresh token is wrong, or a newer one replaced it | Use the most recent `refresh_token`. If you lost it, send the user through the authorize step again. |
 

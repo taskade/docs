@@ -57,7 +57,8 @@ Taskade has **two** public HTTP APIs. Both use the same authentication.
 | Live spec | [/api/documentation/v1](https://www.taskade.com/api/documentation/v1) | [/api/documentation/v2](https://www.taskade.com/api/documentation/v2) |
 | Task create / update / delete | ✅ Full CRUD | ✅ Create, update, delete, move |
 | Task assignees / dates / notes / fields | ✅ | ✅ |
-| Read a **single** task, date, note or field | ✅ `GET …/tasks/{taskId}`, `…/date`, `…/note`, `…/fields/{fieldId}` | ❌ list-only (`listTasks`, `listBlocks`, `listFields`) |
+| Read a **single** task, date, note or field | ✅ `GET …/tasks/{taskId}`, `…/date`, `…/note`, `…/fields/{fieldId}` | Partly. `listTasks` with `taskIds` returns only the tasks that you name, and `fields: true` adds their field values |
+| Add or rename a custom field | ❌ (`GET /projects/{projectId}/fields` is read-only) | ✅ `setField` |
 | Project rename, archive, or export | ❌ (`GET /projects/{projectId}` is read-only) | ✅ `renameProject`, `archiveProject`, `exportProject` |
 | Project delete | ❌ | ❌ |
 | Prompt an agent | ❌ | ✅ `promptAgent` |
@@ -128,6 +129,8 @@ curl -s -X POST https://www.taskade.com/api/v2/listMyProjects \
 ```json
 { "ok": true, "items": [{ "id": "Pj8sK2nV4wQx6ZbE", "name": "API quickstart" }] }
 ```
+
+`listMyProjects` takes three optional keys: `limit` (default `100`), `page` (default `1`) and `sort`. Set `sort` to `viewed-desc` (the default) or `viewed-asc` to order the projects by the time that you viewed them.
 
 {% hint style="info" %}
 **Receiving events:** Register a **signed** outbound webhook with `POST /api/v2/webhooks`.
@@ -258,6 +261,13 @@ curl -s -X POST https://www.taskade.com/api/v2/getProject \
 
 **`POST /createProject`** creates a project from Markdown content.
 
+| Key | Required | Value |
+| --- | --- | --- |
+| `spaceId` | Yes | The workspace that gets the project |
+| `contentType` | Yes | `text/markdown` |
+| `content` | Yes | The Markdown content of the project |
+| `view` | No | The view that the project opens in: `list`, `table`, `board`, `calendar` or `mindmap`. Without `view`, the project opens in `list` |
+
 {% tabs %}
 
 {% tab title="cURL" %}
@@ -305,17 +315,68 @@ print(res.json()["item"]["id"])
 { "ok": true, "item": { "id": "Pj8sK2nV4wQx6ZbE", "name": "Q2 Planning" } }
 ```
 
+The response can also have a `warnings` array. Each entry names one `kind` of content that the import did not keep, for example `html` or `table`, with a `count`. An entry can also have `firstLine`, the Markdown line of the first case. An empty array means that the import kept everything.
+
 ---
 
 ### List tasks
 
-**`POST /listTasks`** returns tasks in pages. Use the `after` and `before` cursors to move between pages. Each task is `{ id, text, parentId?, completed }`. Set `completed` to `false` to list only open tasks, or to `true` to list only completed tasks. The cursors and `limit` apply to the filtered list.
+**`POST /listTasks`** returns tasks in pages. Use the `after` and `before` cursors to move between pages. Each task is `{ id, text, parentId?, completed, fields? }`.
+
+| Key | Required | Value |
+| --- | --- | --- |
+| `projectId` | Yes | The project to list tasks for |
+| `limit` | No | The maximum number of tasks to return, from `1` to `1000`. The default is `100` |
+| `after` / `before` | No | A task ID. Return the tasks after it or before it. Do not send both |
+| `completed` | No | `false` lists only open tasks, and `true` lists only completed tasks. Leave it out to list both |
+| `fields` | No | `true` adds the custom field values of each task in `fields`, keyed by field name. A Select gives its label. Password, Assign and Media fields are left out |
+| `filter` | No | The rows to keep, keyed by field name or `text`, for example `{ "Value": { "$gte": 5000 } }` |
+| `taskIds` | No | Return only these tasks. Send from 1 to 100 task IDs |
+
+The cursors and `limit` apply to the filtered list.
+
+`filter` takes these operators:
+
+* Comparison: `$eq`, `$ne`, `$gt`, `$gte`, `$lt`, and `$lte`.
+* Presence: `$exists`.
+* Text match: `$regex`. It finds a plain substring and ignores case. It is not a regular expression.
+* Logic: `$and` and `$or`.
+
+Each field type takes its own operators:
+
+* A text field takes `$eq`, `$ne` and `$regex`.
+* A number field takes all six comparisons.
+* A date field takes `$gt`, `$gte`, `$lt` and `$lte`, with a day such as `"2026-11-13"` and no time.
+* Every field takes `$exists`.
+
+A filter can hold at most 20 conditions and 3 levels of `$and` and `$or`. A filter on a Password, Assign or Media field is refused. An empty filter `{}` lists every task, the same as no filter.
+
+The response can have these keys:
+
+| Key | When | Value |
+| --- | --- | --- |
+| `items` | Always | The tasks of this page |
+| `fieldIds` | The call sets `fields: true` | An object that maps each field name to its field ID |
+| `hasNextPage` | The call sets `fields`, `filter` or `taskIds` | `true` when more tasks follow this page |
+| `nextCursor` | The call sets `fields`, `filter` or `taskIds` | Send it as `after` for the next page, or as `before` to page back. It can be `null` |
+
+This call lists the tasks that have a `Value` of 5000 or more and the word "renewal" in their text, with their field values:
 
 ```bash
 curl -s -X POST https://www.taskade.com/api/v2/listTasks \
   -H "Authorization: Bearer $TASKADE_TOKEN" \
   -H "Content-Type: application/json" \
-  -d "{\"projectId\": \"$PROJECT_ID\", \"limit\": 100}"
+  -d '{
+    "projectId": "'"$PROJECT_ID"'",
+    "fields": true,
+    "filter": {
+      "$and": [
+        { "Value": { "$gte": 5000 } },
+        { "text": { "$regex": "renewal" } }
+      ]
+    },
+    "limit": 50
+  }'
 ```
 
 **Response:**
@@ -324,10 +385,20 @@ curl -s -X POST https://www.taskade.com/api/v2/listTasks \
 {
   "ok": true,
   "items": [
-    { "id": "Tk5yH1cR7mD3aF9u", "text": "Review roadmap", "completed": false }
-  ]
+    {
+      "id": "Tk5yH1cR7mD3aF9u",
+      "text": "Acme renewal",
+      "completed": false,
+      "fields": { "Value": 9500, "Status": "Won" }
+    }
+  ],
+  "fieldIds": { "Value": "your_value_field_id", "Status": "your_status_field_id" },
+  "hasNextPage": false,
+  "nextCursor": null
 }
 ```
+
+See [`listTasks`](https://www.taskade.com/docs/actions/list-tasks) in the Action API reference for the full schema.
 
 {% hint style="info" %}
 v2 reads and writes tasks.
@@ -336,10 +407,52 @@ To change a task, see [`createTask`](https://www.taskade.com/docs/actions/create
 
 To set metadata, see [`assignTask`](https://www.taskade.com/docs/actions/assign-task), [`setTaskDate`](https://www.taskade.com/docs/actions/set-task-date), [`setTaskNote`](https://www.taskade.com/docs/actions/set-task-note), and [`setTaskFieldValue`](https://www.taskade.com/docs/actions/set-task-field-value).
 
-To read **one** task, use the [REST API v1 Tasks endpoints](https://www.taskade.com/docs/rest).
+To read the tasks that you name, send `taskIds` to `listTasks`. To read the assignees, the date, or the note of **one** task, use the [REST API v1 Tasks endpoints](https://www.taskade.com/docs/rest).
 {% endhint %}
 
 If an eligible workspace connects Google Calendar, dates from `setTaskDate` can sync like dates that you set in Taskade.
+
+---
+
+### Add or rename a custom field
+
+**`POST /setField`** adds a custom field to a project, or renames one.
+
+* Without `fieldId`, it adds a `string`, `number`, `datetime` or `select` field as a column in every view.
+* With `fieldId`, it renames that field. It can also add options to a Select field.
+
+`setField` refuses a name that another field of the project has. It also refuses a type change. It never deletes a field.
+
+| Key | Required | Value |
+| --- | --- | --- |
+| `projectId` | Yes | The project that gets the field, or that holds the field to rename |
+| `name` | Yes | The field name, from 1 to 200 characters, on one line. No other field of the project can have it |
+| `fieldId` | No | Leave it out to add a field. Send a field ID from `listFields` to rename that field |
+| `type` | To add a field | `string`, `number`, `datetime` or `select`. A rename cannot change it |
+| `numberFormat` | No | For a new number field: `decimal` (the default), `currency` or `percent` |
+| `currency` | No | For `numberFormat: "currency"`: an ISO 4217 code such as `USD` |
+| `options` | No | Up to 100 option titles, each from 1 to 200 characters. On a new Select field, these are its options. On a rename, Taskade adds them after the options that the field has. The server makes the option IDs |
+
+```bash
+curl -s -X POST https://www.taskade.com/api/v2/setField \
+  -H "Authorization: Bearer $TASKADE_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "projectId": "'"$PROJECT_ID"'",
+    "name": "Value",
+    "type": "number",
+    "numberFormat": "currency",
+    "currency": "USD"
+  }'
+```
+
+**Response:**
+
+```json
+{ "ok": true, "item": { "id": "your_value_field_id", "name": "Value", "type": "number" } }
+```
+
+See [`setField`](https://www.taskade.com/docs/actions/set-field) in the Action API reference for the full schema.
 
 ---
 
@@ -478,10 +591,31 @@ The response is `{ "ok": true, "item": { "version": "1", "items": { ... } } }`.
 
 ---
 
+### Upload media
+
+**`POST /uploadMedia`** uploads one file to a space. A space can be a root workspace or an app. The call does not take a JSON body:
+
+* Send the raw bytes of the file as the request body.
+* Set `Content-Type` to the type of the file, for example `image/png` or `application/pdf`. For a file with no specific type, send `application/octet-stream`.
+* Send `spaceId` and `filename` as query parameters.
+
+The maximum file size is 25 MB. The spec gives no list of accepted file types.
+
+```bash
+curl -s -X POST "https://www.taskade.com/api/v2/uploadMedia?spaceId=$SPACE_ID&filename=report.pdf" \
+  -H "Authorization: Bearer $TASKADE_TOKEN" \
+  -H "Content-Type: application/pdf" \
+  --data-binary @report.pdf
+```
+
+The response is `{ ok, item: { mediaId, fileId, kind, downloadUrl } }`. `kind` is the media kind that Taskade detected, for example `image`, `video`, `audio` or `document`. See [`uploadMedia`](https://www.taskade.com/docs/actions/upload-media) in the Action API reference.
+
+---
+
 ### Full operation list
 
 * **Workspaces & structure:** `listSpaces`, `listFolders`, `listMyProjects`, `listTemplates`, `listMedia`.
-* **Projects:** `listProjects`, `getProject`, `createProject`, `createProjectFromTemplate`, `copyProject`, `completeProject`, `restoreProject`, `archiveProject`, `renameProject`, `exportProject`, `listBlocks`, `listFields`, `listProjectMembers`, `getShareLink`, `enableShareLink`.
+* **Projects:** `listProjects`, `getProject`, `createProject`, `createProjectFromTemplate`, `copyProject`, `completeProject`, `restoreProject`, `archiveProject`, `renameProject`, `exportProject`, `listBlocks`, `listFields`, `setField`, `listProjectMembers`, `getShareLink`, `enableShareLink`.
 * **Tasks, content:** `listTasks`, `createTask`, `updateTask`, `deleteTask`, `moveTask`, `completeTask`, `uncompleteTask`.
 * **Tasks, metadata:** `assignTask`, `unassignTask`, `setTaskDate`, `deleteTaskDate`, `setTaskNote`, `deleteTaskNote`, `setTaskFieldValue`, `deleteTaskFieldValue`.
 * **Agents, lifecycle:** `listAgents`, `getAgent`, `createAgent`, `updateAgent`, `deleteAgent`, `promptAgent`, `generateAgent`.
@@ -499,6 +633,8 @@ The [live v2 spec](https://www.taskade.com/api/documentation/v2) always has the 
 ## Pagination
 
 `listTasks` and `listBlocks` use **cursor pagination** with `after` and `before`. `listProjectMembers`, `listConversations`, `listMyProjects`, `listMedia`, and `listTemplates` use **page pagination** with `page` and `limit`.
+
+When a `listTasks` call sets `fields`, `filter` or `taskIds`, the response has `hasNextPage` and `nextCursor`. Send `nextCursor` as `after` to get the next page. Without those keys, send the ID of the last task that you received:
 
 ```bash
 # Next page of tasks: pass the id of the last task that you received
