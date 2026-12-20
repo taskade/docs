@@ -122,7 +122,7 @@ For a Taskade EVE job, the client sends the request with `build_app`, and the us
 Pick your client below. Each section gives the exact config or command, then the sign-in step.
 
 {% hint style="success" %}
-**Tip:** Settings → **API** → **MCP connection** in Taskade has **Copy MCP URL**, **Add to Cursor**, and **Add to VS Code**. Under **Advanced: use a personal access token**, **Connect Cursor** and **Connect Claude** copy a JSON config with a personal access token placeholder.
+**Tip:** Settings → **API** → **MCP connection** in Taskade has **Copy MCP URL**, **Add to Claude**, **Add to Grok Build**, and **Add to VS Code**. Under **Advanced: use a personal access token**, **Connect Grok Build** and **Connect Claude** copy a JSON config with a personal access token placeholder.
 {% endhint %}
 
 ### Claude (desktop and web)

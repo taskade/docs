@@ -32,7 +32,7 @@ Pick your client. Every client uses the same server: `https://www.taskade.com/mc
 | **Claude Code** | Run the Claude Code command below this table, then run `/mcp` and sign in. |
 | **Claude Code plugin** | Run `claude plugin marketplace add taskade/mcp`, then `claude plugin install taskade@taskade`. You get the Taskade skill plus one skill for each job. |
 | **Claude (desktop and web)** | **Settings → Connectors → Add custom connector**. Name it `Taskade` and paste the URL. |
-| **Cursor, VS Code** | In Taskade, open **Settings → API → MCP connection** and click **Add to Cursor** or **Add to VS Code**. |
+| **Grok Build (formerly Cursor), VS Code** | In Taskade, open **Settings → API → MCP connection** and click **Add to Grok Build** or **Add to VS Code**. |
 | **Any other MCP client** | Add the URL as a remote MCP server or connector, then sign in. |
 | **A client that only takes headers** | Create a personal access token at [Settings → API](https://www.taskade.com/settings/api) and send `Authorization: Bearer <token>`. Never commit a token to a file. |
 

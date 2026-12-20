@@ -266,4 +266,4 @@ The server reads the personal access token from the `TASKADE_API_KEY` environmen
 
 ---
 
-_This page is also published at [taskade.com/docs/mcp/workspace-mcp](https://www.taskade.com/docs/mcp/workspace-mcp)._
+_This page is also published at [taskade.com/docs/mcp/local](https://www.taskade.com/docs/mcp/local)._

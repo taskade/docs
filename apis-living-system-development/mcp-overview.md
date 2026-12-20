@@ -116,4 +116,4 @@ No. Neither MCP server publishes an app that is not live yet. An edit to an app 
 
 ---
 
-_This page is also published at [taskade.com/docs/mcp/which-mcp](https://www.taskade.com/docs/mcp/which-mcp)._
+_This page is also published at [taskade.com/docs/mcp/choose](https://www.taskade.com/docs/mcp/choose)._

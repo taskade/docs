@@ -80,7 +80,7 @@ The webhook accepts `application/json`, `multipart/form-data`, or `application/x
 
 A JSON body larger than about 1.1 MB returns `413`. Taskade applies the limit after it encodes the body. Thus the message of a `PAYLOAD_TOO_LARGE` error states about 1.5 MB.
 
-Each payload field becomes a **dynamic variable** for the actions that follow.
+To use a payload field in later steps, list it under **Parameters** in the trigger panel. Each listed field becomes a **dynamic variable** for the actions that follow.
 
 **Example payload:**
 
@@ -93,7 +93,7 @@ Each payload field becomes a **dynamic variable** for the actions that follow.
 }
 ```
 
-All four fields (`event`, `name`, `email`, `message`) are available as dynamic variables in your automation steps.
+After you list `event`, `name`, `email`, and `message` under **Parameters**, later steps can use each one as a dynamic variable.
 
 ### Authentication
 
