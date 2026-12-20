@@ -29,11 +29,11 @@ Use this endpoint to set the date of a task. The `start` date is required, and t
 | `taskId` | path | string | Yes | — |
 | `start` | body | object | Yes | — |
 | `start.date` | body | string | Yes | ISO date format (YYYY-MM-DD), e.g. "2021-12-31". Pattern `^\d{4}-\d{2}-\d{2}$`. |
-| `start.time` | body | string or null | No | Optional time component in 24-hour format (HH:MM:SS), e.g. "15:30:45". Can be null or omitted for date-only representations. |
+| `start.time` | body | string or null | No | Optional time component in 24-hour format (HH:MM:SS), e.g. "15:30:45". Can be null or omitted for date-only representations. Must match the pattern in the OpenAPI file. |
 | `start.timezone` | body | string or null | No | Optional timezone identifier (IANA timezone name), e.g. "America/New_York", "Asia/Singapore". Can be null or omitted for timezone-naive representations. |
 | `end` | body | object | No | — |
 | `end.date` | body | string | If `end` is sent | ISO date format (YYYY-MM-DD), e.g. "2021-12-31". Pattern `^\d{4}-\d{2}-\d{2}$`. |
-| `end.time` | body | string or null | No | Optional time component in 24-hour format (HH:MM:SS), e.g. "15:30:45". Can be null or omitted for date-only representations. |
+| `end.time` | body | string or null | No | Optional time component in 24-hour format (HH:MM:SS), e.g. "15:30:45". Can be null or omitted for date-only representations. Must match the pattern in the OpenAPI file. |
 | `end.timezone` | body | string or null | No | Optional timezone identifier (IANA timezone name), e.g. "America/New_York", "Asia/Singapore". Can be null or omitted for timezone-naive representations. |
 
 ```bash

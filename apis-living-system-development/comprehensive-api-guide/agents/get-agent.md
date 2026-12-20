@@ -32,10 +32,10 @@ curl "https://www.taskade.com/api/v1/agents/$AGENT_ID" \
   -H "Authorization: Bearer $TASKADE_TOKEN"
 ```
 
-**Response `200`** (Agent) has the fields `ok`, `item`. Example from the OpenAPI file, shortened:
+**Response `200`** (Agent) has the fields `ok`, `item`. Example from the OpenAPI file:
 
 ```json
-{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","space_id":"abc123DEF456","data":{"commands":[{"name":"Sales Pipeline","description":"Tracks deals from lead to close.","prompt":"Summarize the latest updates in this project.","id":"abc123DEF456","mode":"default"}],"description":"Tracks…
+{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","space_id":"abc123DEF456","data":{"commands":[{"name":"Sales Pipeline","description":"Tracks deals from lead to close.","prompt":"Summarize the latest updates in this project.","id":"abc123DEF456","mode":"default"}],"description":"Tracks deals from lead to close.","tone":"authoritative","avatar":{"type":"emoji","data":{"value":"example"}},"knowledgeEnabled":true,"language":"en","inputPlaceholder":"example"}}}
 ```
 
 **Errors:** `4XX` returns `{"ok":false,"message":"…","code":"…","statusMessage":"…"}`. Optional: `featureId`.

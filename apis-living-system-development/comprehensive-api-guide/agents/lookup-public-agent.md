@@ -32,10 +32,10 @@ curl "https://www.taskade.com/api/v1/public-agents/$PUBLIC_AGENT_ID" \
   -H "Authorization: Bearer $TASKADE_TOKEN"
 ```
 
-**Response `200`** (Public Agent) has the fields `ok`, `item`, `publicUrl`. Example from the OpenAPI file, shortened:
+**Response `200`** (Public Agent) has the fields `ok`, `item`, `publicUrl`. Example from the OpenAPI file:
 
 ```json
-{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","data":{"avatar":{"type":"custom","data":{"file":{"ownerID":"abc123DEF456","ownerType":"example","id":"abc123DEF456","namespace":"example","extension":"example","s3KeyOriginal":"example","userID":1,"spaceID":"abc123DEF456","documentID":"…
+{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","data":{"avatar":{"type":"custom","data":{"file":{"ownerID":"abc123DEF456","ownerType":"example","id":"abc123DEF456","namespace":"example","extension":"example","s3KeyOriginal":"example","userID":1,"spaceID":"abc123DEF456","documentID":"abc123DEF456","nodeID":"abc123DEF456","size":1,"mimetype":"image/png","metadata":{},"type":"example","name":"Sales Pipeline","description":"Tracks deals from lead to close."}}},"conversationStarters":[{"id":"abc123DEF456","text":"Follow up with client","prompt":"Summarize the latest updates in this project."}]},"preferences":{"mode":"template","canCopyKnowledge":true,"hideBranding":true,"theme":"light","autoEndChats":true,"meta":{"title":"Sales Pipeline","description":"Tracks deals from lead to close.","image":{"ownerID":"abc123DEF456","ownerType":"example","id":"abc123DEF456","namespace":"example","extension":"example","s3KeyOriginal":"example","userID":1,"spaceID":"abc123DEF456","documentID":"abc123DEF456","nodeID":"abc123DEF456","size":1,"mimetype":"image/png","metadata":{},"type":"example","name":"Sales Pipeline","description":"Tracks deals from lead to close."}},"color":"#4F46E5","launcherIcon":{"type":"emoji","value":"example"}}},"publicUrl":"https://example.com"}
 ```
 
 **Errors:** `4XX` returns `{"ok":false,"message":"…","code":"…","statusMessage":"…"}`. Optional: `featureId`.

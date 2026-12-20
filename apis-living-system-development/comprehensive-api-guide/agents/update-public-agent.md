@@ -32,10 +32,54 @@ Use this endpoint to update the preferences of the public version of an agent, f
 | `preferences.hideBranding` | body | boolean | No | — |
 | `preferences.theme` | body | string | No | One of `light`, `dark`, `auto`. |
 | `preferences.autoEndChats` | body | boolean | No | — |
-| `preferences.meta` | body | object | No | The object takes: `title`, `description`, `image`. |
+| `preferences.meta` | body | object | No | — |
+| `preferences.meta.title` | body | string | No | — |
+| `preferences.meta.description` | body | string | No | — |
+| `preferences.meta.image` | body | object or null | No | — |
+| `preferences.meta.image.ownerID` | body | string | If `preferences.meta.image` is sent | — |
+| `preferences.meta.image.ownerType` | body | string or null | No | At least 1 character. |
+| `preferences.meta.image.id` | body | string | If `preferences.meta.image` is sent | — |
+| `preferences.meta.image.namespace` | body | string | If `preferences.meta.image` is sent | — |
+| `preferences.meta.image.extension` | body | string | If `preferences.meta.image` is sent | — |
+| `preferences.meta.image.s3KeyOriginal` | body | string | If `preferences.meta.image` is sent | — |
+| `preferences.meta.image.userID` | body | number or null | No | — |
+| `preferences.meta.image.spaceID` | body | string or null | No | At least 1 character. |
+| `preferences.meta.image.documentID` | body | string or null | No | At least 1 character. |
+| `preferences.meta.image.nodeID` | body | string or null | No | At least 1 character. |
+| `preferences.meta.image.size` | body | number | If `preferences.meta.image` is sent | — |
+| `preferences.meta.image.mimetype` | body | string | If `preferences.meta.image` is sent | — |
+| `preferences.meta.image.metadata` | body | object | No | — |
+| `preferences.meta.image.type` | body | string | No | — |
+| `preferences.meta.image.name` | body | string | No | — |
+| `preferences.meta.image.description` | body | string | No | — |
 | `preferences.color` | body | string | No | — |
 | `preferences.launcherIcon` | body | object or null | No | Matches one of 2 shapes. |
-| `preferences.widget` | body | object or null | No | The object takes: `mode`, `theme`, `popup`, `launcher`, `behavior`, `visibility`. |
+| `preferences.launcherIcon.type` | body | string | If `preferences.launcherIcon` is sent | Shape 1: `emoji`. Shape 2: `custom`. |
+| `preferences.launcherIcon.value` | body | string | Depends | Only in shape 1, where it is required. At least 1 character. |
+| `preferences.launcherIcon.image` | body | unknown | Depends | Only in shape 2, where it is required. The OpenAPI file gives no schema for this field. |
+| `preferences.widget` | body | object or null | No | — |
+| `preferences.widget.mode` | body | string | No | One of `bubble`, `modal`, `sidebar`. |
+| `preferences.widget.theme` | body | object | No | — |
+| `preferences.widget.theme.colorScheme` | body | string | No | Value: `host`. |
+| `preferences.widget.theme.radius` | body | string | No | One of `none`, `small`, `medium`, `large`, `full`. |
+| `preferences.widget.theme.density` | body | string | No | One of `compact`, `comfortable`, `spacious`. |
+| `preferences.widget.theme.fontFamily` | body | string | No | At most 200 characters. Pattern `^[\w\s'",.-]+$`. |
+| `preferences.widget.popup` | body | object | No | — |
+| `preferences.widget.popup.position` | body | string | No | One of `bottom-right`, `bottom-left`, `top-right`, `top-left`. |
+| `preferences.widget.popup.offset` | body | integer | No | Minimum 0. Maximum 200. |
+| `preferences.widget.launcher` | body | object | No | — |
+| `preferences.widget.launcher.hidden` | body | boolean | No | — |
+| `preferences.widget.launcher.size` | body | string | No | One of `sm`, `md`, `lg`. |
+| `preferences.widget.launcher.label` | body | string | No | At most 60 characters. |
+| `preferences.widget.launcher.backgroundColor` | body | string | No | Must match the pattern in the OpenAPI file. |
+| `preferences.widget.behavior` | body | object | No | — |
+| `preferences.widget.behavior.autoOpenDelay` | body | integer | No | Minimum 1. Maximum 120. |
+| `preferences.widget.behavior.proactiveMessage` | body | object | No | — |
+| `preferences.widget.behavior.proactiveMessage.text` | body | string | If `preferences.widget.behavior.proactiveMessage` is sent | 1 to 200 characters. |
+| `preferences.widget.visibility` | body | object | No | — |
+| `preferences.widget.visibility.revealAfterScroll` | body | integer | No | Minimum 0. Maximum 10000. |
+| `preferences.widget.visibility.hidePaths` | body | array of string | No | At most 20 items. Each item: 1 to 200 characters. |
+| `preferences.widget.visibility.mobile` | body | string | No | Value: `hide`. |
 
 ```bash
 curl -X PATCH "https://www.taskade.com/api/v1/agents/$AGENT_ID/public-agent" \
@@ -44,10 +88,10 @@ curl -X PATCH "https://www.taskade.com/api/v1/agents/$AGENT_ID/public-agent" \
   -d '{"preferences":{"mode":"template"}}'
 ```
 
-**Response `200`** (Public Agent) has the fields `ok`, `item`. Example from the OpenAPI file, shortened:
+**Response `200`** (Public Agent) has the fields `ok`, `item`. Example from the OpenAPI file:
 
 ```json
-{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","data":{"avatar":{"type":"custom","data":{"file":{"ownerID":"abc123DEF456","ownerType":"example","id":"abc123DEF456","namespace":"example","extension":"example","s3KeyOriginal":"example","userID":1,"spaceID":"abc123DEF456","documentID":"…
+{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","data":{"avatar":{"type":"custom","data":{"file":{"ownerID":"abc123DEF456","ownerType":"example","id":"abc123DEF456","namespace":"example","extension":"example","s3KeyOriginal":"example","userID":1,"spaceID":"abc123DEF456","documentID":"abc123DEF456","nodeID":"abc123DEF456","size":1,"mimetype":"image/png","metadata":{},"type":"example","name":"Sales Pipeline","description":"Tracks deals from lead to close."}}},"conversationStarters":[{"id":"abc123DEF456","text":"Follow up with client","prompt":"Summarize the latest updates in this project."}]},"preferences":{"mode":"template","canCopyKnowledge":true,"hideBranding":true,"theme":"light","autoEndChats":true,"meta":{"title":"Sales Pipeline","description":"Tracks deals from lead to close.","image":{"ownerID":"abc123DEF456","ownerType":"example","id":"abc123DEF456","namespace":"example","extension":"example","s3KeyOriginal":"example","userID":1,"spaceID":"abc123DEF456","documentID":"abc123DEF456","nodeID":"abc123DEF456","size":1,"mimetype":"image/png","metadata":{},"type":"example","name":"Sales Pipeline","description":"Tracks deals from lead to close."}},"color":"#4F46E5","launcherIcon":{"type":"emoji","value":"example"}}}}
 ```
 
 **Errors:** `4XX` returns `{"ok":false,"message":"…","code":"…","statusMessage":"…"}`. Optional: `featureId`.

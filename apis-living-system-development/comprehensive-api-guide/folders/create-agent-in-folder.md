@@ -29,8 +29,28 @@ Use this endpoint to create an agent in a folder (a subspace) from your own data
 | `name` | body | string | Yes | — |
 | `data` | body | object | Yes | Matches one of 2 shapes. |
 | `data.type` | body | string | Yes | Shape 1: `data`. Shape 2: `template`. |
-| `data.data` | body | object | Depends | Only in shape 1, where it is required. The object requires `commands`. Optional: `description`, `tone`, `avatar`, `knowledgeEnabled`, `language`, `inputPlaceholder`. |
-| `data.template` | body | object | Depends | Only in shape 2, where it is required. The object requires `type`. Optional: `avatar`. |
+| `data.data` | body | object | Depends | Only in shape 1, where it is required. |
+| `data.data.commands` | body | array of object | If `data.data` is sent | — |
+| `data.data.commands[].name` | body | string | If `data.data.commands` is sent | Human-readable name of the command in title case. This should probably be a verb. At least 1 character. |
+| `data.data.commands[].description` | body | string or null | No | Short summary for discovery (e.g. progressive disclosure / skill listing). The full instruction stays in `prompt`. |
+| `data.data.commands[].prompt` | body | string | If `data.data.commands` is sent | Tell the agent what this command will do. It should be positioned as a direct instruction to the agent. At least 30 words. At least 1 character. |
+| `data.data.commands[].id` | body | string | If `data.data.commands` is sent | ID based on the name in snake case. At least 1 character. |
+| `data.data.commands[].mode` | body | string | No | One of `default`, `plan-and-execute-v1`, `plan-and-execute-v2`. Default `default`. |
+| `data.data.description` | body | string | No | Role and purpose of agent, positioned as a direct instruction to the agent. Example: "You are a doctor that helps save lives.". At least 100 words. |
+| `data.data.tone` | body | string | No | One of `authoritative`, `clinical`, `cold`, `confident`, `cynical`, `emotional`, `empathetic`, `formal`, `friendly`, `humourous`, `informal`, `ironic`, `optimistic`, `pessimistic`, `playful`, `sarcastic`, `serious`, `sympathetic`, `tentative`, `warm`, `creative`, `inspiring`, `casual`. |
+| `data.data.avatar` | body | object | No | — |
+| `data.data.avatar.type` | body | string | If `data.data.avatar` is sent | Value: `emoji`. |
+| `data.data.avatar.data` | body | object | If `data.data.avatar` is sent | — |
+| `data.data.avatar.data.value` | body | string | If `data.data.avatar.data` is sent | Pick the most suitable emoji for this agent. |
+| `data.data.knowledgeEnabled` | body | boolean | No | — |
+| `data.data.language` | body | string | No | The language of the agent, e.g. en-US, zh-Hans. |
+| `data.data.inputPlaceholder` | body | string or null | No | — |
+| `data.template` | body | object | Depends | Only in shape 2, where it is required. |
+| `data.template.type` | body | string | If `data.template` is sent | One of 104 values, for example `Tasker`, `Researcher`, `Marketer`, `EmailWriter`, `Sales`, `CustomerSupport`, `ProjectManager`, `ContentCreator`. The OpenAPI file lists all values. |
+| `data.template.avatar` | body | object | No | — |
+| `data.template.avatar.type` | body | string | If `data.template.avatar` is sent | Value: `emoji`. |
+| `data.template.avatar.data` | body | object | If `data.template.avatar` is sent | — |
+| `data.template.avatar.data.value` | body | string | If `data.template.avatar.data` is sent | Pick the most suitable emoji for this agent. |
 
 ```bash
 curl -X POST "https://www.taskade.com/api/v1/folders/$FOLDER_ID/agents" \
@@ -39,10 +59,10 @@ curl -X POST "https://www.taskade.com/api/v1/folders/$FOLDER_ID/agents" \
   -d '{"name":"Sales Assistant","data":{"type":"template","template":{"type":"Tasker"}}}'
 ```
 
-**Response `200`** (Default response) has the fields `ok`, `item`. Example from the OpenAPI file, shortened:
+**Response `200`** (Default response) has the fields `ok`, `item`. Example from the OpenAPI file:
 
 ```json
-{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","space_id":"abc123DEF456","data":{"commands":[{"name":"Sales Pipeline","description":"Tracks deals from lead to close.","prompt":"Summarize the latest updates in this project.","id":"abc123DEF456","mode":"default"}],"description":"Tracks…
+{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","space_id":"abc123DEF456","data":{"commands":[{"name":"Sales Pipeline","description":"Tracks deals from lead to close.","prompt":"Summarize the latest updates in this project.","id":"abc123DEF456","mode":"default"}],"description":"Tracks deals from lead to close.","tone":"authoritative","avatar":{"type":"emoji","data":{"value":"example"}},"knowledgeEnabled":true,"language":"en","inputPlaceholder":"example"}}}
 ```
 
 **Errors:** `4XX` returns `{"ok":false,"message":"…","code":"…","statusMessage":"…"}`. Optional: `featureId`.

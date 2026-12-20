@@ -35,10 +35,10 @@ curl -X POST "https://www.taskade.com/api/v1/folders/$FOLDER_ID/agent-generate" 
   -d '{"text":"An agent that answers questions about our product"}'
 ```
 
-**Response `200`** (Default response) has the fields `ok`, `item`. Example from the OpenAPI file, shortened:
+**Response `200`** (Default response) has the fields `ok`, `item`. Example from the OpenAPI file:
 
 ```json
-{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","space_id":"abc123DEF456","data":{"commands":[{"name":"Sales Pipeline","description":"Tracks deals from lead to close.","prompt":"Summarize the latest updates in this project.","id":"abc123DEF456","mode":"default"}],"description":"Tracks…
+{"ok":true,"item":{"id":"abc123DEF456","name":"Sales Pipeline","space_id":"abc123DEF456","data":{"commands":[{"name":"Sales Pipeline","description":"Tracks deals from lead to close.","prompt":"Summarize the latest updates in this project.","id":"abc123DEF456","mode":"default"}],"description":"Tracks deals from lead to close.","tone":"authoritative","avatar":{"type":"emoji","data":{"value":"example"}},"knowledgeEnabled":true,"language":"en","inputPlaceholder":"example"}}}
 ```
 
 **Errors:** `4XX` returns `{"ok":false,"message":"…","code":"…","statusMessage":"…"}`. Optional: `featureId`.

@@ -17,8 +17,13 @@
 // with one section per block. Such a README gets one compact table instead
 // (Operation | Method | Path | Page), below its last "## " heading before the first block.
 //
-// A $ref that does not resolve is skipped with a warning. Rerun the script after a change
-// to the OpenAPI file or to a {% openapi %} block, and commit the result.
+// The table has one row for each request field, at every level of the request body, down to
+// MAX_DEPTH levels. A field that repeats a schema of one of its parents is not opened again.
+//
+// A $ref that does not resolve is skipped with a warning, and its row has the type "unknown".
+// A page that has a generated section and no {% openapi %} block loses the section.
+// Rerun the script after a change to the OpenAPI file or to a {% openapi %} block, and commit
+// the result.
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,7 +33,7 @@ const SPEC_FILE = '.gitbook/assets/api-0.1.0.json';
 const PAGE_DIR = 'apis-living-system-development/comprehensive-api-guide';
 const EXTRA_PAGES = ['apis-living-system-development/bundles.md'];
 const MAX_README_LINES = 400;
-const MAX_EXAMPLE_CHARS = 300;
+const MAX_DEPTH = 6;
 const MAX_ENUM_LISTED = 25;
 const SUMMARY = 'Plain-text request and response';
 const START = '<!-- endpoint-reference:start -->';
@@ -105,7 +110,7 @@ function isObject(s) {
 
 function typeOf(schema, ctx) {
   const s = norm(schema, ctx);
-  if (!s) return 'object';
+  if (!s) return 'unknown';
   const variants = variantsOf(s, ctx);
   let label;
   if (variants) {
@@ -113,9 +118,8 @@ function typeOf(schema, ctx) {
   } else if (isNullOnly(s)) {
     return 'null';
   } else if (s.type === 'array') {
-    const items = norm(s.items, ctx);
-    const itemType = items ? typeOf(items, ctx) : 'object';
-    label = `array of ${itemType.includes(' or ') ? `(${itemType})` : itemType}`;
+    const itemType = s.items ? typeOf(s.items, ctx) : '';
+    label = !itemType ? 'array' : `array of ${itemType.includes(' or ') ? `(${itemType})` : itemType}`;
   } else {
     const base = s.type ?? (s.properties ? 'object' : Array.isArray(s.enum) ? typeof s.enum[0] : 'any');
     label = s.format ? `${base} (${s.format})` : base;
@@ -168,7 +172,7 @@ function limits(s) {
   if (s.minimum !== undefined) out.push(`Minimum ${s.minimum}.`);
   if (s.maximum !== undefined) out.push(`Maximum ${s.maximum}.`);
   if (s.default !== undefined) out.push(`Default ${code(s.default)}.`);
-  if (s.pattern && !s.pattern.includes('|')) out.push(`Pattern ${code(s.pattern)}.`);
+  if (s.pattern) out.push(s.pattern.includes('|') ? 'Must match the pattern in the OpenAPI file.' : `Pattern ${code(s.pattern)}.`);
   return out.filter(Boolean);
 }
 
@@ -193,7 +197,7 @@ function notes(schema, ctx, description, nested) {
   const parts = [];
   const desc = description ?? s?.description;
   if (desc) parts.push(desc.trim().replace(/([^.!?])$/, '$1.'));
-  if (!s) return parts.join(' ');
+  if (!s) return [...parts, 'The OpenAPI file gives no schema for this field.'].join(' ');
   const variants = variantsOf(s, ctx);
   if (variants) {
     const enums = variants.flatMap((v) => v.enum ?? []);
@@ -205,6 +209,7 @@ function notes(schema, ctx, description, nested) {
   parts.push(...limits(s));
   if (s.type === 'array') {
     const items = norm(s.items, ctx);
+    if (s.items && !items) parts.push('The OpenAPI file gives no schema for the items.');
     if (items && !isObject(items) && !variantsOf(items, ctx)) {
       if (items.enum) parts.push(`Each item: ${enumText(items.enum).replace(/^One of/, 'one of')}`);
       parts.push(...limits(items).map((l) => `Each item: ${l.charAt(0).toLowerCase()}${l.slice(1)}`));
@@ -217,43 +222,52 @@ function notes(schema, ctx, description, nested) {
   return parts.filter(Boolean).join(' ');
 }
 
+// A required child of a field that is not always sent is required only with that field.
 function childRequired(parentField, parentReq, isReq) {
   if (!isReq) return 'No';
-  if (parentReq === 'Yes') return 'Yes';
-  if (parentReq === 'Depends') return 'Depends';
-  return `If ${code(parentField)} is sent`;
+  return parentReq === 'Yes' ? 'Yes' : `If ${code(parentField)} is sent`;
 }
 
-// One row per field; objects and arrays of objects open one level.
-function bodyRows(field, schema, req, ctx, level, rows) {
+// The $ref names that a field opens: its own, and the one of its array items.
+function refsOf(schema, ctx) {
+  const out = [];
+  if (schema?.$ref) out.push(schema.$ref);
   const s = norm(schema, ctx);
-  const nested = level >= 1;
-  const row = { field: code(field), in: 'body', type: typeOf(schema, ctx), req, notes: notes(schema, ctx, undefined, nested) };
+  if (s?.type === 'array' && s.items?.$ref) out.push(s.items.$ref);
+  return out;
+}
+
+// One row per field. An object, an array of objects and an anyOf/oneOf of objects open into
+// one row per child field, down to MAX_DEPTH levels. trail holds the $ref names of the parents:
+// a field that names one of them is not opened again, and its row lists the keys instead.
+function bodyRows(field, schema, req, ctx, level, rows, trail = []) {
+  const refs = refsOf(schema, ctx);
+  const open = level < MAX_DEPTH && !refs.some((r) => trail.includes(r));
+  const row = { field: code(field), in: 'body', type: typeOf(schema, ctx), req, notes: notes(schema, ctx, undefined, !open) };
   rows.push(row);
-  if (!s || nested) return;
-  const variants = variantsOf(s, ctx);
-  if (isObject(s) && s.properties) {
-    for (const [name, child] of Object.entries(s.properties)) {
-      bodyRows(`${field}.${name}`, child, childRequired(field, req, s.required?.includes(name)), ctx, level + 1, rows);
+  if (open) childRows(row, field, schema, req, ctx, level, rows, [...trail, ...refs]);
+}
+
+function childRows(row, field, schema, req, ctx, level, rows, trail) {
+  const s = norm(schema, ctx);
+  if (!s) return;
+  const isArray = s.type === 'array';
+  let target = isArray ? norm(s.items, ctx) : s;
+  if (!target) return;
+  const prefix = isArray ? `${field}[]` : field;
+  const shapes = variantsOf(target, ctx)?.filter((v) => !isNullOnly(v));
+  if (shapes?.length === 1) target = shapes[0];
+  if (isObject(target) && target.properties) {
+    for (const [name, child] of Object.entries(target.properties)) {
+      bodyRows(`${prefix}.${name}`, child, childRequired(field, req, target.required?.includes(name)), ctx, level + 1, rows, trail);
     }
-  } else if (s.type === 'array') {
-    const items = norm(s.items, ctx);
-    if (!items) return;
-    const itemVariants = variantsOf(items, ctx);
-    if (isObject(items) && items.properties) {
-      for (const [name, child] of Object.entries(items.properties)) {
-        bodyRows(`${field}[].${name}`, child, childRequired(field, req, items.required?.includes(name)), ctx, level + 1, rows);
-      }
-    } else if (itemVariants && itemVariants.every(isObject)) {
-      shapeRows(row, `${field}[]`, itemVariants, req, ctx, rows);
-    }
-  } else if (variants && variants.length > 1 && variants.every(isObject)) {
-    shapeRows(row, field, variants, req, ctx, rows);
+  } else if (shapes?.length > 1 && shapes.every(isObject)) {
+    shapeRows(row, prefix, shapes, req, ctx, level, rows, trail);
   }
 }
 
 // Fields of an anyOf/oneOf of objects: one row per field, with the shape that needs it.
-function shapeRows(parentRow, prefix, variants, parentReq, ctx, rows) {
+function shapeRows(parentRow, prefix, variants, parentReq, ctx, level, rows, trail) {
   const who = prefix.endsWith('[]') ? 'Each item matches' : 'Matches';
   parentRow.notes = [parentRow.notes, `${who} one of ${variants.length} shapes.`].filter(Boolean).join(' ');
   const names = [...new Set(variants.flatMap((v) => Object.keys(v.properties ?? {})))];
@@ -271,10 +285,15 @@ function shapeRows(parentRow, prefix, variants, parentReq, ctx, rows) {
       if (partial) extra.push(`Only in shape ${label(inShapes)}.`);
       if (req === 'Depends') extra.push(`Required in shape ${label(reqShapes)}.`);
     }
+    const first = variants[inShapes[0]].properties[name];
     const schemas = inShapes.map((i) => norm(variants[i].properties[name], ctx) ?? {});
     const type = [...new Set(inShapes.map((i) => typeOf(variants[i].properties[name], ctx)))].join(' or ');
     const enums = schemas.map((sch) => (Array.isArray(sch.enum) ? sch.enum.filter((v) => v !== null && v !== 'null') : null));
     const differs = enums.some((e) => e) && new Set(enums.map((e) => JSON.stringify(e))).size > 1;
+    // The child fields get their own rows when the field has the same schema in each shape.
+    const same = new Set(inShapes.map((i) => JSON.stringify(variants[i].properties[name]))).size === 1;
+    const refs = refsOf(first, ctx);
+    const open = same && level + 1 < MAX_DEPTH && !refs.some((r) => trail.includes(r));
     let text;
     if (differs) {
       const desc = schemas.find((sch) => sch.description)?.description;
@@ -284,9 +303,11 @@ function shapeRows(parentRow, prefix, variants, parentReq, ctx, rows) {
       const lims = schemas.flatMap((sch) => limits(sch));
       text = [desc, perShape, ...new Set(lims)].filter(Boolean).join(' ');
     } else {
-      text = notes(variants[inShapes[0]].properties[name], ctx, undefined, true);
+      text = notes(first, ctx, undefined, !open);
     }
-    rows.push({ field: code(`${prefix}.${name}`), in: 'body', type, req, notes: [...extra, text].filter(Boolean).join(' ') });
+    const row = { field: code(`${prefix}.${name}`), in: 'body', type, req, notes: [...extra, text].filter(Boolean).join(' ') };
+    rows.push(row);
+    if (open) childRows(row, `${prefix}.${name}`, first, req, ctx, level + 1, rows, [...trail, ...refs]);
   }
 }
 
@@ -480,11 +501,8 @@ function section(path, method, op) {
       example = sample(schema, '', ctx, { usesEnv: false, pathVars: new Set() });
       source = 'Sample built from the schema';
     }
-    let json = JSON.stringify(example);
-    if (json.length > MAX_EXAMPLE_CHARS) {
-      json = `${json.slice(0, MAX_EXAMPLE_CHARS)}…`;
-      source += ', shortened';
-    }
+    // The complete example, so that the block is valid JSON.
+    const json = JSON.stringify(example);
     const fields = schema?.properties ? Object.keys(schema.properties) : [];
     const what = ok.description ? ` (${ok.description.replace(/\.$/, '')})` : '';
     const has = fields.length ? ` has the field${fields.length > 1 ? 's' : ''} ${fields.map(code).join(', ')}.` : '.';
@@ -636,14 +654,17 @@ let sectionPages = 0;
 const indexPages = [];
 for (const [file, text] of sources) {
   const blocks = blocksOf(text);
-  if (!blocks.length) continue;
   blockCount += blocks.length;
-  let next = withSections(file, text);
-  if (file.endsWith('README.md') && blocks.length > 1 && next.split('\n').length > MAX_README_LINES) {
-    next = withIndex(file, text, pages);
-    indexPages.push(file);
-  } else {
-    sectionPages += 1;
+  // A page with no block keeps no generated part: next is the hand-written text.
+  let next = text;
+  if (blocks.length) {
+    next = withSections(file, text);
+    if (file.endsWith('README.md') && blocks.length > 1 && next.split('\n').length > MAX_README_LINES) {
+      next = withIndex(file, text, pages);
+      indexPages.push(file);
+    } else {
+      sectionPages += 1;
+    }
   }
   const current = readFileSync(join(ROOT, file), 'utf8');
   if (next === current) continue;
