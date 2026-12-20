@@ -9,8 +9,9 @@
 //   summary  each page in SUMMARY.md exists.
 //   link     each relative link, image source, frontmatter cover, {% content-ref %} and
 //            {% openapi %} source resolves to a file. A link to a folder needs a README.md in it.
-//   anchor   each #anchor on a relative link matches a heading of the target page. The heading
-//            ids follow the GitBook slug rules in slugify().
+//   anchor   each #anchor on a relative link matches a heading of the target page. A page in
+//            SUMMARY.md gets the GitBook heading ids of slugify(). GitHub renders every other
+//            Markdown file, so it gets the GitHub heading ids of githubSlug().
 //   block    the GitBook block tags in BLOCKS open and close in order.
 //
 // Fenced code, inline code and HTML comments hold examples and notes, not links. They are not
@@ -50,6 +51,14 @@ export function slugify(text) {
   return /^\d/.test(s) ? `id-${s}` : s;
 }
 
+// GitHub heading ids, for a Markdown file that is not a page of the site:
+//   "Enforcement & Scope" -> enforcement--scope   (GitHub drops each other character)
+//   "1. Correction"       -> 1-correction
+// The first H1 has an id too. The second heading with the same id gets -1.
+export function githubSlug(text) {
+  return text.trim().toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Pc} -]/gu, '').replace(/ /g, '-');
+}
+
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
 
 // The text that GitBook shows for the Markdown source of a heading.
@@ -80,12 +89,16 @@ function opensFence(line) {
   return marker && !(marker[1][0] === '`' && marker[2].includes('`')) ? marker[1] : null;
 }
 
+// A heading, a table row, a GitBook tag, a thematic break and a setext underline are one line
+// each: no paragraph continues from them or into them.
+const ONE_LINE = /^\s*(#{1,6}[ \t]|\||\{%|([-*_])[ \t]*(?:\2[ \t]*){2,}$|=+[ \t]*$)/;
+
 // True if the line can continue the paragraph of the line before it. A blank line, a fence,
-// a heading, a list item, a table row and a GitBook tag each start a new block, and an
-// inline code span does not cross a block boundary.
+// a list item and each one-line block start a new block, and an inline code span does not
+// cross a block boundary.
 function continuesParagraph(line) {
-  if (!line.trim() || opensFence(line)) return false;
-  return !/^\s*(#{1,6}[ \t]|[-*+][ \t]|\d+[.)][ \t]|\||\{%)/.test(line);
+  if (!line.trim() || opensFence(line) || ONE_LINE.test(line)) return false;
+  return !/^\s*([-*+][ \t]|\d+[.)][ \t])/.test(line);
 }
 
 // The index of the first run of exactly n backticks in the line at or after from, or -1.
@@ -117,6 +130,7 @@ export function parsePage(text) {
   // True if a run of n backticks closes the span in this paragraph, at or after lines[k][from].
   const closes = (k, from, n) => {
     if (backtickRun(lines[k], from, n) !== -1) return true;
+    if (ONE_LINE.test(lines[k])) return false;
     for (let j = k + 1; j < lines.length && continuesParagraph(lines[j]); j += 1) {
       if (backtickRun(lines[j], 0, n) !== -1) return true;
     }
@@ -212,22 +226,30 @@ function readDestination(line, i) {
   return j === i ? null : line.slice(i, j);
 }
 
-// The link destinations on one line: inline links and images, reference definitions, and the
-// src, href and url attributes of HTML tags and GitBook blocks.
-export function linkDestinations(line) {
+// Removes the backslash of a Markdown escape: "image\_\(1\).png" is the file "image_(1).png".
+const unescape = (dest) => dest.replace(/\\([\x21-\x2f\x3a-\x40\x5b-\x60\x7b-\x7e])/g, '$1');
+
+// The link destinations that start on one line: inline links and images, reference definitions,
+// and the src, href and url attributes of HTML tags and GitBook blocks. The destination of a
+// link or a definition can be at the start of the next line.
+export function linkDestinations(line, next = '') {
   const out = [];
+  const indent = next.length - next.trimStart().length;
   for (const m of line.matchAll(/\]\(\s*/g)) {
-    const dest = readDestination(line, m.index + m[0].length);
-    if (dest !== null) out.push(dest);
+    const at = m.index + m[0].length;
+    const dest = at < line.length ? readDestination(line, at) : readDestination(next, indent);
+    if (dest !== null) out.push(unescape(dest));
   }
-  const def = line.match(/^\s{0,3}\[[^\]]+\]:\s*(<[^>]*>|\S+)/);
-  if (def) out.push(def[1].replace(/^<|>$/g, ''));
+  const def = line.match(/^\s{0,3}\[[^\]]+\]:\s*(<[^>]*>|\S+)?/);
+  const target = def && (def[1] ?? next.slice(indent).match(/^(<[^>]*>|\S+)/)?.[1]);
+  if (target) out.push(unescape(target.replace(/^<|>$/g, '')));
   for (const m of line.matchAll(/\b(?:src|href|url)\s*=\s*(?:"([^"]*)"|'([^']*)')/gi)) out.push(m[1] ?? m[2]);
   return out;
 }
 
-// The ids of the headings and tabs of a parsed page, in page order.
-export function pageIds({ raw, prose }) {
+// The ids of the headings and tabs of a parsed page, in page order. With github, the ids are
+// the ones that GitHub gives: the first H1 has an id, and a tab has none.
+export function pageIds({ raw, prose }, github = false) {
   const ids = [];
   const seen = new Map();
   let first = true;
@@ -235,15 +257,15 @@ export function pageIds({ raw, prose }) {
     let text = null;
     const heading = line.match(/^ {0,3}(#{1,6})[ \t]+(.*?)(?:[ \t]+#+)?[ \t]*$/);
     if (heading) {
-      const title = first && heading[1] === '#';
+      const title = !github && first && heading[1] === '#';
       first = false;
       if (title) return;
       text = headingText(heading[2]);
-    } else {
+    } else if (!github) {
       const tab = prose[i].match(/\{%-?\s*tab\s+title="([^"]*)"/);
       if (tab) text = tab[1];
     }
-    let id = text === null ? '' : slugify(text);
+    let id = text === null ? '' : github ? githubSlug(text) : slugify(text);
     if (!id) return;
     const n = seen.get(id) ?? 0;
     seen.set(id, n + 1);
@@ -277,9 +299,22 @@ export function checkRepo(files, read, ignored = () => false) {
     if (!parsed.has(page)) parsed.set(page, parsePage(read(page)));
     return parsed.get(page);
   };
+  // The pages of the site: SUMMARY.md lists them, and .gitbook/ holds the parts they include.
+  // GitHub renders every other Markdown file. With no SUMMARY.md, each file is a page.
+  const site = new Set();
+  if (files.has('SUMMARY.md')) {
+    parse('SUMMARY.md').prose.forEach((line, i, all) => {
+      for (const dest of linkDestinations(line, all[i + 1] ?? '')) {
+        if (EXTERNAL.test(dest)) continue;
+        const path = posix.normalize(decode(dest.replace(/[?#].*$/, ''))).replace(/\/+$/, '');
+        site.add(dirs.has(path) ? `${path}/README.md` : path);
+      }
+    });
+  }
+  const onSite = (page) => !files.has('SUMMARY.md') || site.has(page) || page.startsWith('.gitbook/');
   const anchorCache = new Map();
   const anchors = (page) => {
-    if (!anchorCache.has(page)) anchorCache.set(page, new Set(pageIds(parse(page))));
+    if (!anchorCache.has(page)) anchorCache.set(page, new Set(pageIds(parse(page), !onSite(page))));
     return anchorCache.get(page);
   };
 
@@ -336,7 +371,7 @@ export function checkRepo(files, read, ignored = () => false) {
     if (cover) checkLink(page, cover.line, cover.dest, 'link');
     const stack = [];
     prose.forEach((line, i) => {
-      for (const dest of linkDestinations(line)) checkLink(page, i + 1, dest, rule);
+      for (const dest of linkDestinations(line, prose[i + 1] ?? '')) checkLink(page, i + 1, dest, rule);
       for (const m of line.matchAll(BLOCK_TAG)) {
         const [, end, name] = m;
         counts.blocks += 1;
@@ -415,6 +450,9 @@ function selfTest() {
     'empty/.keep': '',
     '.gitbook/assets/cover.png': '',
     '.gitbook/assets/shot one.png': '',
+    '.gitbook/assets/shot_(2).png': '',
+    // Not in SUMMARY.md, so GitHub renders it.
+    'CONDUCT.md': '# Code of Conduct\n## Scope & Rules\n### 1. Correction',
     'good.md': [
       '[home](README.md) [up](./guide/README.md) [folder](guide/) [folder](guide)',
       '[space](guide/page%20one.md) [space](<guide/page one.md>) [title](README.md "Home")',
@@ -435,6 +473,15 @@ function selfTest() {
       '[hidden](missing.md)',
       '## Hidden',
       '-->',
+      'The destination can start on the next line: [guide](',
+      'guide/README.md) ![shot](',
+      '  .gitbook/assets/shot%20one.png "Shot")',
+      '![escaped](.gitbook/assets/shot\\_\\(2\\).png) [ref][r]',
+      '[r]:',
+      '  guide/README.md',
+      '[o](CONDUCT.md#code-of-conduct) [p](CONDUCT.md#scope--rules) [q](CONDUCT.md#1-correction)',
+      '- A list item with code on two lines: `[x](missing.md)',
+      '  [y](missing.md)` end.',
       '```md',
       '[fenced](missing.md)',
       '{% hint style="info" %}',
@@ -470,13 +517,20 @@ function selfTest() {
     'bad-stray.md': 'Text\n{% endhint %}',
     'bad-order.md': '{% stepper %}\n{% step %}\nText\n{% endstepper %}\n{% endstep %}',
     'bad-parent.md': '{% tab title="One" %}\nText\n{% endtab %}',
-    // The last line of each page below must fail. A parser that reads the fence marker in the
-    // comment, the comment marker in the code span, or the heading in the comment lets it pass.
+    // One line of each page below must fail: see expected.
     'bad-comment-fence.md': '<!--\n```\n-->\n[gone](gone.md)',
     'bad-code-comment.md': 'Write `<!--` to open a comment.\n[gone](gone.md)',
     'bad-code-comment-block.md': 'Write `<!--` to open a comment.\n{% hint style="info" %}',
     'bad-hidden-heading.md': '# Title\n<!--\n## Hidden\n-->\n[anchor](#hidden)',
     'bad-list-code.md': '- A stray ` backtick\n- [gone](gone.md) and one more ` backtick',
+    'bad-heading-code.md': '## A stray ` backtick\n[gone](gone.md) and one more ` backtick',
+    'bad-break-code.md': 'A stray ` backtick\n***\n[gone](gone.md) and one more ` backtick',
+    'bad-table-code.md': '| A stray ` backtick |\n[gone](gone.md) and one more ` backtick',
+    'bad-multiline.md': 'Text [gone](\ngone.md) and ![gone](\n  .gitbook/assets/none.png)',
+    'bad-multiline-def.md': '[gone][g]\n\n[g]:\n  gone.md',
+    'bad-escaped.md': '![gone](.gitbook/assets/none\\(1\\).png)',
+    'bad-github-anchor.md': '[a](CONDUCT.md#scope-and-rules)',
+    'bad-site-title.md': '[a](guide/README.md#guide)',
   };
   const { problems } = checkRepo(new Set(Object.keys(files)), (p) => files[p]);
   let ok = true;
@@ -506,17 +560,27 @@ function selfTest() {
       ok = false;
     }
   }
-  const lastLine = {
-    'bad-comment-fence.md': 'link',
-    'bad-code-comment.md': 'link',
-    'bad-code-comment-block.md': 'block',
-    'bad-hidden-heading.md': 'anchor',
-    'bad-list-code.md': 'link',
-  };
-  for (const [page, rule] of Object.entries(lastLine)) {
-    const line = files[page].split('\n').length;
-    if (!problems.some((p) => p.page === page && p.line === line && p.rule === rule)) {
-      console.error(`self-test: no ${rule} problem on the last line of: ${JSON.stringify(files[page])}`);
+  // [page, line, rule, number of problems on that line]
+  const expected = [
+    ['bad-comment-fence.md', 4, 'link', 1],
+    ['bad-code-comment.md', 2, 'link', 1],
+    ['bad-code-comment-block.md', 2, 'block', 1],
+    ['bad-hidden-heading.md', 5, 'anchor', 1],
+    ['bad-list-code.md', 2, 'link', 1],
+    ['bad-heading-code.md', 2, 'link', 1],
+    ['bad-break-code.md', 3, 'link', 1],
+    ['bad-table-code.md', 2, 'link', 1],
+    ['bad-multiline.md', 1, 'link', 1],
+    ['bad-multiline.md', 2, 'link', 1],
+    ['bad-multiline-def.md', 3, 'link', 1],
+    ['bad-escaped.md', 1, 'link', 1],
+    ['bad-github-anchor.md', 1, 'anchor', 1],
+    ['bad-site-title.md', 1, 'anchor', 1],
+  ];
+  for (const [page, line, rule, count] of expected) {
+    const found = problems.filter((p) => p.page === page && p.line === line && p.rule === rule).length;
+    if (found !== count) {
+      console.error(`self-test: ${found} ${rule} problems on line ${line}, not ${count}: ${JSON.stringify(files[page])}`);
       ok = false;
     }
   }
