@@ -12,6 +12,9 @@ Developers can build on the REST API v1, the action-based Public API v2, webhook
 - [API catalog (RFC 9727)](https://www.taskade.com/.well-known/api-catalog): The machine-readable list of Taskade APIs.
 - [Developer docs index](https://www.taskade.com/docs/llms.txt): taskade.com/docs pages, each with a Markdown copy at the same URL plus `.md`.
 - Docs MCP server: https://docs.taskade.com/~gitbook/mcp (public, no sign-in). Three tools: `searchDocumentation` and `getPage` search and read this documentation site, and `sendFeedback` reports a docs problem. It is separate from the hosted Taskade MCP server, which works in your workspace.
+- [REST API v1 live reference](https://www.taskade.com/api/documentation/v1): Interactive reference from the running API. OpenAPI JSON: https://www.taskade.com/api/documentation/v1/json.
+- [Action API v2 live reference](https://www.taskade.com/api/documentation/v2): Interactive reference from the running API. OpenAPI JSON: https://www.taskade.com/api/documentation/v2/json.
+- [AI models](https://www.taskade.com/models): Every AI model in Taskade, which ones you can pick now, and which ones run on your own key.
 
 ## Quick Start
 

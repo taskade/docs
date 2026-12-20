@@ -158,6 +158,15 @@ Some `PAYMENT_REQUIRED` errors also have a `featureId` field. It names the plan 
 | `"code": "NOT_FOUND"` | The ID is wrong, or your account cannot see the item | Make sure that the ID is correct and that you have access to the workspace. |
 | `"code": "TOO_MANY_REQUESTS"` | You sent too many requests | Wait for the number of seconds in the `Retry-After` header, then send the request again. |
 
+## Sources
+
+| Source | What it is |
+| --- | --- |
+| [REST API v1 live reference](https://www.taskade.com/api/documentation/v1) | The interactive reference from the running API. OpenAPI JSON: [`/v1/json`](https://www.taskade.com/api/documentation/v1/json) |
+| [Action API v2 live reference](https://www.taskade.com/api/documentation/v2) | The interactive reference from the running API. OpenAPI JSON: [`/v2/json`](https://www.taskade.com/api/documentation/v2/json) |
+| [Hosted MCP server](https://www.taskade.com/mcp) | The page of the hosted server. Add `https://www.taskade.com/mcp` to your MCP client and sign in |
+| [Agent skill](https://www.taskade.com/SKILL.md) | The skill file for an AI agent. It tells the agent how to connect to Taskade and which tools fit each job |
+
 ## Developer resources
 
 | Resource | Description |

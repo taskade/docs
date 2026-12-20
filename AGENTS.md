@@ -12,11 +12,15 @@ This repository is the source of [docs.taskade.com](https://docs.taskade.com). G
 * `.gitbook.yaml` holds the redirects for renamed pages.
 * Images live in `.gitbook/assets/`.
 
-## If you want to use Taskade, not edit these docs
+## Use Taskade from an agent
 
-Read [`https://www.taskade.com/SKILL.md`](https://www.taskade.com/SKILL.md), then connect to the hosted MCP server at `https://www.taskade.com/mcp`. The full guide is [getting-started/ai-agents.md](getting-started/ai-agents.md).
+To use Taskade and not edit these docs, start here. The full guide is [getting-started/ai-agents.md](getting-started/ai-agents.md).
 
-To search these docs from an MCP client, add `https://docs.taskade.com/~gitbook/mcp` (public, no sign-in). Every page also has a Markdown copy: add `.md` to its URL.
+* Skill: read [`https://www.taskade.com/SKILL.md`](https://www.taskade.com/SKILL.md). Install the skills with `npx skills add taskade/skills` ([github.com/taskade/skills](https://github.com/taskade/skills)).
+* Hosted MCP server: connect to [`https://www.taskade.com/mcp`](https://www.taskade.com/mcp). The server package is at [github.com/taskade/mcp](https://github.com/taskade/mcp).
+* API references: [REST API v1](https://www.taskade.com/api/documentation/v1) and [Action API v2](https://www.taskade.com/api/documentation/v2). Add `/json` to each URL for the OpenAPI JSON.
+* These docs: search them over MCP at `https://docs.taskade.com/~gitbook/mcp` (public, no sign-in). Add `.md` to a page URL for Markdown. The index is [docs.taskade.com/llms.txt](https://docs.taskade.com/llms.txt).
+* More: [taskade.com/llms.txt](https://www.taskade.com/llms.txt), [taskade.com/models](https://www.taskade.com/models) for AI models, and [taskade.com/changelog](https://www.taskade.com/changelog) for releases.
 
 ## Rules for a change
 
