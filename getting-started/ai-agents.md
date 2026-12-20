@@ -1,13 +1,13 @@
 ---
 description: >-
-  Connect Claude, Codex, Cursor, ChatGPT or any MCP client to Taskade in two minutes with one URL and one sign-in, then give your agent the Taskade skill.
+  Connect Claude, Codex, Grok Build, ChatGPT or any MCP client to Taskade in two minutes with one URL and one sign-in, then give your agent the Taskade skill.
 ---
 
 # Connect an AI Agent
 
 Connect your AI tool once, and it can work in your Taskade workspace for you: read and update projects, ask your Taskade agents, run automations, and ask Taskade EVE to build or change an app. MCP (Model Context Protocol) is the open standard that connects an AI tool to these Taskade tools.
 
-Taskade turns one prompt into a running app. Your own AI agent (Claude, Codex, Cursor, ChatGPT, VS Code, or any MCP client) can work in that app and its workspace through the hosted Taskade MCP server.
+Taskade turns one prompt into a running app. Your own AI agent can work in that app and its workspace through the hosted Taskade MCP server. Claude, Codex, Grok Build (formerly Cursor), ChatGPT, VS Code and any other MCP client can connect.
 
 {% hint style="info" %}
 **TL;DR:** Add `https://www.taskade.com/mcp` to your AI client and sign in with Taskade. Then give the agent [`taskade.com/SKILL.md`](https://www.taskade.com/SKILL.md). It works on every plan, Free included, with a daily limit on tool calls.
@@ -16,9 +16,9 @@ Taskade turns one prompt into a running app. Your own AI agent (Claude, Codex, C
 ```text
 ┌──────────────────────────┐      ┌───────────────────────────┐
 │  Your AI agent           │      │  Taskade workspace        │
-│  Claude · Codex · Cursor │─MCP─▶│  Projects   (memory)      │
-│  ChatGPT · VS Code       │      │  Agents     (intelligence)│
-│                          │      │  Automations (execution)  │
+│  Claude · Codex          │─MCP─▶│  Projects   (memory)      │
+│  Grok Build · ChatGPT    │      │  Agents     (intelligence)│
+│  VS Code                 │      │  Automations (execution)  │
 │  reads SKILL.md first    │      │  Taskade Genesis app      │
 └──────────────────────────┘      └───────────────────────────┘
 ```
@@ -32,7 +32,7 @@ Pick your client. Every client uses the same server: `https://www.taskade.com/mc
 | **Claude Code** | Run the Claude Code command below this table, then run `/mcp` and sign in. |
 | **Claude Code plugin** | Run `claude plugin marketplace add taskade/mcp`, then `claude plugin install taskade@taskade`. You get the Taskade skill plus one skill for each job. |
 | **Claude (desktop and web)** | **Settings → Connectors → Add custom connector**. Name it `Taskade` and paste the URL. |
-| **Grok Build (formerly Cursor), VS Code** | In Taskade, open **Settings → API → MCP connection** and click **Add to Grok Build** or **Add to VS Code**. |
+| **Grok Build, VS Code** | In Taskade, open **Settings → API → MCP connection** and click **Add to Grok Build** or **Add to VS Code**. |
 | **Any other MCP client** | Add the URL as a remote MCP server or connector, then sign in. |
 | **A client that only takes headers** | Create a personal access token at [Settings → API](https://www.taskade.com/settings/api) and send `Authorization: Bearer <token>`. Never commit a token to a file. |
 

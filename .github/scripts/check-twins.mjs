@@ -21,10 +21,10 @@
 //           (2-5 minutes), plan gates, plan numbers, the cells of a plan table,
 //           **bold UI labels**, UI paths (A → B) in bold or in link text, and
 //           `backticked names`. The check ignores fenced code blocks, images, link
-//           targets, and each URL that is not in inline code. A URL in inline code is
-//           a name that a reader copies, for example an API base URL, so it is a fact
-//           token. An ISO date in inline code reads as <date>, and a calendar year is
-//           not a quantity: an example date is not a product fact.
+//           targets, and each bare URL (a URL that is not in inline code). A URL in
+//           inline code is a name that a reader copies, for example an API base URL,
+//           so it is a fact token. An ISO date in inline code reads as <date>, and a
+//           calendar year is not a quantity: an example date is not a product fact.
 //
 // A twin with a new hash but the same fact tokens changed its wording only. The
 // check counts it and does not report it as drift. A twin with changed fact tokens
@@ -273,7 +273,8 @@ export function factTokens(markdown) {
     if (YEAR.test(number) && !per) continue;
     if (unit || per || number.startsWith('$')) addNumber(facts, number, unit, per);
   }
-  return [...facts].sort((a, b) => a.localeCompare(b, 'en'));
+  // Sort by code point. The order then does not depend on the locale data of the Node.js build.
+  return [...facts].sort();
 }
 
 // ---------------------------------------------------------------------------
