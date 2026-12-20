@@ -73,7 +73,7 @@ Give access to your team or to your clients. Sign-in confirms who each person is
 {% step %}
 #### Put it on your domain
 
-Publish the app at your own web address with automatic HTTPS (Pro and up). Read [Custom domains](../space-apps-guide/custom-domains.md).
+Publish the app at your own web address with automatic HTTPS (Starter and up). Read [Custom domains](../space-apps-guide/custom-domains.md).
 {% endstep %}
 
 {% step %}

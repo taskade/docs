@@ -249,7 +249,7 @@ Taskade Genesis works for most business processes.
 
 **Give your app your own brand:**
 
-* Custom domain names (yourapp.com) on Pro and up: up to 10 per workspace on Pro, unlimited on Business and up
+* Custom domain names (yourapp.com) on Starter and up: up to 3 per workspace on Starter, up to 10 on Pro, unlimited on Business and up
 * Your colors and logo (custom app colors need Business and up)
 * Your own email templates
 * Your own privacy policy and terms

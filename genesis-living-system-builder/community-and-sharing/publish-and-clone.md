@@ -393,7 +393,7 @@ For your own team, workspace SSO/SAML is available on Business and up. Read [Acc
 These rules apply to each method:
 
 * **Clones**: People can clone the app only if **Let others clone** is on. An embed is not clonable. A paid app gives the buyer a paid copy.
-* **Custom domain**: Pro and up. An embed does not use a custom domain.
+* **Custom domain**: Starter and up. An embed does not use a custom domain.
 * **Password**: Optional, on Pro and up.
 * **Analytics**: Business and up.
 

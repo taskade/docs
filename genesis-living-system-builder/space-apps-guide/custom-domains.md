@@ -9,7 +9,7 @@ A custom domain puts a published Taskade Genesis app at your own web address, su
 **Put a published Taskade Genesis app on your own domain. Add a CNAME record at your DNS provider, and add the SSL record that Taskade shows you. Taskade then turns on SSL automatically. Your customers see your brand, not the Taskade brand.**
 
 {% hint style="success" %}
-**Pro plan and up.** Custom domains are available on **Pro** (up to 10 per workspace) and on **Business and up** (unlimited). A domain that you buy inside Taskade does not count toward the limit.
+**Starter plan and up.** Custom domains are available on **Starter** (up to 3 per workspace), on **Pro** (up to 10 per workspace), and on **Business and up** (unlimited). A domain that you buy inside Taskade does not count toward the limit.
 {% endhint %}
 
 ***

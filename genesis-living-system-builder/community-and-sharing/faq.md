@@ -118,7 +118,7 @@ Your users do not download or install the app. They do not need a Taskade accoun
 
 ### Can I use my own domain name?
 
-**Yes. Custom domains work on Pro and up** (up to 10 per workspace on Pro, unlimited on Business and up). Connect your own URL, for example `app.yourcompany.com`, to a published Taskade Genesis app. The app then shows your brand and not the default link.
+**Yes. Custom domains work on Starter and up** (up to 3 per workspace on Starter, up to 10 on Pro, unlimited on Business and up). Connect your own URL, for example `app.yourcompany.com`, to a published Taskade Genesis app. The app then shows your brand and not the default link.
 
 ### How do users access my app?
 
@@ -243,8 +243,8 @@ Yes. You have these support options:
 Taskade Genesis is part of each Taskade plan:
 
 * **Free plan:** up to 3 Taskade Genesis apps, 1 AI agent, and 2 workspace members
-* **Starter and up:** unlimited apps
-* **Pro and up:** custom domains, webhooks, and app bundle export
+* **Starter and up:** unlimited apps and custom domains (up to 3 on Starter, up to 10 on Pro)
+* **Pro and up:** webhooks and app bundle export
 * **Business and up:** SSO/SAML, app analytics, and unlimited members
 
 See [taskade.com/pricing](https://taskade.com/pricing) for current prices.
