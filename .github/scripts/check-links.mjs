@@ -13,7 +13,8 @@
 //            ids follow the GitBook slug rules in slugify().
 //   block    the GitBook block tags in BLOCKS open and close in order.
 //
-// Fenced code and inline code hold examples, not links. They are not checked.
+// Fenced code, inline code and HTML comments hold examples and notes, not links. They are not
+// checked, and a heading in an HTML comment has no id.
 // The check reads the files that git tracks, plus new files that .gitignore does not ignore.
 // A weekly job in .github/workflows/links.yml checks the external links with lychee.
 import { execFileSync } from 'node:child_process';
@@ -71,10 +72,39 @@ export function headingText(source) {
     .trim();
 }
 
+const FENCE = /^\s*(`{3,}|~{3,})(.*)$/;
+
+// A fence marker line that opens fenced code. "``` code ```" on one line is inline code.
+function opensFence(line) {
+  const marker = line.match(FENCE);
+  return marker && !(marker[1][0] === '`' && marker[2].includes('`')) ? marker[1] : null;
+}
+
+// True if the line can continue the paragraph of the line before it. A blank line, a fence,
+// a heading, a list item, a table row and a GitBook tag each start a new block, and an
+// inline code span does not cross a block boundary.
+function continuesParagraph(line) {
+  if (!line.trim() || opensFence(line)) return false;
+  return !/^\s*(#{1,6}[ \t]|[-*+][ \t]|\d+[.)][ \t]|\||\{%)/.test(line);
+}
+
+// The index of the first run of exactly n backticks in the line at or after from, or -1.
+function backtickRun(line, from, n) {
+  for (let i = line.indexOf('`', from); i !== -1; i = line.indexOf('`', i)) {
+    let len = 1;
+    while (line[i + len] === '`') len += 1;
+    if (len === n) return i;
+    i += len;
+  }
+  return -1;
+}
+
 // Splits a page into lines for the checks:
-//   raw:   the line, or '' inside fenced code and frontmatter
-//   prose: raw without inline code and HTML comments
+//   raw:   the line without HTML comments, or '' inside fenced code and frontmatter
+//   prose: raw with each inline code span replaced by spaces
 //   cover: the frontmatter cover image, if any
+// An HTML comment and an inline code span can each cover more than one line. A fence marker
+// inside a comment is comment text. A comment marker inside a code span is code.
 export function parsePage(text) {
   const lines = text.replace(/\r\n?/g, '\n').split('\n');
   const raw = [];
@@ -83,52 +113,81 @@ export function parsePage(text) {
   let fence = null;
   let front = lines[0] === '---';
   let comment = false;
-  lines.forEach((line, i) => {
+  let span = 0;
+  // True if a run of n backticks closes the span in this paragraph, at or after lines[k][from].
+  const closes = (k, from, n) => {
+    if (backtickRun(lines[k], from, n) !== -1) return true;
+    for (let j = k + 1; j < lines.length && continuesParagraph(lines[j]); j += 1) {
+      if (backtickRun(lines[j], 0, n) !== -1) return true;
+    }
+    return false;
+  };
+  lines.forEach((line, k) => {
     if (front) {
-      if (i > 0 && line === '---') front = false;
+      if (k > 0 && line === '---') front = false;
       const m = line.match(/^cover:\s*['"]?(.+?)['"]?\s*$/);
-      if (m) cover = { line: i + 1, dest: m[1] };
+      if (m) cover = { line: k + 1, dest: m[1] };
       raw.push('');
       prose.push('');
       return;
     }
-    const marker = line.match(/^\s*(`{3,}|~{3,})(.*)$/);
-    if (fence) {
-      if (marker && marker[1][0] === fence[0] && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
-      raw.push('');
-      prose.push('');
-      return;
+    if (!comment && !span) {
+      const marker = line.match(FENCE);
+      if (fence) {
+        if (marker && marker[1][0] === fence[0] && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
+        raw.push('');
+        prose.push('');
+        return;
+      }
+      fence = opensFence(line);
+      if (fence) {
+        raw.push('');
+        prose.push('');
+        return;
+      }
     }
-    if (marker && !(marker[1][0] === '`' && marker[2].includes('`'))) {
-      fence = marker[1];
-      raw.push('');
-      prose.push('');
-      return;
-    }
-    raw.push(line);
-    let rest = line;
-    let out = '';
-    while (rest) {
+    let kept = '';
+    let masked = '';
+    let i = 0;
+    while (i < line.length) {
       if (comment) {
-        const end = rest.indexOf('-->');
-        if (end === -1) rest = '';
-        else {
-          rest = rest.slice(end + 3);
-          comment = false;
+        const end = line.indexOf('-->', i);
+        comment = end === -1;
+        i = comment ? line.length : end + 3;
+      } else if (span) {
+        const close = backtickRun(line, i, span);
+        const next = close === -1 ? line.length : close + span;
+        if (close !== -1) span = 0;
+        kept += line.slice(i, next);
+        masked += ' '.repeat(next - i);
+        i = next;
+      } else if (line[i] === '\\' && i + 1 < line.length) {
+        kept += line.slice(i, i + 2);
+        masked += line.slice(i, i + 2);
+        i += 2;
+      } else if (line[i] === '`') {
+        let n = 1;
+        while (line[i + n] === '`') n += 1;
+        const ticks = line.slice(i, i + n);
+        kept += ticks;
+        if (closes(k, i + n, n)) {
+          span = n;
+          masked += ' '.repeat(n);
+        } else {
+          masked += ticks;
         }
-        continue;
-      }
-      const start = rest.indexOf('<!--');
-      if (start === -1) {
-        out += rest;
-        rest = '';
-      } else {
-        out += rest.slice(0, start);
-        rest = rest.slice(start + 4);
+        i += n;
+      } else if (line.startsWith('<!--', i)) {
         comment = true;
+        i += 4;
+      } else {
+        kept += line[i];
+        masked += line[i];
+        i += 1;
       }
     }
-    prose.push(out.replace(/(`+)(?:(?!\1)[\s\S])*?\1/g, (code) => ' '.repeat(code.length)));
+    raw.push(kept);
+    prose.push(masked);
   });
   return { raw, prose, cover };
 }
@@ -368,6 +427,14 @@ function selfTest() {
       '[ext](https://www.taskade.com/missing) [mail](mailto:support@taskade.com) [site](/developers)',
       'Inline code is an example: `[x](missing.md)` and ``[y](missing.md#z)``.',
       '<!-- [hidden](missing.md) -->',
+      'A code span can cover two lines: `[x](missing.md)',
+      '[y](missing.md)` and ``a ` [z](missing.md)',
+      '`` end. A comment marker in code is code: `<!--`. [home](README.md)',
+      '<!--',
+      '```',
+      '[hidden](missing.md)',
+      '## Hidden',
+      '-->',
       '```md',
       '[fenced](missing.md)',
       '{% hint style="info" %}',
@@ -403,6 +470,13 @@ function selfTest() {
     'bad-stray.md': 'Text\n{% endhint %}',
     'bad-order.md': '{% stepper %}\n{% step %}\nText\n{% endstepper %}\n{% endstep %}',
     'bad-parent.md': '{% tab title="One" %}\nText\n{% endtab %}',
+    // The last line of each page below must fail. A parser that reads the fence marker in the
+    // comment, the comment marker in the code span, or the heading in the comment lets it pass.
+    'bad-comment-fence.md': '<!--\n```\n-->\n[gone](gone.md)',
+    'bad-code-comment.md': 'Write `<!--` to open a comment.\n[gone](gone.md)',
+    'bad-code-comment-block.md': 'Write `<!--` to open a comment.\n{% hint style="info" %}',
+    'bad-hidden-heading.md': '# Title\n<!--\n## Hidden\n-->\n[anchor](#hidden)',
+    'bad-list-code.md': '- A stray ` backtick\n- [gone](gone.md) and one more ` backtick',
   };
   const { problems } = checkRepo(new Set(Object.keys(files)), (p) => files[p]);
   let ok = true;
@@ -429,6 +503,20 @@ function selfTest() {
   for (const page of ['bad-unclosed.md', 'bad-stray.md', 'bad-order.md', 'bad-parent.md']) {
     if (!problems.some((p) => p.page === page && p.rule === 'block')) {
       console.error(`self-test: no block problem for: ${JSON.stringify(files[page])}`);
+      ok = false;
+    }
+  }
+  const lastLine = {
+    'bad-comment-fence.md': 'link',
+    'bad-code-comment.md': 'link',
+    'bad-code-comment-block.md': 'block',
+    'bad-hidden-heading.md': 'anchor',
+    'bad-list-code.md': 'link',
+  };
+  for (const [page, rule] of Object.entries(lastLine)) {
+    const line = files[page].split('\n').length;
+    if (!problems.some((p) => p.page === page && p.line === line && p.rule === rule)) {
+      console.error(`self-test: no ${rule} problem on the last line of: ${JSON.stringify(files[page])}`);
       ok = false;
     }
   }
