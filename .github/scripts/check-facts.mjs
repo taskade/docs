@@ -166,6 +166,19 @@ const RULES = [
       /\blook at the model picker\b/i,
     ],
   },
+  {
+    id: 'public-graphql-api',
+    fix: 'Taskade has no public GraphQL API. The public APIs are REST API v1 and the Action API v2.',
+    patterns: [
+      /\bREST (APIs? )?(and|or|&|\/) GraphQL\b/i,
+      /(?<!\b(no|not a|without a|without any) (public )?)\bGraphQL (API|endpoint|schema|server)s?\b/i,
+    ],
+  },
+  {
+    id: 'approval-reject-default',
+    fix: 'A rejection stops the run only by default. With **If they reject** set to **Go on to the next step**, the run continues, and a Branch step can act on the answer.',
+    patterns: [/\bA rejection stops the run\b(?!\s+by default)/],
+  },
 ];
 
 const SKIP_DIRS = new Set(['.git', '.gitbook', 'node_modules']);
@@ -265,6 +278,9 @@ function selfTest() {
     'The Monthly Credits of a paid plan reset each billing cycle.',
     '* The model picker shows the current credit cost of each model before you select it.',
     'For the current cost of each request, look at the model picker in the app.',
+    'The REST and GraphQL APIs give you **only the data**.',
+    'Query your workspace with the Taskade GraphQL API.',
+    'The run waits until a teammate approves or rejects it. A rejection stops the run.',
   ];
   const good = [
     'Taskade offers multiple project views.',
@@ -309,6 +325,10 @@ function selfTest() {
     'Monthly Credits reset each month on your billing date, on monthly and yearly plans.',
     'Downgrades take effect at the end of your current billing cycle.',
     '* The model menu shows no credit number. It marks the tiers that use more credits with **Uses more credits**.',
+    'REST API v1 and the Action API v2 give you **only the data**. Taskade has no public GraphQL API.',
+    'They have no documented live-subscription client, GraphQL subscription, or WebSocket live-query layer.',
+    'By default, the run stops at a rejection.',
+    'A rejection stops the run by default. Set **If they reject** to **Go on to the next step** to continue.',
   ];
   let ok = true;
   const fired = new Set();

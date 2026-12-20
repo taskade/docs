@@ -227,7 +227,7 @@ Every Monday at 9 AM:
 
 ### Approvals and Failed Steps
 
-* **Wait for approval**: The run stops until a teammate approves or rejects it. A rejection stops the run.
+* **Wait for approval**: The run stops until a teammate approves or rejects it. By default, the run stops at a rejection. With **If they reject** set to **Go on to the next step**, the run continues, and a **Branch** step can act on the answer.
 * **Retry if this step fails**: The step tries again when an app is busy or down for a few minutes. You select the wait (1 to 5 minutes) and the number of tries (1 to 5).
 * **Continue if this step fails**: The run continues after a failed step, or stops at that step without a failed status.
 

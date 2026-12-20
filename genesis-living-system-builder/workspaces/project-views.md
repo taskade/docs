@@ -226,7 +226,7 @@ Each task also has built-in fields: **Assignee**, **Due Date**, **Attachments**,
 
 ### API Considerations
 
-The REST and GraphQL APIs give you **only the data**. The view is a choice in the app, not in the API.
+REST API v1 and the Action API v2 give you **only the data**. The view is a choice in the app, not in the API. Taskade has no public GraphQL API.
 
 **[API Documentation →](https://www.taskade.com/api/documentation/)**
 

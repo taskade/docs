@@ -235,7 +235,9 @@ Open an action step and check **Retry if this step fails**. Select how long to *
 This option helps when a connected app is busy or down for a few minutes. A bad input or a broken connection still fails at once. Retries can delay later runs of the same automation. A step that sends a message can send it two times. An agent step does not have this option.
 
 #### **Pause for a person**
-Add a **Wait for approval** step. The run waits until a teammate approves or rejects it. A rejection stops the run.
+Add a **Wait for approval** step. The run waits until a teammate approves or rejects it. By default, the run stops at a rejection.
+
+To act on a rejection, set **If they reject** to **Go on to the next step**. Then add a **Branch** step below the approval. In its **If** path, check that the `approved` value of the approval step is `true`. In the **Otherwise** path, add the steps for a rejection.
 
 #### **Context-Aware Error Classification**
 To send the flow on a different path after a step that can fail, add a **Branch** step after it. To end a run on purpose when the data is wrong, use **Stop and mark as failed**.
