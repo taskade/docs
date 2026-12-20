@@ -1,0 +1,31 @@
+name: endpoint-reference
+
+# Each REST API v1 page has a plain-text request and response section below its
+# {% openapi %} block. .github/scripts/gen-endpoint-md.mjs writes it from
+# .gitbook/assets/api-0.1.0.json. A pull request fails when a section differs
+# from what the script writes. To fix it, run the script and commit the result.
+
+on:
+  pull_request:
+    paths:
+      - '.gitbook/assets/api-0.1.0.json'
+      - 'apis-living-system-development/comprehensive-api-guide/**'
+      - 'apis-living-system-development/bundles.md'
+      - '.github/scripts/gen-endpoint-md.mjs'
+      - '.github/workflows/endpoint-reference.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Plain-text endpoint sections match the OpenAPI file
+        run: node .github/scripts/gen-endpoint-md.mjs --check

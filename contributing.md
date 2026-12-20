@@ -418,6 +418,9 @@ We support standard Markdown plus:
 - Table formatting
 - Emoji shortcodes
 
+### **REST API v1 Pages**
+`.github/scripts/gen-endpoint-md.mjs` writes the plain-text request and response section on each REST API v1 page from `.gitbook/assets/api-0.1.0.json`. After you change the OpenAPI file or an OpenAPI block, run `node .github/scripts/gen-endpoint-md.mjs` and commit the result. A pull request check runs the script with `--check` and fails when a page differs from the script output.
+
 ## Getting Help
 
 ### **Community Support**
