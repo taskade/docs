@@ -213,8 +213,6 @@ Action: X/Twitter → Create Post (summary + link)
 | **Create Post with Image** | Creates a post with an image on a Facebook Page that you manage |
 | **Create Video Post** | Creates a video post on a Facebook Page that you manage |
 
-<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/facebook-automation.gif" alt="Weekly automation that finds tasks, joins them into one text and posts the text to a Facebook Page"><figcaption><p>Post to a Facebook Page from an automation, for example a weekly summary of your tasks (sample data). The screen can look different in the current app.</p></figcaption></figure>
-
 ---
 
 ## Advanced Error Handling

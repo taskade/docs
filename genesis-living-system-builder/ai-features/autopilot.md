@@ -28,8 +28,6 @@ From one prompt, Autopilot makes these parts:
 | **Agent Teams** | Groups of agents that work together | Marketing team, Engineering team |
 | **Automations** | Workflows that connect projects, agents and tools | Daily standup → Slack, task completion → report |
 
-<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-08-13-orchestration-mode-for-ai-agents.gif" alt="An AI agent team chat in Orchestrate mode splits a campaign plan into tasks for three agents and shows the status of each task"><figcaption><p>In Orchestrate mode, an agent team splits one request into tasks and gives each task to an agent (sample data). The screen can look different in the current app.</p></figcaption></figure>
-
 ---
 
 ## When to Use Autopilot
