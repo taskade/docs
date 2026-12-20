@@ -46,6 +46,9 @@ const spec = JSON.parse(readFileSync(join(ROOT, SPEC_FILE), 'utf8'));
 const BASE_URL = (spec.servers?.[0]?.url ?? 'https://www.taskade.com/api/v1').replace(/\/$/, '');
 const warnings = new Set();
 const errors = [];
+// The patterns of the current section that hold "|". A table cell cannot hold that character
+// in code, so the cell names the pattern by number and a list below the table gives it.
+let listedPatterns = [];
 
 function warn(message) {
   if (warnings.has(message)) return;
@@ -172,7 +175,11 @@ function limits(s) {
   if (s.minimum !== undefined) out.push(`Minimum ${s.minimum}.`);
   if (s.maximum !== undefined) out.push(`Maximum ${s.maximum}.`);
   if (s.default !== undefined) out.push(`Default ${code(s.default)}.`);
-  if (s.pattern) out.push(s.pattern.includes('|') ? 'Must match the pattern in the OpenAPI file.' : `Pattern ${code(s.pattern)}.`);
+  if (s.pattern && !s.pattern.includes('|')) out.push(`Pattern ${code(s.pattern)}.`);
+  else if (s.pattern) {
+    if (!listedPatterns.includes(s.pattern)) listedPatterns.push(s.pattern);
+    out.push(`Must match pattern ${listedPatterns.indexOf(s.pattern) + 1} below the table.`);
+  }
   return out.filter(Boolean);
 }
 
@@ -402,6 +409,7 @@ function fileExtension(contentType) {
 
 function section(path, method, op) {
   const ctx = `${method.toUpperCase()} ${path}`;
+  listedPatterns = [];
   checkRefs({ parameters: op.parameters, requestBody: op.requestBody, responses: op.responses }, ctx);
   const lines = [];
   const params = (op.parameters ?? []).map((p) => norm(p, ctx)).filter(Boolean);
@@ -454,6 +462,7 @@ function section(path, method, op) {
     lines.push('| Field | In | Type | Required | Notes |');
     lines.push('| --- | --- | --- | --- | --- |');
     for (const r of rows) lines.push(`| ${r.field} | ${r.in} | ${cell(r.type)} | ${cell(r.req)} | ${cell(r.notes)} |`);
+    if (listedPatterns.length) lines.push('', ...listedPatterns.map((p, i) => `- Pattern ${i + 1}: ${code(p)}`));
   } else {
     lines.push('This operation takes no parameters and no request body.');
   }

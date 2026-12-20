@@ -71,7 +71,7 @@ Use this endpoint to update the preferences of the public version of an agent, f
 | `preferences.widget.launcher.hidden` | body | boolean | No | — |
 | `preferences.widget.launcher.size` | body | string | No | One of `sm`, `md`, `lg`. |
 | `preferences.widget.launcher.label` | body | string | No | At most 60 characters. |
-| `preferences.widget.launcher.backgroundColor` | body | string | No | Must match the pattern in the OpenAPI file. |
+| `preferences.widget.launcher.backgroundColor` | body | string | No | Must match pattern 1 below the table. |
 | `preferences.widget.behavior` | body | object | No | — |
 | `preferences.widget.behavior.autoOpenDelay` | body | integer | No | Minimum 1. Maximum 120. |
 | `preferences.widget.behavior.proactiveMessage` | body | object | No | — |
@@ -80,6 +80,8 @@ Use this endpoint to update the preferences of the public version of an agent, f
 | `preferences.widget.visibility.revealAfterScroll` | body | integer | No | Minimum 0. Maximum 10000. |
 | `preferences.widget.visibility.hidePaths` | body | array of string | No | At most 20 items. Each item: 1 to 200 characters. |
 | `preferences.widget.visibility.mobile` | body | string | No | Value: `hide`. |
+
+- Pattern 1: `^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$`
 
 ```bash
 curl -X PATCH "https://www.taskade.com/api/v1/agents/$AGENT_ID/public-agent" \
