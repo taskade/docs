@@ -5,7 +5,7 @@ description: >-
 
 # Taskade Personal Access Tokens
 
-Create a personal access token, then send it as a Bearer token on every request to the Taskade API. A token calls Taskade as you, with no OAuth 2.0 flow.
+A personal access token lets your own script, or an AI tool on your computer, call Taskade as you. Create one, then send it as a Bearer token on every request to the Taskade API, with no OAuth 2.0 flow.
 
 Taskade supports two credentials: personal access tokens and [OAuth 2.0](authentication.md). Use a personal access token for your own scripts and tools. Use OAuth 2.0 when your app acts for other Taskade users.
 

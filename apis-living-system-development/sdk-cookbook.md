@@ -5,7 +5,7 @@ description: >-
 
 # SDK Cookbook
 
-Copy working patterns for a Taskade integration: agents, automations, projects, webhooks, bundles, errors, pagination, and tests. Each recipe uses plain `fetch` and one small helper.
+Copy a working TypeScript recipe for a common job, for example to prompt an agent from your backend, create a project from Markdown, or retry after a rate limit. The recipes cover agents, automations, projects, webhooks, bundles, errors, pagination, and tests. Each recipe uses plain `fetch` and one small helper.
 
 {% hint style="warning" %}
 **Important:** `@taskade/sdk` is a preview and is not on the public npm registry. These recipes use plain HTTP, so they work today. The retry, pagination, idempotency, and testing patterns also apply to the future client.

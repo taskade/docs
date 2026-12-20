@@ -5,7 +5,7 @@ description: >-
 
 # Embed a Public AI Agent
 
-You can put a public Taskade AI agent on your website as an iframe or as a chat widget. Publish the agent, copy the code from **Publish** → **Embed**, and paste the code into your page.
+Give the visitors of your website a Taskade AI agent that answers their questions. Add it as an iframe or as a chat widget: publish the agent, copy the code from **Publish** → **Embed**, and paste the code into your page.
 
 ## Before you start
 

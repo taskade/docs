@@ -5,7 +5,9 @@ description: >-
 
 # TypeScript SDK
 
-Call the Taskade API from TypeScript with the built-in `fetch`. You do not need to install a package.
+List your projects and workspaces, or ask an AI agent a question, from a TypeScript script.
+
+Use the built-in `fetch` to call the Taskade API. You do not need to install a package.
 
 {% hint style="warning" %}
 **Important:** `@taskade/sdk` is not published on the public npm registry. `npm install @taskade/sdk` returns `404 Not Found` today. Use `fetch`, as the examples on this page do.

@@ -5,7 +5,7 @@ description: >-
 
 # Developer Platform
 
-Use the Taskade APIs to connect your app to Taskade. You can also build automations or connect AI tools.
+Use the Taskade APIs to connect your app to Taskade, for example to create a task from a form on your website or to get an event when a task is assigned. You can also build automations or connect AI tools.
 
 For the fastest start, [get a token](#get-a-token). Then [make your first call](#make-your-first-call).
 

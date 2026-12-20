@@ -5,7 +5,7 @@ description: >-
 
 # Long-Term Memory
 
-Taskade EVE keeps its long-term memory **in a Project in your workspace**. It is not a hidden data object.
+See what Taskade EVE remembers about your work, correct it, and read it from your own code. Taskade EVE keeps this long-term memory **in a Project in your workspace**. It is not a hidden data object.
 
 You can open, edit, and version this project in Taskade. You can also read or change it with the Public API.
 

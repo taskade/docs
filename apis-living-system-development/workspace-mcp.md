@@ -5,6 +5,8 @@ description: >-
 
 # Workspace MCP
 
+Workspace MCP lets Claude Desktop, Cursor or another AI tool on your computer read and change your Taskade projects through a local MCP server.
+
 Workspace MCP runs `@taskade/mcp-server` on your computer and connects your MCP client to your Taskade workspace. Since version 1.0.0, the local server forwards each request to the [hosted Taskade MCP](genesis-app-mcp.md) by default and serves the hosted tools. With `--legacy`, it serves the tools of version 0.2, which wrap [REST API v1](comprehensive-api-guide/README.md) and add a small set of Action API v2 tools.
 
 {% hint style="success" %}

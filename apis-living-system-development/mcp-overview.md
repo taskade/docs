@@ -5,6 +5,8 @@ description: >-
 
 # Which Taskade MCP Do I Want?
 
+MCP lets an AI assistant such as Claude work in your Taskade projects, and it lets Taskade call the tools of another service.
+
 Taskade uses MCP in two directions. Choose a path by what starts the connection: an AI client that connects to Taskade, or a Taskade automation, Taskade EVE, or a custom agent that calls out.
 
 {% hint style="info" %}

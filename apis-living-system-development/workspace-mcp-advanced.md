@@ -5,6 +5,8 @@ description: >-
 
 # Workspace MCP: Advanced
 
+Run the local Taskade MCP server safely in several AI clients: keep its token away from the wrong workspaces, stay under the rate limits, and fix a client that does not connect.
+
 This page covers the advanced [Workspace MCP](workspace-mcp.md) topics: MCP directions, token scoping, rate limits, access rules, tool details, troubleshooting, and security.
 
 ## Inbound vs Outbound MCP

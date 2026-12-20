@@ -5,6 +5,8 @@ description: >-
 
 # Taskade API Authentication
 
+Authentication lets your own script, or an app that other people use, call Taskade as a signed-in user.
+
 Taskade API authentication uses a Bearer token: a personal access token for your own scripts, or OAuth 2.0 to act for other users.
 
 Send a **Bearer token** in the `Authorization` header on every request. REST API v1, Action API v2, and the MCP servers all accept it.

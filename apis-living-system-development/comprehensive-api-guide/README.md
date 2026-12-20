@@ -5,6 +5,8 @@ description: >-
 
 # REST API Guide
 
+With the REST API v1, you can create projects, add and complete tasks, and manage AI agents and media in Taskade from your own script or app.
+
 The Taskade REST API v1 is the RESTful HTTP API at `https://www.taskade.com/api/v1` for Taskade workspaces, folders, projects, tasks, AI agents and media.
 
 Build integrations with the Taskade REST API v1. Access projects, tasks, agents, and media through HTTP. Tasks support full CRUD.
@@ -1037,7 +1039,7 @@ The Taskade API is the public HTTP interface to Taskade. It has two versions, an
 
 Every plan can call REST API v1, Free included. On a Free workspace, the calls of a personal access token count in a daily limit for each person, the same count as the daily MCP calls. A write stops when the count reaches 100, and a read (a `GET`) stops when it reaches 200. At the limit, the API returns `429` with `TOO_MANY_REQUESTS` and the `featureId` `mcp.call.limit.daily`. Calls with an OAuth access token and calls on a paid plan do not count. See [Daily limit on the Free plan](https://www.taskade.com/docs/getting-started/action-api-guide#daily-limit-on-the-free-plan).
 
-A plan limit can also stop one call, for example a bundle export on a plan below Pro. The API then returns `402` with `PAYMENT_REQUIRED` and, for some calls, a `featureId`.
+A plan limit can also stop one call, for example a bundle export on a plan below Pro. The API then returns `402` with `PAYMENT_REQUIRED`.
 
 ### Can REST API v1 rename or delete a project?
 

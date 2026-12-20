@@ -5,6 +5,8 @@ description: >-
 
 # Bundles & App Kits
 
+A bundle lets you copy a working Taskade Genesis app to another workspace or account from your own script, or keep a backup of it.
+
 Export a whole Taskade Genesis app or workspace as a bundle, then import it into another workspace with the REST API or the Action API. A **bundle** is a portable snapshot of projects, agents, automations, templates, media, and app source.
 
 [Taskade Genesis](https://www.taskade.com/create) turns one prompt into a live, hosted app with its own data, AI agents and automations. A bundle holds each of these parts, plus the source files of the app.

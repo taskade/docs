@@ -5,6 +5,8 @@ description: >-
 
 # Action API Guide
 
+With the Action API v2, your own code or an AI agent can create tasks, prompt AI agents and export apps in Taskade, with one named operation for each job.
+
 The Taskade Action API **v2** is an **action-based** API. Each operation sends a JSON body with `POST` to a named endpoint.
 
 It is not a REST API. It has no `GET /workspaces` or `PUT /tasks/{id}` endpoints.

@@ -5,7 +5,7 @@ description: >-
 
 # Taskade Webhooks
 
-Taskade webhooks move data between Taskade and other services. An inbound webhook starts an automation, and a signed webhook sends Taskade events to your HTTPS endpoint.
+With webhooks, you can start a Taskade automation when a payment arrives in Stripe, or get a request on your server when someone assigns a task in Taskade. An inbound webhook starts an automation, and a signed webhook sends Taskade events to your HTTPS endpoint.
 
 Use webhooks to connect Taskade to other services. Start an automation from another service, call another API from an automation, or get a signed `POST` when something changes in Taskade.
 

@@ -5,7 +5,7 @@ description: >-
 
 # Hosted Taskade MCP
 
-The hosted Taskade MCP server at `https://www.taskade.com/mcp` lets an MCP client read and change your Taskade workspace and Taskade Genesis apps, with no install. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+The hosted Taskade MCP server lets Claude, ChatGPT or another AI assistant add tasks, prompt your AI agents and edit your Taskade Genesis apps for you. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
 
 Connect Claude, Codex, Cursor, VS Code, ChatGPT, or any MCP client to your Taskade workspace through the hosted server at `https://www.taskade.com/mcp`. You install nothing: add the URL, sign in, and your client can work with projects, tasks, agents, automations, App Kits, and Taskade Genesis app source. It can also ask Taskade EVE to build an app.
 

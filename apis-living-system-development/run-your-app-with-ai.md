@@ -5,7 +5,7 @@ description: >-
 
 # Run Your Live App by Talking to Claude
 
-Run the daily work of a live Taskade Genesis app from Claude or another AI client. You can read records, update fields, and complete work. You can also ask the client to show what needs your attention.
+Talk to Claude in plain words, and it reads and changes the records of your live Taskade Genesis app. It lists overdue jobs, updates fields, completes work and flags what needs your attention. Any AI client with a Taskade MCP connection works the same way.
 
 Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. The app keeps its data in projects, so an MCP client can read and change that data.
 
@@ -18,7 +18,7 @@ You need one MCP connection and the link to your app.
 | MCP connection | The [hosted Taskade MCP](genesis-app-mcp.md) at `https://www.taskade.com/mcp` (every plan, OAuth or a token), or the local [Workspace MCP](workspace-mcp.md) with `TASKADE_API_KEY` |
 | Token | Only for a token-based setup. Create it at [taskade.com/settings/api](https://www.taskade.com/settings/api). |
 | App link | The link to your Taskade Genesis app, or the name of the workspace that has the app. The app reads its data from projects in that workspace |
-| Fields | Every custom field that you want to update. The hosted server can add a custom field with `set_field`. Workspace MCP cannot, so add the field in Taskade first. |
+| Fields | Every custom field that you want to update. The hosted server, and Workspace MCP in its default mode, can add a custom field with `set_field`. Workspace MCP with `--legacy` cannot, so add the field in Taskade first. |
 
 ## 1. Point your assistant at your app
 
@@ -92,13 +92,15 @@ You are done when the assistant reports the overdue items, and the changes from 
 
 ## What this changes
 
-Both MCP options change the data of your app. Only the hosted server can also change its design and source code.
+Both MCP options change the data of your app. The hosted server, and Workspace MCP in its default mode, can also change its design and source code.
 
-| Item | Hosted Taskade MCP | Workspace MCP |
+| Item | Hosted Taskade MCP | Workspace MCP with `--legacy` |
 | --- | --- | --- |
 | Projects, tasks, and field values | Read and write | Read and write |
 | New custom fields | Yes, with `set_field`. It adds or renames a field and never deletes one. | No. Add the field in Taskade first. |
 | App design, layout, and source code | Yes, with `write_file` in the `app/` folder | No |
+
+In its default mode, Workspace MCP forwards each request to the hosted server, so it has the hosted column.
 
 To change the design of the app, use Taskade Genesis or the [hosted Taskade MCP](genesis-app-mcp.md).
 
@@ -116,7 +118,7 @@ Connect to the hosted Taskade MCP server at https://www.taskade.com/mcp over Str
 
 ### Can the AI client change the design of my app?
 
-Only hosted Taskade MCP can change the design. It writes the source of the app in the `app/` folder with `write_file`. Workspace MCP changes the data of the app, not its design.
+Yes, with hosted Taskade MCP or with Workspace MCP in its default mode. The `write_file` tool writes the source of the app in the `app/` folder. Workspace MCP with `--legacy` changes the data of the app, not its design.
 
 ### Do I need to copy IDs from the app URL?
 
@@ -124,7 +126,7 @@ No. The assistant calls `list_spaces` and `list_projects` to find the project fr
 
 ### Can the AI client add a new field to my app?
 
-Yes, with hosted Taskade MCP: `set_field` adds or renames a custom field and never deletes one. Workspace MCP cannot add a field, so add it in Taskade first.
+Yes, with hosted Taskade MCP or with Workspace MCP in its default mode: `set_field` adds or renames a custom field and never deletes one. Workspace MCP with `--legacy` cannot add a field, so add it in Taskade first.
 
 ### What if I do not have a Taskade Genesis app yet?
 

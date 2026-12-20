@@ -5,7 +5,7 @@ description: >-
 
 # Taskade API Overview
 
-The Taskade API lets your code read and change workspaces, projects, tasks, AI agents, media, and app bundles over HTTPS. This page gives you one first call, a list of every API surface, and the path that fits your task.
+The Taskade API lets your code read and change workspaces, projects, tasks, AI agents, media, and app bundles over HTTPS, for example to create a task in a project from your own script. This page gives you one first call, a list of every API surface, and the path that fits your task.
 
 {% hint style="info" %}
 **In short:** Create a personal access token at [taskade.com/settings/api](https://www.taskade.com/settings/api). Send it as `Authorization: Bearer $TASKADE_TOKEN` to `https://www.taskade.com/api/v1`. For AI clients, connect to the hosted MCP server at `https://www.taskade.com/mcp`.

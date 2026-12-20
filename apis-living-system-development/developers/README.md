@@ -5,7 +5,7 @@ description: >-
 
 # Developer Overview
 
-Build applications, agents, and automations on Taskade from your own code. This page maps each developer surface, so you can pick the one that fits your task.
+Build applications, agents, and automations on Taskade from your own code, for example a script that creates a project for each new client. This page maps each developer surface, so you can pick the one that fits your task.
 
 **The Taskade developer platform is a set of HTTP and MCP surfaces that read and change your workspaces, projects, tasks, and agents.** One account credential works on every surface.
 

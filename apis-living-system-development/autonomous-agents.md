@@ -5,6 +5,8 @@ description: >-
 
 # Autonomous Agents
 
+Build an AI agent that works on its own, for example one that writes a summary every morning or sorts each new form entry.
+
 An autonomous agent in Taskade does work that a trigger starts, with no person who prompts each step. You build one from three parts: automations, AI Teams, and automations that link one agent to another.
 
 An autonomous agent is **an AI agent that an automation runs for you, on a schedule or an event**. Your own code can also start it with one API call. For the product side, see [AI Agents in Learn Taskade](https://www.taskade.com/learn/agents).
