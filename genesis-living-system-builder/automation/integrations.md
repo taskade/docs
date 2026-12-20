@@ -535,14 +535,6 @@ Onboarding Automation:
     - Generate HR analytics
 ```
 
-## Start with one prompt
-
-Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
-* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
-* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
-
 ## Clone a ready app
 
 Clone a ready app from the Taskade App Factory, then change it to fit your work.

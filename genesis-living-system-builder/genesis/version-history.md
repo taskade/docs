@@ -141,14 +141,6 @@ Prefer **Manual** publish for any Genesis app in active use. It gives you a revi
 
 ---
 
-## Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
-* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
-* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
-
 Taskade Genesis saves versions while it builds and while you change the app. If a change breaks the app, restore an earlier version, or follow [Debugging Genesis Apps](./debugging-genesis-apps.md). For the full loop from prompt to app, see [Getting Started with Taskade Genesis](./getting-started.md).
 
 ## Clone a ready app

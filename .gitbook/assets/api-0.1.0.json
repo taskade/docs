@@ -522,7 +522,7 @@
                             ]
                           },
                           "sourceRef": {
-                            "$ref": "#/properties/data/anyOf/1/properties/fillerConfig/anyOf/0/properties/sourceRef"
+                            "$ref": "#/components/schemas/Field/properties/data/anyOf/1/properties/fillerConfig/anyOf/0/properties/sourceRef"
                           },
                           "additionalInstructions": {
                             "type": "string"
@@ -544,7 +544,7 @@
                             ]
                           },
                           "sourceRef": {
-                            "$ref": "#/properties/data/anyOf/1/properties/fillerConfig/anyOf/0/properties/sourceRef"
+                            "$ref": "#/components/schemas/Field/properties/data/anyOf/1/properties/fillerConfig/anyOf/0/properties/sourceRef"
                           },
                           "entity": {
                             "anyOf": [
@@ -741,7 +741,7 @@
                             ]
                           },
                           "sourceRef": {
-                            "$ref": "#/properties/data/anyOf/1/properties/fillerConfig/anyOf/0/properties/sourceRef"
+                            "$ref": "#/components/schemas/Field/properties/data/anyOf/1/properties/fillerConfig/anyOf/0/properties/sourceRef"
                           },
                           "permittedOptionIds": {
                             "type": "array",
@@ -867,7 +867,7 @@
                     "type": "string"
                   },
                   "fillerConfig": {
-                    "$ref": "#/properties/data/anyOf/1/properties/fillerConfig"
+                    "$ref": "#/components/schemas/Field/properties/data/anyOf/1/properties/fillerConfig"
                   }
                 },
                 "required": [
@@ -1034,7 +1034,7 @@
                     "type": "string"
                   },
                   "fillerConfig": {
-                    "$ref": "#/properties/data/anyOf/1/properties/fillerConfig"
+                    "$ref": "#/components/schemas/Field/properties/data/anyOf/1/properties/fillerConfig"
                   },
                   "constraints": {
                     "type": "object",
@@ -3547,8 +3547,9 @@
                               "maxLength": 2000
                             },
                             "taskId": {
+                              "type": "string",
                               "enum": [
-                                "null"
+                                null
                               ],
                               "nullable": true
                             },
@@ -6288,7 +6289,78 @@
                                 "image": {
                                   "allOf": [
                                     {
-                                      "$ref": "#/properties/item/properties/data/properties/avatar/anyOf/0/properties/data/properties/file"
+                                      "type": "object",
+                                      "properties": {
+                                        "ownerID": {
+                                          "type": "string"
+                                        },
+                                        "ownerType": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "namespace": {
+                                          "type": "string"
+                                        },
+                                        "extension": {
+                                          "type": "string"
+                                        },
+                                        "s3KeyOriginal": {
+                                          "type": "string"
+                                        },
+                                        "userID": {
+                                          "type": "number",
+                                          "nullable": true
+                                        },
+                                        "spaceID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "documentID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "nodeID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "size": {
+                                          "type": "number"
+                                        },
+                                        "mimetype": {
+                                          "type": "string"
+                                        },
+                                        "metadata": {
+                                          "type": "object",
+                                          "properties": {},
+                                          "additionalProperties": true
+                                        },
+                                        "type": {
+                                          "type": "string"
+                                        },
+                                        "name": {
+                                          "type": "string"
+                                        },
+                                        "description": {
+                                          "type": "string"
+                                        }
+                                      },
+                                      "required": [
+                                        "ownerID",
+                                        "id",
+                                        "namespace",
+                                        "extension",
+                                        "s3KeyOriginal",
+                                        "size",
+                                        "mimetype"
+                                      ],
+                                      "additionalProperties": true
                                     }
                                   ],
                                   "nullable": true
@@ -6331,7 +6403,78 @@
                                       ]
                                     },
                                     "image": {
-                                      "$ref": "#/properties/item/properties/data/properties/avatar/anyOf/0/properties/data/properties/file"
+                                      "type": "object",
+                                      "properties": {
+                                        "ownerID": {
+                                          "type": "string"
+                                        },
+                                        "ownerType": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "namespace": {
+                                          "type": "string"
+                                        },
+                                        "extension": {
+                                          "type": "string"
+                                        },
+                                        "s3KeyOriginal": {
+                                          "type": "string"
+                                        },
+                                        "userID": {
+                                          "type": "number",
+                                          "nullable": true
+                                        },
+                                        "spaceID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "documentID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "nodeID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "size": {
+                                          "type": "number"
+                                        },
+                                        "mimetype": {
+                                          "type": "string"
+                                        },
+                                        "metadata": {
+                                          "type": "object",
+                                          "properties": {},
+                                          "additionalProperties": true
+                                        },
+                                        "type": {
+                                          "type": "string"
+                                        },
+                                        "name": {
+                                          "type": "string"
+                                        },
+                                        "description": {
+                                          "type": "string"
+                                        }
+                                      },
+                                      "required": [
+                                        "ownerID",
+                                        "id",
+                                        "namespace",
+                                        "extension",
+                                        "s3KeyOriginal",
+                                        "size",
+                                        "mimetype"
+                                      ],
+                                      "additionalProperties": true
                                     }
                                   },
                                   "required": [
@@ -6765,7 +6908,78 @@
                                 ]
                               },
                               "image": {
-                                "$ref": "#/properties/preferences/properties/meta/properties/image"
+                                "type": "object",
+                                "properties": {
+                                  "ownerID": {
+                                    "type": "string"
+                                  },
+                                  "ownerType": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "nullable": true
+                                  },
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "namespace": {
+                                    "type": "string"
+                                  },
+                                  "extension": {
+                                    "type": "string"
+                                  },
+                                  "s3KeyOriginal": {
+                                    "type": "string"
+                                  },
+                                  "userID": {
+                                    "type": "number",
+                                    "nullable": true
+                                  },
+                                  "spaceID": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "nullable": true
+                                  },
+                                  "documentID": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "nullable": true
+                                  },
+                                  "nodeID": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "nullable": true
+                                  },
+                                  "size": {
+                                    "type": "number"
+                                  },
+                                  "mimetype": {
+                                    "type": "string"
+                                  },
+                                  "metadata": {
+                                    "type": "object",
+                                    "properties": {},
+                                    "additionalProperties": true
+                                  },
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "name": {
+                                    "type": "string"
+                                  },
+                                  "description": {
+                                    "type": "string"
+                                  }
+                                },
+                                "required": [
+                                  "ownerID",
+                                  "id",
+                                  "namespace",
+                                  "extension",
+                                  "s3KeyOriginal",
+                                  "size",
+                                  "mimetype"
+                                ],
+                                "additionalProperties": true
                               }
                             },
                             "required": [
@@ -7143,7 +7357,78 @@
                                 "image": {
                                   "allOf": [
                                     {
-                                      "$ref": "#/properties/item/properties/data/properties/avatar/anyOf/0/properties/data/properties/file"
+                                      "type": "object",
+                                      "properties": {
+                                        "ownerID": {
+                                          "type": "string"
+                                        },
+                                        "ownerType": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "namespace": {
+                                          "type": "string"
+                                        },
+                                        "extension": {
+                                          "type": "string"
+                                        },
+                                        "s3KeyOriginal": {
+                                          "type": "string"
+                                        },
+                                        "userID": {
+                                          "type": "number",
+                                          "nullable": true
+                                        },
+                                        "spaceID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "documentID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "nodeID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "size": {
+                                          "type": "number"
+                                        },
+                                        "mimetype": {
+                                          "type": "string"
+                                        },
+                                        "metadata": {
+                                          "type": "object",
+                                          "properties": {},
+                                          "additionalProperties": true
+                                        },
+                                        "type": {
+                                          "type": "string"
+                                        },
+                                        "name": {
+                                          "type": "string"
+                                        },
+                                        "description": {
+                                          "type": "string"
+                                        }
+                                      },
+                                      "required": [
+                                        "ownerID",
+                                        "id",
+                                        "namespace",
+                                        "extension",
+                                        "s3KeyOriginal",
+                                        "size",
+                                        "mimetype"
+                                      ],
+                                      "additionalProperties": true
                                     }
                                   ],
                                   "nullable": true
@@ -7186,7 +7471,78 @@
                                       ]
                                     },
                                     "image": {
-                                      "$ref": "#/properties/item/properties/data/properties/avatar/anyOf/0/properties/data/properties/file"
+                                      "type": "object",
+                                      "properties": {
+                                        "ownerID": {
+                                          "type": "string"
+                                        },
+                                        "ownerType": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "namespace": {
+                                          "type": "string"
+                                        },
+                                        "extension": {
+                                          "type": "string"
+                                        },
+                                        "s3KeyOriginal": {
+                                          "type": "string"
+                                        },
+                                        "userID": {
+                                          "type": "number",
+                                          "nullable": true
+                                        },
+                                        "spaceID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "documentID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "nodeID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "size": {
+                                          "type": "number"
+                                        },
+                                        "mimetype": {
+                                          "type": "string"
+                                        },
+                                        "metadata": {
+                                          "type": "object",
+                                          "properties": {},
+                                          "additionalProperties": true
+                                        },
+                                        "type": {
+                                          "type": "string"
+                                        },
+                                        "name": {
+                                          "type": "string"
+                                        },
+                                        "description": {
+                                          "type": "string"
+                                        }
+                                      },
+                                      "required": [
+                                        "ownerID",
+                                        "id",
+                                        "namespace",
+                                        "extension",
+                                        "s3KeyOriginal",
+                                        "size",
+                                        "mimetype"
+                                      ],
+                                      "additionalProperties": true
                                     }
                                   },
                                   "required": [
@@ -8468,6 +8824,23 @@
           }
         ],
         "responses": {
+          "200": {
+            "description": "The bundle file. With format=tsk, the file is a .tsk app kit (application/x-tsk).",
+            "content": {
+              "application/zip": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "application/x-tsk": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
           "402": {
             "description": "Payment required: the workspace plan does not include app bundle export. The body carries code \"PAYMENT_REQUIRED\" and featureId \"space.bundle.export\".",
             "content": {
@@ -8923,7 +9296,78 @@
                                 "image": {
                                   "allOf": [
                                     {
-                                      "$ref": "#/properties/item/properties/data/properties/avatar/anyOf/0/properties/data/properties/file"
+                                      "type": "object",
+                                      "properties": {
+                                        "ownerID": {
+                                          "type": "string"
+                                        },
+                                        "ownerType": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "namespace": {
+                                          "type": "string"
+                                        },
+                                        "extension": {
+                                          "type": "string"
+                                        },
+                                        "s3KeyOriginal": {
+                                          "type": "string"
+                                        },
+                                        "userID": {
+                                          "type": "number",
+                                          "nullable": true
+                                        },
+                                        "spaceID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "documentID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "nodeID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "size": {
+                                          "type": "number"
+                                        },
+                                        "mimetype": {
+                                          "type": "string"
+                                        },
+                                        "metadata": {
+                                          "type": "object",
+                                          "properties": {},
+                                          "additionalProperties": true
+                                        },
+                                        "type": {
+                                          "type": "string"
+                                        },
+                                        "name": {
+                                          "type": "string"
+                                        },
+                                        "description": {
+                                          "type": "string"
+                                        }
+                                      },
+                                      "required": [
+                                        "ownerID",
+                                        "id",
+                                        "namespace",
+                                        "extension",
+                                        "s3KeyOriginal",
+                                        "size",
+                                        "mimetype"
+                                      ],
+                                      "additionalProperties": true
                                     }
                                   ],
                                   "nullable": true
@@ -8966,7 +9410,78 @@
                                       ]
                                     },
                                     "image": {
-                                      "$ref": "#/properties/item/properties/data/properties/avatar/anyOf/0/properties/data/properties/file"
+                                      "type": "object",
+                                      "properties": {
+                                        "ownerID": {
+                                          "type": "string"
+                                        },
+                                        "ownerType": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "namespace": {
+                                          "type": "string"
+                                        },
+                                        "extension": {
+                                          "type": "string"
+                                        },
+                                        "s3KeyOriginal": {
+                                          "type": "string"
+                                        },
+                                        "userID": {
+                                          "type": "number",
+                                          "nullable": true
+                                        },
+                                        "spaceID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "documentID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "nodeID": {
+                                          "type": "string",
+                                          "minLength": 1,
+                                          "nullable": true
+                                        },
+                                        "size": {
+                                          "type": "number"
+                                        },
+                                        "mimetype": {
+                                          "type": "string"
+                                        },
+                                        "metadata": {
+                                          "type": "object",
+                                          "properties": {},
+                                          "additionalProperties": true
+                                        },
+                                        "type": {
+                                          "type": "string"
+                                        },
+                                        "name": {
+                                          "type": "string"
+                                        },
+                                        "description": {
+                                          "type": "string"
+                                        }
+                                      },
+                                      "required": [
+                                        "ownerID",
+                                        "id",
+                                        "namespace",
+                                        "extension",
+                                        "s3KeyOriginal",
+                                        "size",
+                                        "mimetype"
+                                      ],
+                                      "additionalProperties": true
                                     }
                                   },
                                   "required": [
@@ -9248,7 +9763,9 @@
   ],
   "security": [
     {
-      "oAuthAuthorizationCode": [],
+      "oAuthAuthorizationCode": []
+    },
+    {
       "personalAccessToken": []
     }
   ]

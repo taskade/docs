@@ -127,16 +127,6 @@ Put a lead research agent, a qualification agent, and an outreach agent in one t
 * **Do a test of each agent first.** Make sure that each agent works well alone before you add it to a team.
 * **Use clear team names.** "Customer Success Team" is better than "Team 1." Clear names help you and your teammates pick the correct team.
 
-## Start with one prompt
-
-Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
-* **Sales pipeline dashboard:** [Build a sales pipeline dashboard with deals, stages, amounts and close dates. Show what is likely to close this quarter and which deals need a follow-up.](https://www.taskade.com/create?prompt=Build+a+sales+pipeline+dashboard+with+deals%2C+stages%2C+amounts+and+close+dates.+Show+what+is+likely+to+close+this+quarter+and+which+deals+need+a+follow-up.)
-* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
-
 ## Clone a ready app
 
 Clone a full app with its agents and automations from the Taskade App Factory. Then change it to fit your work.

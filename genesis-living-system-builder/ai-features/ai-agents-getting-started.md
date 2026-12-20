@@ -626,16 +626,6 @@ Turn your AI agents into business apps. One prompt makes one app. Your workspace
 * [**Genesis Getting Started →**](../genesis/getting-started.md) - Build your first app in 5 minutes
 * [**Genesis Examples →**](../genesis/examples-and-templates.md) - See apps that other people built
 
-### Start with one prompt
-
-Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
-* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
-* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
-
 ### Clone a ready app
 
 Clone a full app with its agents and automations from the Taskade App Factory. Then change it to fit your work.

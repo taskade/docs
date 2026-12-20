@@ -80,11 +80,13 @@ Taskade Genesis turns one prompt into a live, hosted app with its own data, AI a
 
 ## Start with one prompt
 
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+Open a prompt in Taskade. Change the words to fit your work.
 
-* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
-* **KPI dashboard with an AI agent:** [Build a KPI dashboard for my business with sales, costs, and active customers, add an AI agent that explains what changed this week, and email me a summary every Monday.](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
-* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+* **CRM with an AI agent.** Tracks leads and deals, and an AI agent flags weekly follow-ups. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **KPI dashboard with an AI agent.** Shows sales, costs and customers, and an AI agent explains changes. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+KPI+dashboard+for+my+business+with+sales%2C+costs%2C+and+active+customers%2C+add+an+AI+agent+that+explains+what+changed+this+week%2C+and+email+me+a+summary+every+Monday.)
+* **Team wiki.** Holds team knowledge, with search, versions and an AI answer agent. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
+
+[See all starter prompts](../space-apps-guide/genesis-prompt-library.md)
 
 ## Clone a ready app
 

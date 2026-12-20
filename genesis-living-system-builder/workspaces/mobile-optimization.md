@@ -651,15 +651,7 @@ Taskade is cloud-based and needs a live internet connection to open your workspa
 * **Memory Cleanup** - Automatic release of unused memory (garbage collection)
 * **Resource Optimization** - Efficient use of images and data
 
-## Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Meeting scheduler:** [Build a meeting scheduler where people pick a time from my open slots. Include an admin view of my upcoming meetings.](https://www.taskade.com/create?prompt=Build+a+meeting+scheduler+where+people+pick+a+time+from+my+open+slots.+Include+an+admin+view+of+my+upcoming+meetings.)
-* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
-* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
-
-To get a layout for small screens, add "for phones" to the prompt.
+To get a layout for small screens, add "for phones" to your Taskade Genesis prompt.
 
 ## Clone a ready app
 

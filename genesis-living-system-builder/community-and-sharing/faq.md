@@ -421,14 +421,6 @@ See our [Best Practices guide](best-practices.md) for detailed examples.
 
 **Ready to build?** [Open Taskade Genesis in your workspace →](https://taskade.com)
 
-## Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
-* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
-* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
-
 ## Clone a ready app
 
 Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), then ask Taskade EVE to change it. A clone copies the app code, projects, AI agents and automations, but never connected accounts or secrets. A PRO App Kit needs a paid plan.

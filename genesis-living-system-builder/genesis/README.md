@@ -38,11 +38,13 @@ See templates: [Living System Examples & Templates](examples-and-templates.md).
 
 ## Start with one prompt
 
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+Open a prompt in Taskade. Change the words to fit your work.
 
-* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
-* **CRM with an AI agent:** [Build a CRM for my business that tracks every lead and deal, add an AI agent that tells me which deals need a follow-up, and email me that list every Monday morning.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
-* **Business dashboard:** [Build a business dashboard showing monthly income, expenses and unpaid invoices. Include charts and a monthly summary.](https://www.taskade.com/create?prompt=Build+a+business+dashboard+showing+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+* **Business app.** Asks what you need, then adds projects, agents and automations. [Open in Taskade](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **CRM with an AI agent.** Tracks leads and deals, and an AI agent flags weekly follow-ups. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+that+tracks+every+lead+and+deal%2C+add+an+AI+agent+that+tells+me+which+deals+need+a+follow-up%2C+and+email+me+that+list+every+Monday+morning.)
+* **Business dashboard.** Shows monthly income, expenses, unpaid invoices and charts. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+business+dashboard+that+shows+monthly+income%2C+expenses+and+unpaid+invoices.+Include+charts+and+a+monthly+summary.)
+
+[See all starter prompts](../space-apps-guide/genesis-prompt-library.md)
 
 ## Clone a ready app
 

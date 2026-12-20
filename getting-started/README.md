@@ -129,11 +129,13 @@ On a new app, Taskade saves each change as a draft. Visitors see a change only a
 
 ### Start with one prompt
 
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+Open a prompt in Taskade. Change the words to fit your work.
 
-* **CRM:** [Build a CRM for my business with leads, deals and follow-up dates. Include a sales pipeline and a way to track my next action for each customer.](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
-* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
-* **Store manager:** [Build a store manager with products, orders, inventory levels and low-stock alerts.](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+* **CRM.** Tracks leads, deals, follow-up dates and a sales pipeline. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+CRM+for+my+business+with+leads%2C+deals+and+follow-up+dates.+Include+a+sales+pipeline+and+a+way+to+track+my+next+action+for+each+customer.)
+* **Salon booking app.** Saves bookings, writes prep notes and emails a daily schedule. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
+* **Store manager.** Tracks products, orders and stock, with low-stock alerts. [Open in Taskade](https://www.taskade.com/create?prompt=Build+a+store+manager+with+products%2C+orders%2C+inventory+levels+and+low-stock+alerts.)
+
+[See all starter prompts](../genesis-living-system-builder/space-apps-guide/genesis-prompt-library.md)
 
 ### Clone a ready app
 

@@ -94,7 +94,7 @@ A connected client can read your workspace and make changes in it.
 | App source | Edit the source files of your Taskade Genesis app | [Browse & app editing](#browse-and-app-editing) |
 | Automations | Run an automation that is On and starts with the **Agent Tool** trigger ("When asked"), and read its run history | [Run automations](#run-automations) |
 | Automation settings | Turn an automation on or off, and change the values of the fields of its steps | [Change automations](#change-automations) |
-| New automations | Create an automation that starts Off, with a start and a line of steps. Add a step at the end of an automation that is Off | [Create automations](#create-automations) |
+| New automations | Create an automation that starts Off, with a start and a line of steps. Add one step to an automation that is Off: an integration step, a filter, a branch, a loop, a wait, or an approval. The step goes at the end of the automation, or at the end of a loop or a branch path | [Create automations](#create-automations) |
 | Taskade EVE | Ask Taskade EVE to build a new app or to change an app, and follow the build. Nothing runs until the user approves the request in Taskade | [Build with Taskade EVE](#build-with-taskade-eve) |
 | App kits | Find an App Kit and copy it into a workspace as a new app. List the App Kits that you published, and publish a new version | [App kits](#app-kits) |
 | App access | Read who can use each list of an app, list the accounts of an app, and set whether anyone can sign up | [App access and sign-in](#app-access-and-sign-in) |
@@ -106,7 +106,7 @@ Some work stays in the Taskade app or in another API.
 
 | The hosted server cannot | Use instead |
 | --- | --- |
-| Add a branch or a loop to an automation, remove or move a step, connect an account, or pick a different start | Taskade EVE, or the automation in Taskade. `create_automation` and `add_automation_step` build one line of integration steps (see [Create automations](#create-automations)). `switch_automation` and `edit_automation` turn an automation on or off and change the fields that a read shows (see [Change automations](#change-automations)) |
+| Remove or move a step, connect an account, or pick a different start | Taskade EVE, or the automation in Taskade. `create_automation` builds one line of integration steps. `add_automation_step` adds one step, and that step can be a filter, a branch, a loop, a wait, or an approval (see [Create automations](#create-automations)). `switch_automation` and `edit_automation` turn an automation on or off and change the fields that a read shows (see [Change automations](#change-automations)) |
 | Publish an app that is not live yet | The **Publish** menu of the app in Taskade. To build a new app or change an app, `build_app` asks Taskade EVE (see [Build with Taskade EVE](#build-with-taskade-eve)). `clone_kit` copies an App Kit as a new app, and the copy starts as a draft (see [App kits](#app-kits)). MCP edits the source of an existing app, and an edit to a live app can go live on its own (see [Tips and gotchas](#tips-and-gotchas)). `publish_kit_version` releases a new version of a kit you already published |
 | Open a list of an app to more people, or set any access other than signed-in users only | The **Publish** menu of the app in Taskade, under **Who can use this app's data**. `app_access` reads the setting of each list, and `set_app_list_private` can make one list readable by signed-in users only (see [App access and sign-in](#app-access-and-sign-in)) |
 | Change the role of an app account, turn an account off or on, or add a person | **App users** in Taskade. `app_users` lists the accounts and sets the sign-up mode (see [App access and sign-in](#app-access-and-sign-in)) |
@@ -459,12 +459,14 @@ These tools create an automation, or add a step to one, with the integrations th
 | --- | --- |
 | `list_automation_pieces` | List the integrations that an automation can use, and whether each one needs a connected account. Pass `piece` to read the starts (triggers) and steps (actions) of one integration, each with its fields |
 | `create_automation` | Create a new automation that is Off. Pass `spaceId`, `name`, an optional `start`, and `steps` in run order, up to 20 in one call. With no `start`, the automation starts **When asked**, so `run_flow` can run it when it is On |
-| `add_automation_step` | Add one step at the end of an automation that is Off. Pass `spaceId`, the `flowId` from `list_automations`, and `step` |
+| `add_automation_step` | Add one step to an automation that is Off, at its end or at the end of a loop or a branch path. Pass `spaceId`, the `flowId` from `list_automations`, and `step`. A step is an integration step or a `type`: `filter`, `branch`, `loop`, `wait`, or `approval`. For a loop or a branch path, also pass `parentStepId`, and `path` for a branch |
 
 The result names each part that the user must finish in Taskade before the automation can turn on (`toTurnOn`), and each step whose account the user must connect (`needsAccount`). Then turn the automation on with `switch_automation`, after the user says yes.
 
 * A connected account and a secret field are set in Taskade, and so is a field that you leave out.
-* The tools build one line of integration steps. To put a step inside a branch or a loop, or to remove a step, open the automation in Taskade.
+* `create_automation` builds one line of integration steps. `add_automation_step` can also add a filter, a branch, a loop, a wait, or an approval step.
+* To add a step at the end of a loop or a branch path, pass `parentStepId`. It is the name of the loop or the branch. For a branch, also pass `path`.
+* To remove or move a step, open the automation in Taskade.
 * `add_automation_step` refuses an automation that is On. Turn it off with `switch_automation`, add the step, then turn it on again.
 
 ### Build with Taskade EVE

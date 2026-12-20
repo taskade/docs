@@ -235,7 +235,9 @@ Open an action step and check **Retry if this step fails**. Select how long to *
 This option helps when a connected app is busy or down for a few minutes. A bad input or a broken connection still fails at once. Retries can delay later runs of the same automation. A step that sends a message can send it two times. An agent step does not have this option.
 
 #### **Pause for a person**
-Add a **Wait for approval** step. The run waits until a teammate approves or rejects it. A rejection stops the run.
+Add a **Wait for approval** step. The run waits until a teammate approves or rejects it. By default, the run stops at a rejection.
+
+To act on a rejection, set **If they reject** to **Go on to the next step**. Then add a **Branch** step below the approval. In its **If** path, check that the `approved` value of the approval step is `true`. In the **Otherwise** path, add the steps for a rejection.
 
 #### **Context-Aware Error Classification**
 To send the flow on a different path after a step that can fail, add a **Branch** step after it. To end a run on purpose when the data is wrong, use **Stop and mark as failed**.
@@ -304,14 +306,6 @@ You do not have to build each flow step by step. Taskade can make an automation 
 * **Generated flows**: A generated flow is a normal automation. You can open it in the flow editor and change its triggers, actions, and conditions.
 
 ---
-
-## Start with one prompt
-
-Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Overdue invoice automation:** [Build an automation that runs every morning at 8am. For each invoice more than 7 days past due, draft a reminder, a firmer one if it is over 30 days late, and ask me to approve it before it goes out.](https://www.taskade.com/create?prompt=Build+an+automation+that+runs+every+morning+at+8am.+For+each+invoice+more+than+7+days+past+due%2C+draft+a+reminder%2C+a+firmer+one+if+it+is+over+30+days+late%2C+and+ask+me+to+approve+it+before+it+goes+out.)
-* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
-* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
 
 ## Clone a ready app
 

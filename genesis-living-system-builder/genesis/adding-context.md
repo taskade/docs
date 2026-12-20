@@ -117,14 +117,6 @@ Context files teach Taskade Genesis about your business. Uploads from your users
 
 These files arrive with the submission. They go to the same Media tab as your context files. A **Turn a file into text** step in an automation can then read the words, also from a scan or a phone photo. Each file that a person sends through a published app can be up to 10 MB.
 
-### Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **Team wiki:** [Build a smart wiki for my team with search, versioning, and an AI answer agent](https://www.taskade.com/create?prompt=Build+a+smart+wiki+for+my+team+with+search%2C+versioning%2C+and+an+AI+answer+agent)
-* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
-* **Maintenance tracker:** [Build a maintenance tracker with assets, service dates, costs and a weekly schedule. Show what is overdue and what is due this week.](https://www.taskade.com/create?prompt=Build+a+maintenance+tracker+with+assets%2C+service+dates%2C+costs+and+a+weekly+schedule.+Show+what+is+overdue+and+what+is+due+this+week.)
-
 To add context, attach your files to the prompt before you send it. New to Taskade Genesis? Read [Getting Started](getting-started.md).
 
 ### Clone a ready app

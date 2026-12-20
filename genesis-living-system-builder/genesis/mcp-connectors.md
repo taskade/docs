@@ -89,7 +89,7 @@ Each saved edit starts a new build of the app. If the app uses **Auto Publishing
 
 Your AI tool can also ask Taskade EVE to build a new app or to change an app. Taskade shows the request on a card in your open Taskade tab. Nothing runs until you click **Run**, or until you choose **Always allow** for that AI tool in the tab. The build spends AI credits, the same as a message that you type to Taskade EVE.
 
-You must do some app jobs in Taskade. To publish an app that is not live yet, or to change who can use the data of an app, use the **Publish** menu of the app. To put a step inside a branch or a loop of an automation, or to connect an account, open the automation in Taskade.
+You must do some app jobs in Taskade. To publish an app that is not live yet, or to change who can use the data of an app, use the **Publish** menu of the app. To remove or move a step of an automation, or to connect an account, open the automation in Taskade.
 
 ## Plans and Credits
 

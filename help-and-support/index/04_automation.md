@@ -227,7 +227,7 @@ Every Monday at 9 AM:
 
 ### Approvals and Failed Steps
 
-* **Wait for approval**: The run stops until a teammate approves or rejects it. A rejection stops the run.
+* **Wait for approval**: The run stops until a teammate approves or rejects it. By default, the run stops at a rejection. With **If they reject** set to **Go on to the next step**, the run continues, and a **Branch** step can act on the answer.
 * **Retry if this step fails**: The step tries again when an app is busy or down for a few minutes. You select the wait (1 to 5 minutes) and the number of tries (1 to 5).
 * **Continue if this step fails**: The run continues after a failed step, or stops at that step without a failed status.
 
@@ -284,14 +284,6 @@ Every Monday at 9 AM:
 ## Build Automations With Taskade Genesis
 
 Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Taskade Genesis builds the automations with the app, for example a Slack message for each new booking.
-
-### Start with one prompt
-
-Each link opens Taskade with the prompt filled in. Change the words to fit your work.
-
-* **CRM with daily follow-ups:** [Build a CRM with leads, deals, a Last contacted date and a sales pipeline. Every morning at 8am, list leads with no contact in 7 days and have an agent draft a follow-up for each one.](https://www.taskade.com/create?prompt=Build+a+CRM+with+leads%2C+deals%2C+a+Last+contacted+date+and+a+sales+pipeline.+Every+morning+at+8am%2C+list+leads+with+no+contact+in+7+days+and+have+an+agent+draft+a+follow-up+for+each+one.)
-* **Agency client portal:** [Build a client portal for my agency with clients, invoices and project milestones. Every Friday at 4pm, draft a weekly status update for each active client and ask me to approve it.](https://www.taskade.com/create?prompt=Build+a+client+portal+for+my+agency+with+clients%2C+invoices+and+project+milestones.+Every+Friday+at+4pm%2C+draft+a+weekly+status+update+for+each+active+client+and+ask+me+to+approve+it.)
-* **Salon booking app:** [Build a salon booking app. Save each booking, have an agent write a prep note for each one, and every evening at 6pm email me tomorrow's appointments.](https://www.taskade.com/create?prompt=Build+a+salon+booking+app.+Save+each+booking%2C+have+an+agent+write+a+prep+note+for+each+one%2C+and+every+evening+at+6pm+email+me+tomorrow%27s+appointments.)
 
 ### Clone a ready app
 

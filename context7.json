@@ -5,6 +5,7 @@
   "projectTitle": "Taskade Docs",
   "description": "Taskade is a workspace for projects, AI agents and automations. Taskade Genesis builds a running app from one prompt. This repository holds the product guides and the developer guides for the REST API, webhooks and the MCP server.",
   "excludeFolders": ["changelog", "updates-and-timeline", "contributing", ".gitbook", ".github"],
+  "excludeFiles": ["SECURITY.md", "contributing.md", "LICENSE"],
   "rules": [
     "The developer docs with the current API reference are at https://www.taskade.com/docs. An index for agents is at https://www.taskade.com/docs/llms.txt.",
     "The REST API reference is at https://www.taskade.com/docs/rest. Send a personal access token for a script, or an OAuth 2.0 token for an app that acts for other users.",
