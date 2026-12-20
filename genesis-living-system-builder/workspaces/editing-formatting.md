@@ -5,7 +5,7 @@ description: >-
 
 # Editing & Formatting
 
-Editing and formatting in Taskade covers task formats such as headings, checkboxes and numbered items, text styles, add-ons, the slash command menu and keyboard shortcuts.
+Turn a plain list into a clear plan. Make a line a heading, a checkbox or a numbered step, then give it a due date, an assignee or a comment.
 
 ---
 

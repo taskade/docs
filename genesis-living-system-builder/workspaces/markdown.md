@@ -5,7 +5,7 @@ description: >-
 
 # Markdown Support
 
-Taskade reads Markdown in the project editor, chat, comments, AI agent chat, import and export, Taskade Genesis context and the Quick Add widget.
+Type `#`, `-` or `[]` and a space at the start of a line, and Taskade turns the line into a heading, a bullet or a checkbox. You can also import a `.md` file as a project and export a project as a `.md` file.
 
 ---
 
@@ -187,7 +187,7 @@ Clone an App Kit, then export any of its projects as a `.md` file. Browse more A
 
 ### Can I import a Markdown file as a Taskade project?
 
-Yes. Open the **Projects** tab, click **Import** and drag your `.md` files into the dropzone. To paste Markdown, select **Paste Text & Markdown**.
+Yes. Open the **Projects** tab, click **Import**, click **Or import from**, then click **Markdown**. Paste your text or pick your `.md` files, then click **Import**. This import uses no AI and no AI credits, on every plan. The **Import with AI** tab also takes `.md` files, tidies the text with AI first and uses AI credits.
 
 ### How do I export a Taskade project as Markdown?
 

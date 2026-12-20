@@ -1,11 +1,13 @@
 ---
 description: >-
-  A Taskade workspace holds your projects, apps, AI agents, automations and members. Create a workspace, give each member a role and manage apps, SSO and plans.
+  A Taskade workspace holds the members, projects, AI agents, automations and apps of one team, and sets the plan, the roles and the sign-in rules for them.
 ---
 
 # Workspaces: Living DNA Control
 
-A Taskade workspace is the top-level container for your projects, apps, AI agents, automations and members. This page shows how to create and manage one. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+Invite your team, give each person a role, and keep all of its work in one place. This page shows how to create a workspace, organize it with apps, and manage its members, security and plan.
+
+Each workspace is also the base of your Taskade Genesis apps. Projects hold the data, AI agents read it, automations act on it, and an app shows it to the people who use it. You describe the app in one prompt, and Taskade Genesis builds it with its projects, agents and automations. You can share the app with a link, put it on your own custom domain (Starter and up), let visitors sign in, or start from a ready App Kit. Read the [Taskade Genesis overview](../genesis/README.md) for the full picture.
 
 Workspaces are the containers that organize your teams, projects, and resources in Taskade. Each workspace creates an isolated collaborative environment with dedicated members, customizable settings, granular permission controls, and advanced enterprise capabilities. To see how workspaces fit alongside the full set of [Taskade features](https://www.taskade.com/features), explore the complete product overview.
 
@@ -54,8 +56,8 @@ The plan on a workspace sets how many members it includes:
 | Plan (use case) | Members | Features |
 | --- | --- | --- |
 | **Free** (individuals) | 2 | Core features, unlimited projects |
-| **Starter** (individuals, tiny teams) | 3 | Premium integrations in automations |
-| **Pro** (small teams) | 10 | Custom domains, AI Teams, automation webhooks |
+| **Starter** (individuals, tiny teams) | 3 | Premium integrations in automations, custom domains (up to 3) |
+| **Pro** (small teams) | 10 | Custom domains (up to 10), AI Teams, automation webhooks |
 | **Business** (departments, companies) | Unlimited | SSO/SAML, app analytics |
 | **Max** (larger teams) | Unlimited | SSO/SAML, more AI credits |
 | **Enterprise** (large organizations) | Unlimited | SCIM provisioning, SSO/SAML |
@@ -74,14 +76,14 @@ Taskade replaced team folders with apps. Each app has its own members, access le
 Organization Level
 ├── 🏢 Workspace (Top-level container)
 │   ├── 🏠 Home Space (Default, cannot be deleted)
-│   ├── 📁 Team Folder A (Client projects)
+│   ├── 📁 App A (Client projects)
 │   │   ├── 📄 Project 1
 │   │   ├── 📄 Project 2
 │   │   └── 🤖 AI Agent
-│   ├── 📁 Team Folder B (Internal projects)
+│   ├── 📁 App B (Internal projects)
 │   │   ├── 📄 Project 3
 │   │   └── 📊 Dashboard
-│   └── 📁 Team Folder C (Marketing campaigns)
+│   └── 📁 App C (Marketing campaigns)
 │       ├── 📄 Project 4
 │       └── 📋 Template Library
 ```

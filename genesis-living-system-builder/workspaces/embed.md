@@ -5,7 +5,7 @@ description: >-
 
 # Embed Taskade
 
-Taskade embeds put a project or a Taskade Genesis app on any website with an iframe, and show outside content inside a project.
+Show your work where your readers already are. Copy one embed code from Taskade, paste it into your website, blog or help center, and the page shows your live project or app.
 
 ---
 
@@ -13,7 +13,7 @@ Taskade embeds put a project or a Taskade Genesis app on any website with an ifr
 
 You can embed a full Taskade project on your website or blog. When you change the project, your visitors **see the change at once**. You can also embed external content inside Taskade projects.
 
-> **Taskade Genesis connection:** Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Taskade Genesis apps can be embedded on any website using iframe. Published apps also support custom domains on Pro and up. See [Publish and Clone Your Apps](../community-and-sharing/publish-and-clone.md).
+> **Taskade Genesis connection:** Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Taskade Genesis apps can be embedded on any website using iframe (a frame that shows one web page inside another). Published apps also support custom domains on Starter and up. See [Publish and Clone Your Apps](../community-and-sharing/publish-and-clone.md).
 
 ---
 
@@ -106,7 +106,7 @@ Taskade Genesis apps can be embedded on any website:
 |---|---|---|
 | **iframe embed** | Copy the embed code from the Publish settings | All plans |
 | **Direct link** | Share the published app URL | All plans |
-| **Custom domain** | Point your domain to the app (CNAME) | Pro+ |
+| **Custom domain** | Point your domain to the app (CNAME) | Starter and up |
 
 <figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-03-embed-apps-anywhere.gif" alt="Outline of an app built with Taskade Genesis that changes its layout from phone width to tablet width to desktop width"><figcaption><p>The illustration shows one app layout at phone, tablet and desktop widths.</p></figcaption></figure>
 
@@ -149,7 +149,7 @@ Yes. The embed code carries the share token of the project. If you regenerate or
 
 ### Can I put a Taskade Genesis app on my own domain?
 
-Yes, on Pro and up. Pro includes up to 10 custom domains, and Business and up have no limit. See [Put Your App on Your Own Domain](../space-apps-guide/custom-domains.md).
+Yes, on Starter and up. Starter includes up to 3 custom domains, Pro includes up to 10, and Business and up have no limit. See [Put Your App on Your Own Domain](../space-apps-guide/custom-domains.md).
 
 ---
 

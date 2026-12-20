@@ -9,9 +9,9 @@ description: >-
 
 ## Overview
 
-Taskade works for teams of all sizes. This guide shows ways to organize your workspace, from small teams to large companies. It also shows the AI features that help teams.
+Give each team in your company its own place in Taskade, with its projects, its AI agents and the right access for each person. This guide shows ways to organize your workspace, from small teams to large companies. It also shows the AI features that help teams.
 
-> **Taskade Genesis hint:** Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Teams that use Genesis apps can give every department custom internal tools, dashboards, and client portals — all connected to the same Workspace DNA.
+> **Taskade Genesis hint:** Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Teams that use Taskade Genesis apps can give every department custom internal tools, dashboards, and client portals, all connected to the same Workspace DNA.
 
 ---
 

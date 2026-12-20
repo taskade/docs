@@ -20,7 +20,7 @@ description: >-
 #### **iOS & Android Apps**
 
 * **Core features** of the web app: workspaces, multiple project views, AI, and real-time collaboration (some desktop features are not yet on mobile)
-* **Real-time sync** across devices (Taskade needs an internet connection. There is no offline editing mode.)
+* **Real-time sync** across devices (Taskade needs an internet connection to open your work. In the web app, edits that you make while the connection drops save when it comes back.)
 * **Push notifications** for real-time updates and alerts
 * **Camera integration** to scan documents and upload photos
 * **Home-screen widgets**: Quick Add, My Tasks, Recent, Starred, and Shortcuts for your AI agents
@@ -623,7 +623,7 @@ Results:
 
 ### **Connectivity and Sync**
 
-Taskade is cloud-based and needs a live internet connection. There is no offline editing mode on mobile. Quick Add cannot send a task while your phone is offline.
+Taskade is cloud-based and needs a live internet connection to open your workspaces and projects. In the web app, if the connection drops while a project is open, Taskade keeps your edits in List, Board, Table and Docs views and saves them when the connection comes back. Quick Add cannot send a task while your phone is offline.
 
 * **Real-time sync** - Changes appear on every device and for every collaborator as you make them
 * **After a dropped connection** - Reconnect, then make sure that your latest changes appear in the project. See [No Internet Connection](https://www.taskade.com/learn/account/offline)
@@ -678,7 +678,7 @@ Yes. Taskade has apps for iOS and Android, and you can also install Taskade from
 
 ### Does the Taskade mobile app work offline?
 
-No. Taskade needs a live internet connection, and there is no offline editing mode on mobile. Quick Add cannot send a task while your phone is offline.
+No. Taskade needs a live internet connection to open your workspaces and projects. In the web app, if the connection drops while a project is open, Taskade keeps your edits in List, Board, Table and Docs views and saves them when the connection comes back. Quick Add cannot send a task while your phone is offline.
 
 ### What does the Taskade mobile app show after I sign in?
 

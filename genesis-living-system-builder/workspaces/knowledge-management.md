@@ -5,7 +5,7 @@ description: >-
 
 # Knowledge Organization
 
-Taskade AI agent knowledge management covers how to add, organize, refresh and review the files, links, videos and projects that each agent answers from.
+Give each AI agent the facts of your work, so that it answers from your own files, links, videos and projects.
 
 This page shows how to add, sort, and maintain the knowledge that your AI agents answer from. Knowledge is the set of files, links, and projects on the **Knowledge** tab of an agent.
 

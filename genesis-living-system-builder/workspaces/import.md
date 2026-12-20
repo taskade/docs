@@ -5,6 +5,8 @@ description: >-
 
 # Import
 
+Bring your notes, documents and task lists into Taskade. Import a Markdown file, a Todoist export, a PDF or a spreadsheet, and Taskade turns it into a project that your team and your AI agents can work on.
+
 ---
 
 ## Import Markdown
@@ -25,6 +27,10 @@ You can quickly create new Taskade projects from Markdown (.md) files. The impor
 4. **Option A:** Drag and drop `.md` files into the import box
 5. **Option B:** Click **Paste Text & Markdown** to paste content directly
 6. Click **Import** to finish
+
+{% hint style="info" %}
+**Import with no AI:** To import Markdown with no AI step and no AI credits, click **Or import from** at the bottom of the Import dialog, then click **Markdown**. To move a Todoist project, export it from Todoist as a CSV file, then click **Or import from** > **Todoist** and pick the file. See [Import Markdown](https://www.taskade.com/learn/import/markdown) and [Import from Todoist](https://www.taskade.com/learn/import/todoist).
+{% endhint %}
 
 #### Supported Import Formats
 
@@ -125,7 +131,7 @@ Create `.md` files directly in Taskade and use them as project sources:
 
 You can use a PDF in Taskade in three ways. Convert it to a structured project, use it as AI agent knowledge, or add it as context for an AI project. Automation flows can also read PDFs with the `pdf.convertToText` action.
 
-> **Genesis connection:** Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Upload PDFs as Genesis context to create apps that match your existing documents, forms, and processes.
+> **Taskade Genesis connection:** Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Upload PDFs as context for Taskade Genesis to create apps that match your existing documents, forms, and processes.
 
 ---
 
@@ -200,7 +206,7 @@ Gmail and Slack are premium integrations, so this example flow needs a paid plan
 
 ## Use Imported Files in a Taskade Genesis App
 
-The **Media** tab of an app holds the files that you upload. Ask Taskade EVE to use them when it builds or changes the app. To learn which files help most, read [Adding Genesis Context](../genesis/adding-context.md). To give the same files to an AI agent, read [Agent Knowledge](../ai-features/agent-knowledge.md).
+The **Media** tab of an app holds the files that you upload. Ask Taskade EVE to use them when it builds or changes the app. To learn which files help most, read [Adding Context](../genesis/adding-context.md). To give the same files to an AI agent, read [Agent Knowledge](../ai-features/agent-knowledge.md).
 
 <figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-01-28-manage-files-with-ai.gif" alt="An app builder chat that reads the image files in the Media tab of a portfolio app and lists which ones can go on the page"><figcaption><p>Ask the app builder to use the files in your Media tab, and it finds them for you. The screen can look different in the current app.</p></figcaption></figure>
 
@@ -228,7 +234,7 @@ Find more apps in the [Taskade App Factory](https://www.taskade.com/apps).
 
 ### Does an import use AI credits?
 
-**Import with AI** tidies the text with AI first, so it uses AI credits. A paste of Markdown into an open project converts the text with no AI and no AI credits, on every plan.
+Only **Import with AI** uses AI credits, because it tidies the text with AI first. The **Markdown** import, the **Todoist** import and a paste of Markdown into an open project use no AI and no AI credits, on every plan.
 
 ### Can I upload a PDF or Word file on the Free plan?
 
@@ -240,7 +246,7 @@ The largest file is 10 MB on Free, 100 MB on Starter, 250 MB on Pro, and 500 MB 
 
 ### Can I import my work from Notion or another app?
 
-Yes. Export the pages from the other app as Markdown and the databases as CSV, then drop the files into the **Import** box. Read [How do I import from other platforms?](https://help.taskade.com/en/articles/8958647-how-do-i-import-from-other-platforms)
+Yes. Export the pages from the other app as Markdown and the databases as CSV, then drop the files into the **Import** box. Todoist has its own import: click **Or import from** > **Todoist** in the **Import** box. Read [How do I import from other platforms?](https://help.taskade.com/en/articles/8958647-how-do-i-import-from-other-platforms)
 
 ---
 

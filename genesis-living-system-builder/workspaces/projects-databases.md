@@ -9,7 +9,7 @@ description: >-
 
 ## Overview
 
-Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+Keep the data of your work and your apps in Taskade projects. Each project works as a database with rows, custom fields and views. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations, and it keeps that data in projects.
 
 Projects & Databases are the **Memory pillar** of your Workspace DNA — one of three pillars (Memory/Projects, Intelligence/Agents, Execution/Automations) forming the [Tree of Life architecture](../genesis/how-genesis-works.md#the-tree-of-life-architecture). They store, structure, and persist the information that powers every Taskade Genesis app, AI agent, and automation flow.
 
@@ -98,7 +98,8 @@ You can also create databases manually:
 | **DateTime** | Deadlines, timestamps, schedules | Due date, appointment time | Date only, date + time; Table view footers can aggregate Earliest / Latest / Range |
 | **Select** | Single-choice categories | Status, priority, category | Color-coded options |
 | **Relationship** | Link to a record in another project | Order → Customers project, Lead → Deals project | Shows the linked project |
-| **Password** | Sensitive values, such as app user passwords | Sign-in password | Stored as a one-way hash; nobody can read the value back |
+| **Yes / No** | One on-or-off value for each row | Paid, Signed | Click a cell to switch it |
+| **Password** | Kept in projects that already have a Password column. New fields cannot use this type | Older stored passwords | Stored as a one-way hash; nobody can read the value back |
 
 For a team member, use the built-in **Assignee** field. For several labels on one record, use tags (`#tag`).
 
@@ -253,7 +254,7 @@ Projects are unlimited on every Taskade plan, Free included. The Free plan sets 
 
 ### Which field types can a Taskade project use?
 
-A Taskade project can use text, number, date, select, relationship and password fields. For a team member, use the built-in **Assignee** field. For several labels on one record, use tags.
+A Taskade project can use text, number, date, select, Yes / No and relationship fields. For a team member, use the built-in **Assignee** field. For several labels on one record, use tags.
 
 ### Can Taskade Genesis build the database for me?
 
