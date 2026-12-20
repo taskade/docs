@@ -62,6 +62,9 @@ Your workspace role sets what each tool can do:
 | Put an agent on a public link with `enable_public_agent_access` | The same permission as **Share > Public** of the agent in Taskade |
 | Read who can use the lists of an app with `app_access` | Permission to edit the app |
 | List the accounts of an app and set its sign-up mode with `app_users` | Owner of the workspace |
+| List your apps and their health with `list_my_apps` | Any member. Editor or above also sees the page files of an app |
+| List or restore the versions of an app with `app_versions` | Editor or above |
+| Export an app as a .tsk file with `export_app` | Owner or Admin of the workspace, on Pro and above |
 | Read the role instructions of an agent with `get_agent` or `inspect_space` | Permission to edit agents. Other members see the agent name and metadata |
 
 {% hint style="info" %}
