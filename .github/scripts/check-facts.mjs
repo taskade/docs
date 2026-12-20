@@ -164,6 +164,7 @@ const RULES = [
     patterns: [
       /\bmodel (picker|menu|selector)\b[^.\n]{0,20}\bshows the (current )?(credit cost|price|cost)\b/i,
       /\blook at the model picker\b/i,
+      /\b(row|model) shows its (credit cost|price|cost)\b/i,
     ],
   },
   {
@@ -171,13 +172,13 @@ const RULES = [
     fix: 'Taskade has no public GraphQL API. The public APIs are REST API v1 and the Action API v2.',
     patterns: [
       /\bREST (APIs? )?(and|or|&|\/) GraphQL\b/i,
-      /(?<!\b(no|not a|without a|without any) (public )?)\bGraphQL (API|endpoint|schema|server)s?\b/i,
+      /(?<!\b(no|not a|without a|without any|not (have|offer|expose|provide) (a|any)) (public )?)\bGraphQL (API|endpoint|schema|server)s?\b/i,
     ],
   },
   {
     id: 'approval-reject-default',
     fix: 'A rejection stops the run only by default. With **If they reject** set to **Go on to the next step**, the run continues, and a Branch step can act on the answer.',
-    patterns: [/\bA rejection stops the run\b(?!\s+by default)/],
+    patterns: [/\bA rejection stops the run\b(?!\s+(only )?by default)/],
   },
 ];
 
@@ -278,8 +279,10 @@ function selfTest() {
     'The Monthly Credits of a paid plan reset each billing cycle.',
     '* The model picker shows the current credit cost of each model before you select it.',
     'For the current cost of each request, look at the model picker in the app.',
+    '| You prefer one model | One model from **All Models**. Each row shows its credit cost and its plan badge. |',
     'The REST and GraphQL APIs give you **only the data**.',
     'Query your workspace with the Taskade GraphQL API.',
+    'Taskade does have a public GraphQL API.',
     'The run waits until a teammate approves or rejects it. A rejection stops the run.',
   ];
   const good = [
@@ -326,9 +329,13 @@ function selfTest() {
     'Downgrades take effect at the end of your current billing cycle.',
     '* The model menu shows no credit number. It marks the tiers that use more credits with **Uses more credits**.',
     'REST API v1 and the Action API v2 give you **only the data**. Taskade has no public GraphQL API.',
+    'Taskade does not have a public GraphQL API.',
+    'Taskade does not offer a GraphQL endpoint.',
     'They have no documented live-subscription client, GraphQL subscription, or WebSocket live-query layer.',
     'By default, the run stops at a rejection.',
     'A rejection stops the run by default. Set **If they reject** to **Go on to the next step** to continue.',
+    'A rejection stops the run only by default. With **If they reject** set to **Go on to the next step**, the run continues, and a Branch step can act on the answer.',
+    '| You prefer one model | One model from **All Models**. Each row shows its plan badge, if it has one. |',
   ];
   let ok = true;
   const fired = new Set();

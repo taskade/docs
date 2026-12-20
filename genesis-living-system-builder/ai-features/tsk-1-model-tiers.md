@@ -62,7 +62,7 @@ If you pin an agent or automation **to one tier**, it stays on that tier until y
 | An automation that runs many times and must be fast and cheap | **Instant** or **Standard** |
 | An agent that designs workflows, apps or complex plans | **Thinking** |
 | An agent that audits, compares data or controls other agents | **Reasoning** |
-| You tested the models and prefer one model | One model from **All Models**. Each row shows its credit cost and its plan badge, if it has one. |
+| You tested the models and prefer one model | One model from **All Models**. Each row shows its plan badge, if it has one. |
 
 If you pin an agent to **one model**, TSK-1 does not route its requests. The agent always uses that model. Each model in the picker shows the plan that it needs. Claude runs on your own API key (BYOK) in custom agents on Pro and up.
 
