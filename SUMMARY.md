@@ -181,6 +181,7 @@
 
 ## Changelog
 
+* [API and MCP Changes](updates-and-timeline/api-and-mcp-changes.md)
 * [Latest Releases](updates-and-timeline/latest-releases.md)
 * [Where to Find New Releases](updates-and-timeline/upcoming-changes.md)
 * [Changelog (2026)](updates-and-timeline/changelog-2026/README.md)
