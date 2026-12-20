@@ -11,6 +11,8 @@ description: >-
 
 With Taskade Autopilot, you type one prompt and get a full workspace. The workspace holds projects, agents and automations that work together. You do not have to build each part by hand.
 
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Start an app at [taskade.com/create](https://www.taskade.com/create).
+
 > **Taskade Genesis connection:** Autopilot makes a workspace (projects, agents and automations). Taskade Genesis also builds a **web app that you can deploy**, with a user interface, databases and hosting. Use the two together to build your full Workspace DNA.
 
 ---
@@ -131,6 +133,40 @@ After Autopilot makes your first workspace, you can add more parts to it.
 
 ---
 
+## Start with one prompt
+
+Each link opens Taskade with the prompt filled in. Change the words to fit your work.
+
+* **Business app:** [Build an app for my business. Ask me what I need, then add the projects, AI agents and automations.](https://www.taskade.com/create?prompt=Build+an+app+for+my+business.+Ask+me+what+I+need%2C+then+add+the+projects%2C+AI+agents+and+automations.)
+* **Team task manager:** [Build a task manager for my team with tasks, owners, due dates and status. Show what is due this week and what is late.](https://www.taskade.com/create?prompt=Build+a+task+manager+for+my+team+with+tasks%2C+owners%2C+due+dates+and+status.+Show+what+is+due+this+week+and+what+is+late.)
+* **Hiring pipeline:** [Build a hiring pipeline with candidate intake, stages, AI screening, and interview notes](https://www.taskade.com/create?prompt=Build+a+hiring+pipeline+with+candidate+intake%2C+stages%2C+AI+screening%2C+and+interview+notes)
+
+## Clone a ready app
+
+Clone an App Kit from the Taskade App Factory, then change it to fit your team.
+
+* [Team Capacity Planner](https://www.taskade.com/apps/all/team-capacity-planner-qttq6maivthotsm4)
+* [Neon Task Management Dashboard](https://www.taskade.com/apps/all/neon-task-management-dashboard-711t4lvklewvz1dd)
+* [Founder Follow-up CRM](https://www.taskade.com/apps/all/founder-follow-up-crm-l9iaj8eaeombmpfq)
+
+Browse more apps in the [Taskade App Factory](https://www.taskade.com/apps).
+
+## Frequently asked questions
+
+### Can I change the workspace after Taskade Autopilot makes it?
+
+Yes. Use the generators in your workspace to add automations, AI agents and projects, as the steps above show. You can also edit each part by hand.
+
+### Which plans include agent teams and automations?
+
+Agent teams (AI Teams) need Pro or above. Automations run on every plan, Free included, with 10 runs per billing period. The Free plan includes 1 AI agent. See [taskade.com/pricing](https://www.taskade.com/pricing) for the limits of each plan.
+
+### Can Autopilot automations connect to Slack and other apps?
+
+Yes. An Autopilot automation can use integrations, for example a Slack message for each daily standup. Premium integrations, such as Slack, HubSpot and Gmail, need a paid plan.
+
+---
+
 ## What's Next
 
 | Guide | What You Learn |
@@ -138,6 +174,9 @@ After Autopilot makes your first workspace, you can add more parts to it.
 | [How Genesis Works](https://www.taskade.com/learn/genesis) | Build apps from your workspace and deploy them |
 | [Workflow Generator](../automation/workflow-generator.md) | Build automations from a plain-language description |
 | [Taskade for Teams](../workspaces/teams.md) | Organize teams in your workspace |
+| [AI Agent Teams](agent-teams.md) | Make agents work together on one task |
+| [Automations Overview](../automation/README.md) | How triggers and actions run your work |
+| [Taskade Genesis Overview](../genesis/README.md) | Build a live app from one prompt |
 
 ---
 
