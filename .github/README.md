@@ -12,7 +12,7 @@ This repository is the source of [docs.taskade.com](https://docs.taskade.com), t
 | OpenAPI spec, Action API v2 (beta) | [taskade.com/api/documentation/v2/json](https://www.taskade.com/api/documentation/v2/json) |
 | Hosted MCP server (add it to your MCP client) | `https://www.taskade.com/mcp` |
 | MCP guide | [taskade.com/docs/mcp](https://www.taskade.com/docs/mcp) |
-| MCP server source | [github.com/taskade/mcp](https://github.com/taskade/mcp) |
+| MCP server package and agent plugin (open source) | [github.com/taskade/mcp](https://github.com/taskade/mcp) |
 | `llms.txt` | [taskade.com/llms.txt](https://www.taskade.com/llms.txt) |
 | Personal access tokens | [taskade.com/settings/api](https://www.taskade.com/settings/api) |
 
