@@ -29,7 +29,7 @@ The skills command installs skill files, not the server. Add `https://www.taskad
 | App Kits you can clone | An App Kit is a ready Taskade Genesis app with its projects, agents and automations. Clone a free kit, then change it by chat with Taskade EVE. Creators can also sell paid App Kits. | [Publish and clone your apps](https://docs.taskade.com/community-and-sharing/community-and-sharing/publish-and-clone) |
 | Developer platform | REST API v1 and Action API v2 accept the same personal access token or OAuth 2.0 access token. Signed webhooks send Taskade events to your app (Pro and up). | [Developer platform](https://docs.taskade.com/developers/developer-home) |
 | Hosted MCP server | Add `https://www.taskade.com/mcp` to an MCP client and sign in. The client can then work with projects, tasks, agents, automations, App Kits and app source. It can also ask Taskade EVE to build an app. | [Hosted Taskade MCP](https://docs.taskade.com/developers/workspace-mcp/genesis-app-mcp) |
-| Bring your own key | Your AI agents, Taskade EVE app builds and automation AI steps run on your own AI provider account. Your provider bills you for that AI use (Pro and up). | [Bring your own key](https://docs.taskade.com/ai-features/ai-features/bring-your-own-key) |
+| Bring your own key | Your AI agents, Taskade EVE app builds and automation AI steps run on your own AI provider account. Your provider bills you for that AI use, and Taskade adds a step fee for some steps (Pro and up). | [Bring your own key](https://docs.taskade.com/ai-features/ai-features/bring-your-own-key) |
 
 ## For AI agents
 
