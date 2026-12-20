@@ -94,7 +94,7 @@ A connected client can read your workspace and make changes in it.
 | App source | Edit the source files of your Taskade Genesis app | [Browse & app editing](#browse-and-app-editing) |
 | Automations | Run an automation that is On and starts with the **Agent Tool** trigger ("When asked"), and read its run history | [Run automations](#run-automations) |
 | Automation settings | Turn an automation on or off, and change the values of the fields of its steps | [Change automations](#change-automations) |
-| New automations | Create an automation that starts Off, with a start and a line of steps. Add a step at the end of an automation that is Off | [Create automations](#create-automations) |
+| New automations | Create an automation that starts Off, with a start and a line of steps. Add one step to an automation that is Off: an integration step, a filter, a branch, a loop, a wait, or an approval. The step goes at the end of the automation, or at the end of a loop or a branch path | [Create automations](#create-automations) |
 | Taskade EVE | Ask Taskade EVE to build a new app or to change an app, and follow the build. Nothing runs until the user approves the request in Taskade | [Build with Taskade EVE](#build-with-taskade-eve) |
 | App kits | Find an App Kit and copy it into a workspace as a new app. List the App Kits that you published, and publish a new version | [App kits](#app-kits) |
 | App access | Read who can use each list of an app, list the accounts of an app, and set whether anyone can sign up | [App access and sign-in](#app-access-and-sign-in) |
