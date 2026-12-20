@@ -584,7 +584,7 @@ You do not have to know these technical details to use the API.
 
 ### Which plan do I need for the Taskade API?
 
-The Taskade REST API v1 works on every plan, Free included. Signed webhooks need the Pro plan or higher.
+The Taskade REST API v1 works on every plan, Free included. On a Free workspace, the calls of a personal access token count in the daily limit of the hosted MCP server: writes stop at 100 a day, and reads at 200. Signed webhooks need the Pro plan or higher.
 
 ### How many personal access tokens can I create?
 

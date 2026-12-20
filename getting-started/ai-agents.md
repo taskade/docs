@@ -1,11 +1,11 @@
 ---
 description: >-
-  Connect Claude, Codex, Cursor, ChatGPT, or any MCP client to Taskade in two minutes with one URL and one sign-in. Then give your agent the Taskade skill.
+  Connect Claude, Codex, Cursor, ChatGPT or any MCP client to Taskade in two minutes with one URL and one sign-in, then give your agent the Taskade skill.
 ---
 
 # Connect an AI Agent
 
-This page shows how to connect your AI agent to Taskade through the hosted Taskade MCP server and give it the Taskade skill. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+Connect your AI tool once, and it can work in your Taskade workspace for you: read and update projects, ask your Taskade agents, run automations, and ask Taskade EVE to build or change an app. MCP (Model Context Protocol) is the open standard that connects an AI tool to these Taskade tools.
 
 Taskade turns one prompt into a running app. Your own AI agent (Claude, Codex, Cursor, ChatGPT, VS Code, or any MCP client) can work in that app and its workspace through the hosted Taskade MCP server.
 

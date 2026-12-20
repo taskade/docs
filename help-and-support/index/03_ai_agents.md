@@ -1,6 +1,6 @@
 ---
 description: >-
-  A Taskade AI agent is an assistant with one role that answers from your knowledge. Learn to create, train, test and deploy AI agents in Taskade.
+  A Taskade AI agent is an assistant with one role that answers from your knowledge, and this chapter shows how to create, train, test and deploy one.
 title: 'Chapter 3: AI Agents - Your Digital Team'
 ---
 
@@ -340,7 +340,7 @@ You now have AI agents that know your business and work with your team.
 
 ### Does an AI agent learn from my chats?
 
-No. An agent does not change its own knowledge from a chat, and Taskade does not train the model on your data. To improve an agent, update its knowledge or its instructions.
+An agent answers from its knowledge and its instructions, which are its persistent memory. To teach an agent something new, add it to the knowledge of the agent or change its instructions. Taskade does not train the model on your data.
 
 ### Can several AI agents work together?
 

@@ -6,8 +6,6 @@ description: >-
 
 # Mobile App
 
-The Taskade mobile app for iOS and Android lets you manage projects, tasks, AI agents and team sharing from your phone.
-
 ## Get Started on Mobile
 
 Taskade is available on **iOS** and **Android**. Download it from the [App Store](https://apps.apple.com/app/taskade-team-productivity/id1490048917) or [Google Play](https://play.google.com/store/apps/details?id=com.taskade.mobile).

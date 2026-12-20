@@ -5,7 +5,7 @@ description: >-
 
 # Tutorial: Taskade - The Living DNA Productivity Platform
 
-This Taskade tutorial teaches the basics in eight chapters: workspaces, projects, AI agents, automations, Taskade Genesis, integrations, the API, and mobile and desktop apps.
+Read the eight chapters in order, and you can run your work in Taskade and build your own app with Taskade Genesis.
 
 Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Your projects, AI agents, and automations work together in one place.
 
@@ -112,7 +112,7 @@ Yes, with the limits of the Free plan: 3 Taskade Genesis apps, 1 AI agent and 10
 
 ### Does Taskade have an API?
 
-Yes. The Taskade REST API v1 works on every plan, and you call it with a personal access token. Read [Chapter 7: API](07_api.md) or the [Developer Platform](../../apis-living-system-development/developer-home.md).
+Yes. The Taskade API lets your own code read and change your Taskade data. The REST API v1 works on every plan, and you call it with a personal access token. Read [Chapter 7: API](07_api.md) or the [Developer Platform](../../apis-living-system-development/developer-home.md).
 
 ## Related guides
 

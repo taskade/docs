@@ -7,9 +7,7 @@ coverY: 0
 
 # Build on Taskade
 
-Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. These docs show how to build apps, run AI agents and automations, and connect your code through the API and MCP.
-
-Describe your business in plain English, and Taskade builds a running app for it. You can add logins, put the app on your own domain, and connect your own code or AI agent. Pick where to start:
+Describe the app that you need in one prompt, and Taskade Genesis builds a live app with its own data, AI agents and automations. You can share the app with a link, put it on your own domain (Starter and up), let visitors sign in, or start from a ready App Kit. You can also connect your own code or AI agent. Pick where to start:
 
 <table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>🛠️ Build a business app, no code</strong></td><td>Describe it in plain English. Get a CRM, a client portal, or an ops dashboard, with logins and your own domain.</td><td><a href="genesis-living-system-builder/genesis/getting-started.md">Start building →</a></td></tr><tr><td><strong>🤖 Connect your AI agent</strong></td><td>Let Claude, Codex, Cursor, or ChatGPT work in your workspace with one URL and one sign-in.</td><td><a href="getting-started/ai-agents.md">Connect an agent →</a></td></tr><tr><td><strong>💻 Build on the API</strong></td><td>REST API v1, Action API v2, MCP, and webhooks for your own code.</td><td><a href="apis-living-system-development/developer-home.md">Developer platform →</a></td></tr></tbody></table>
 

@@ -5,8 +5,6 @@ description: >-
 
 # Help Center
 
-The Taskade Help Center links each Taskade topic to its guide: Taskade Genesis apps, AI agents, automations, workspaces, your account, the API and common fixes.
-
 Find the page that matches your goal. If the page does not answer your question, contact the Taskade team at the end of this page.
 
 ## Find your page
@@ -89,7 +87,7 @@ Open [taskade.com/login](https://www.taskade.com/login) and sign in with the acc
 
 ### Does Taskade have an API?
 
-Yes. The Taskade REST API v1 works on every plan, and you call it with a personal access token. Start with the [Developer Platform](../apis-living-system-development/developer-home.md) or [Chapter 7: API](../help-and-support/index/07_api.md).
+Yes. The Taskade API lets your own code read and change your Taskade data. The REST API v1 works on every plan, and you call it with a personal access token. Start with the [Developer Platform](../apis-living-system-development/developer-home.md) or [Chapter 7: API](../help-and-support/index/07_api.md).
 
 ### Is Taskade free?
 

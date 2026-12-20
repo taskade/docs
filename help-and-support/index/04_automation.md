@@ -386,7 +386,7 @@ Yes. Automations run on every plan, Free included, with 10 runs for each billing
 
 ### How many automation runs does each plan include?
 
-Each billing period, Free has 10 runs, Starter has 350, Pro has 1,000, and Business, Max and Enterprise have 10,000. The whole workspace shares the runs.
+Each billing period, Free has 10 runs, Starter has 350, Pro has 1,000, and Business, Max and Enterprise have 10,000, at the base level of each plan. The whole workspace shares the runs. A higher credits level on the upgrade page raises the runs.
 
 ### Where do I see why an automation failed?
 

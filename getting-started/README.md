@@ -5,11 +5,11 @@ description: >-
 
 # Quick Start Guide
 
-The Taskade Quick Start Guide shows how to sign up, build your first Taskade Genesis app from one prompt, and manage projects.
+In about 5 minutes, you have a free account and your first live app, built from one prompt.
 
 ## What is Taskade?
 
-Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Your projects, AI agents, and automations work together in one place. You do not write code.
+Taskade is an AI-native workspace. You describe an app in one prompt, and Taskade Genesis builds a live app with its own data, AI agents and automations. Your projects, AI agents, and automations work together in one place. You can share the app with a link, put it on your own domain (Starter and up), let visitors sign in, or start from a ready App Kit. You do not write code.
 
 **Start here:**
 

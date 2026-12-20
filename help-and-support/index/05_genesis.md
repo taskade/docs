@@ -1,12 +1,12 @@
 ---
 description: >-
-  Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Learn to build, share and change your first app.
+  Learn to build a business app from one prompt with Taskade Genesis, then share it with a link, publish it on your own domain and change it in a chat.
 title: 'Chapter 5: Taskade Genesis - Building Apps with AI'
 ---
 
 # Chapter 5: Taskade Genesis - Building Apps with AI
 
-This chapter shows how to build, share and change a business app with Taskade Genesis. Taskade is an AI-native workspace. Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations.
+You describe the app in one prompt, and Taskade Genesis builds its screens, its data (in projects), its AI agents and its automations. You can share the app with a link, put it on your own domain (Starter and up), let visitors sign in, or start from a ready App Kit.
 
 The earlier chapters covered workspaces, projects, AI agents, and automation. This chapter covers **Taskade Genesis**. Taskade Genesis builds a complete business app from a plain-English description.
 
@@ -192,8 +192,6 @@ Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), t
 
 **Every app that Taskade Genesis builds uses the Workspace DNA of Chapter 1.**
 
-<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-10-29-your-tools-work.gif" alt="Expense splitter app with shared costs and balances, then the Expense Records project table that stores the same expenses"><figcaption><p>An expense tracker app made with Taskade Genesis keeps its records in a project table that you can edit (sample data). The screen can look different in the current app.</p></figcaption></figure>
-
 ### Intelligence Inheritance
 
 * **AI agents**: your apps use the agents that you trained
@@ -350,7 +348,7 @@ No. You describe the app in plain English, and Taskade Genesis builds the data, 
 
 ### Can people sign in to my Taskade Genesis app?
 
-Yes, App User sign-in works on every plan, Free included. To show each user only their own rows, open **Publish** and turn on **Private entries**. [Add login and roles to your app](../../genesis-living-system-builder/run-your-business/add-login-and-roles.md) shows how to test this with a test user.
+Yes, App User sign-in works on every plan, Free included. Sign-in confirms who a visitor is. To show each user only their own rows, turn on **Private entries** under **Publish > More options**, then test the app with a second account. [Add login and roles to your app](../../genesis-living-system-builder/run-your-business/add-login-and-roles.md) shows each step.
 
 ### Does a visit to my published app use AI credits?
 

@@ -1,12 +1,10 @@
 ---
 description: >-
-  Taskade projects hold your tasks, notes, and data. Show one project in multiple project views: List, Board, Table, Mind Map, and more.
+  Taskade projects hold your tasks, notes and data, and you can show one project in multiple project views, such as List, Board, Table and Mind Map.
 title: 'Chapter 2: Projects - Your Data Containers'
 ---
 
 # Chapter 2: Projects - Your Data Containers
-
-Chapter 2 explains Taskade projects: one tree of tasks, notes and data that you can show in multiple project views.
 
 Chapter 1 explained your workspace. This chapter explains **projects**. A project is the place where you keep your tasks, notes, and data. You can show one project in different layouts for different types of work.
 

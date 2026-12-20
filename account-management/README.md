@@ -162,7 +162,7 @@ You keep your paid features until the end of the paid period. To cancel, open Se
 
 * [Credits & Billing](credits-and-billing.md): how AI credits, credit packs and Auto Top-Up work.
 * [Import & Export](../help-center/import-and-export.md): the export formats of each plan.
-* [Put Your App on Your Own Domain](../genesis-living-system-builder/space-apps-guide/custom-domains.md): custom domains on Pro and up.
+* [Put Your App on Your Own Domain](../genesis-living-system-builder/space-apps-guide/custom-domains.md): custom domains on Starter and up.
 * [User Roles & Permissions](https://help.taskade.com/en/articles/8958434-user-roles-permissions) in the Taskade help center.
 * [Account Deletion & Data Export](https://help.taskade.com/en/articles/13919913-account-deletion-data-export) in the Taskade help center.
 

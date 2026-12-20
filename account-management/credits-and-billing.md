@@ -1,11 +1,11 @@
 ---
 description: >-
-  Taskade AI credits pay for AI agents, AI automation steps and Taskade Genesis app builds. Learn how Monthly Credits, credit packs and Auto Top-Up work.
+  Learn how Taskade AI credits pay for agent replies, AI automation steps and Taskade Genesis app builds, and how Monthly Credits, packs and Auto Top-Up work.
 ---
 
 # Credits & Billing
 
-Taskade AI credits pay for each AI request, such as an agent reply, an AI automation step or a Taskade Genesis app build. Paid plans include Monthly Credits, and credit packs add Extra Credits that do not expire.
+Each paid plan includes Monthly Credits that reset on your billing date, and a credit pack adds Extra Credits that do not expire. On Free, you earn credits when you clone your first app, invite a teammate or refer a friend.
 
 ***
 
@@ -96,8 +96,6 @@ Clone an App Kit from the [Taskade App Factory](https://www.taskade.com/apps), t
 * [Simple Store Manager](https://www.taskade.com/apps/all/simple-store-manager-ujtqojrsimcct6io)
 * [Invoice Generator](https://www.taskade.com/apps/all/invoice-generator-v71ywf2zs5bu9a5m)
 * [Finance Tracker Dashboard](https://www.taskade.com/apps/all/finance-tracker-dashboard-tmnju1vsp3ggajo7)
-
-<figure><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-12-17-inventory-store-apps.gif" alt="The Simple Store Manager App Kit with Taskade EVE, its Workspace DNA panel and a live store dashboard."><figcaption><p>The Simple Store Manager App Kit shows its projects, agent and automations next to a live store dashboard (sample data).</p></figcaption></figure>
 
 ***
 
@@ -238,7 +236,7 @@ A clone of a Taskade Genesis app uses no credits. AI use inside the cloned app u
 
 <summary>How much does Taskade cost?</summary>
 
-Taskade has a Free plan and paid plans: Starter, Pro, Business, Max and Enterprise. The [pricing page](https://www.taskade.com/pricing) shows the current price of each plan and billing cycle. Each paid plan includes Monthly Credits.
+Taskade has a Free plan. Billed annually, the paid plans cost $6 a month for Starter, $10 for Pro, $25 for Business, $100 for Max and $250 for Enterprise. Billed monthly, they cost $12, $20, $50, $200 and $500. Each paid plan includes Monthly Credits. The [pricing page](https://www.taskade.com/pricing) shows the current prices.
 
 </details>
 
@@ -246,7 +244,7 @@ Taskade has a Free plan and paid plans: Starter, Pro, Business, Max and Enterpri
 
 <summary>Does Taskade have a lifetime deal?</summary>
 
-The [Billing and Pricing FAQ](https://help.taskade.com/en/articles/8958631-billing-and-pricing-faq) in the Taskade help center answers questions about lifetime plans.
+When Taskade sells a lifetime plan, the [pricing page](https://www.taskade.com/pricing) shows the offer: one payment, with no renewal. A lifetime plan that you bought earlier keeps its original features, and its AI features use AI credits. The [Billing and Pricing FAQ](https://help.taskade.com/en/articles/8958631-billing-and-pricing-faq) in the Taskade help center has more answers.
 
 </details>
 

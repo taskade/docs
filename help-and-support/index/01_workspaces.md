@@ -1,11 +1,9 @@
 ---
 description: >-
-  A Taskade workspace holds your projects, AI agents, automations and apps. Learn how spaces, plans, members and settings work inside a workspace.
+  A Taskade workspace holds your projects, AI agents, automations and apps, and this chapter shows how spaces, plans, members and settings work inside it.
 ---
 
 # Chapter 1: Workspaces - The Foundation
-
-A Taskade workspace is the home of your projects, AI agents, automations and apps, with its own members, plan and billing.
 
 This chapter explains the workspace, the base of all your work in Taskade. Your projects, AI agents and automations all live in a workspace.
 

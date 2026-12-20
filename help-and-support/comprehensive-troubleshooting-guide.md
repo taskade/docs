@@ -649,7 +649,7 @@ See [Account Management](../account-management/README.md) for SSO/SAML setup det
 
 ### What Works Offline
 
-Taskade is cloud-based and needs a live connection to open your workspaces, apps, and projects. There is no offline editing mode. If your connection drops, Taskade holds the changes from the moments before the drop in memory and tries to sync them when you reconnect.
+Taskade is cloud-based and needs a live connection to open your workspaces, apps, and projects. There is no offline editing mode. If your connection drops while a project is open, Taskade holds your edits in the open tab and tries the save again when you reconnect. This works in List, Board, Table, Docs and most other views, and you do not need to reload the page.
 
 {% hint style="info" %}
 If you see "Looks like an error occurred processing your request, please try again later", check your connection and click **Retry**. If that does not help, restart the app and flush your DNS cache.

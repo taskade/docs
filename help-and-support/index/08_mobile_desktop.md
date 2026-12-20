@@ -1,12 +1,10 @@
 ---
 description: >-
-  Taskade runs on the web, iOS, Android, Mac, Windows and Linux, and in browser extensions. Your workspace syncs in real time on every device.
+  Taskade runs on the web, iOS, Android, Mac, Windows and Linux and in browser extensions, and your workspace syncs in real time on every device.
 title: 'Chapter 8: Mobile & Desktop - Cross-Platform Productivity'
 ---
 
 # Chapter 8: Mobile & Desktop - Cross-Platform Productivity
-
-This chapter shows how to use Taskade on the web, iOS, Android, Mac, Windows and Linux, with one workspace that syncs on every device.
 
 In Chapter 7, you used the API. This last chapter shows how to use your **living workspace on all your devices**: phones, tablets, desktop computers, and web browsers.
 
