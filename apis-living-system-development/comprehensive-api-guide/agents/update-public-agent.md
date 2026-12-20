@@ -56,7 +56,23 @@ Use this endpoint to update the preferences of the public version of an agent, f
 | `preferences.launcherIcon` | body | object or null | No | Matches one of 2 shapes. |
 | `preferences.launcherIcon.type` | body | string | If `preferences.launcherIcon` is sent | Shape 1: `emoji`. Shape 2: `custom`. |
 | `preferences.launcherIcon.value` | body | string | Depends | Only in shape 1, where it is required. At least 1 character. |
-| `preferences.launcherIcon.image` | body | unknown | Depends | Only in shape 2, where it is required. The OpenAPI file gives no schema for this field. |
+| `preferences.launcherIcon.image` | body | object | Depends | Only in shape 2, where it is required. |
+| `preferences.launcherIcon.image.ownerID` | body | string | If `preferences.launcherIcon.image` is sent | — |
+| `preferences.launcherIcon.image.ownerType` | body | string or null | No | At least 1 character. |
+| `preferences.launcherIcon.image.id` | body | string | If `preferences.launcherIcon.image` is sent | — |
+| `preferences.launcherIcon.image.namespace` | body | string | If `preferences.launcherIcon.image` is sent | — |
+| `preferences.launcherIcon.image.extension` | body | string | If `preferences.launcherIcon.image` is sent | — |
+| `preferences.launcherIcon.image.s3KeyOriginal` | body | string | If `preferences.launcherIcon.image` is sent | — |
+| `preferences.launcherIcon.image.userID` | body | number or null | No | — |
+| `preferences.launcherIcon.image.spaceID` | body | string or null | No | At least 1 character. |
+| `preferences.launcherIcon.image.documentID` | body | string or null | No | At least 1 character. |
+| `preferences.launcherIcon.image.nodeID` | body | string or null | No | At least 1 character. |
+| `preferences.launcherIcon.image.size` | body | number | If `preferences.launcherIcon.image` is sent | — |
+| `preferences.launcherIcon.image.mimetype` | body | string | If `preferences.launcherIcon.image` is sent | — |
+| `preferences.launcherIcon.image.metadata` | body | object | No | — |
+| `preferences.launcherIcon.image.type` | body | string | No | — |
+| `preferences.launcherIcon.image.name` | body | string | No | — |
+| `preferences.launcherIcon.image.description` | body | string | No | — |
 | `preferences.widget` | body | object or null | No | — |
 | `preferences.widget.mode` | body | string | No | One of `bubble`, `modal`, `sidebar`. |
 | `preferences.widget.theme` | body | object | No | — |
