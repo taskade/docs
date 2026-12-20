@@ -43,7 +43,7 @@ Sign-in confirms who each person is. It does not hide other people's records. To
 
 ## Step 4 — Put it on your own domain
 
-A branded web address tells your customers that the app is yours. Custom domains are on Pro and up. To connect a domain such as `app.yourcompany.com`, add a CNAME record that points at Taskade. Then add the short SSL record that Taskade gives you. Your app then goes live with automatic HTTPS.
+A branded web address tells your customers that the app is yours. Custom domains are on Starter and up. To connect a domain such as `app.yourcompany.com`, add a CNAME record that points at Taskade. Then add the short SSL record that Taskade gives you. Your app then goes live with automatic HTTPS.
 
 No domain yet? Open **App settings → Launch → Domains**. Under **Buy a brand-new domain**, click **Shop domains**. Taskade then sets up DNS and SSL for you.
 

@@ -269,7 +269,7 @@ Your app solves a real business problem. In this step, you put it in front of re
 ### **Publishing Options**
 
 1. **Private use**: Keep the app in your workspace for your team.
-2. **Custom domain**: Publish on your own domain, for example `app.yourcompany.com`, on Pro and up.
+2. **Custom domain**: Publish on your own domain, for example `app.yourcompany.com`, on Starter and up.
 3. **Community**: List your app in Taskade App Factory. To let others clone it, set **Let others clone** to **Free** or **Paid**.
 4. **Public link**: Share one link with external users.
 5. **Hosted Taskade MCP** (every plan): Connect Claude, Cursor, or another MCP client to your workspace. You can then make projects, manage agents, and edit the source of your app from your IDE. Read [Hosted Taskade MCP](../../apis-living-system-development/genesis-app-mcp.md).
@@ -283,7 +283,7 @@ Your app solves a real business problem. In this step, you put it in front of re
    * **Each person signs in**, with their own account
 3. Choose how people find the app:
    * **Public link**: share the link.
-   * **Custom domain**: use your own address (Pro and up).
+   * **Custom domain**: use your own address (Starter and up).
    * **Community**: turn on **Show in public listings** under **More options**.
 4. Copy the link and share it with your audience.
 
@@ -304,7 +304,7 @@ If your app can help other businesses, share it with the community:
 
 For business use, you can add these options:
 
-* **Custom domain**: `portal.yourcompany.com` instead of a random link (Pro and up)
+* **Custom domain**: `portal.yourcompany.com` instead of a random link (Starter and up)
 * **Your brand**: turn off the "Powered by Taskade" badge (paid plans)
 * **SSL**: automatic HTTPS
 * **Global CDN**: fast loading in all regions

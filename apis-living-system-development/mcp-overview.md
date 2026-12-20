@@ -5,8 +5,6 @@ description: >-
 
 # Which Taskade MCP Do I Want?
 
-This page helps you choose a Taskade MCP path: the hosted server, the Workspace MCP server, or a call from Taskade to another MCP server.
-
 Taskade uses MCP in two directions. Choose a path by what starts the connection: an AI client that connects to Taskade, or a Taskade automation, Taskade EVE, or a custom agent that calls out.
 
 {% hint style="info" %}

@@ -191,7 +191,7 @@ Common templates:
 #### **Public Link Sharing**
 
 * You can share the form link by email, on social media, or in a message.
-* You can publish forms on your own domain with a [custom domain](https://www.taskade.com/learn/genesis/custom-domains) (Pro and up).
+* You can publish forms on your own domain with a [custom domain](https://www.taskade.com/learn/genesis/custom-domains) (Starter and up).
 * The automation **Runs** tab shows every submission.
 
 #### **Website Embedding**
