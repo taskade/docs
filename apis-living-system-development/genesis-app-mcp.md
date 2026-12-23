@@ -135,9 +135,9 @@ Pick your client below. Each section gives the exact config or command, then the
 
 ### Connect with one command
 
-The Taskade CLI ([`@taskade/cli`](https://github.com/taskade/cli)) is an open-source command-line tool that adds the hosted server to the clients on your computer. You need Node.js 18 or later. The hosted server works on every Taskade plan, Free included.
+The Taskade CLI ([`@taskade/cli`](https://github.com/taskade/cli)) is an open-source command-line tool that adds the hosted server to Claude Code, Codex, Grok Build, or VS Code. You need Node.js 18 or later. The hosted server works on every Taskade plan, Free included.
 
-First, see which clients the CLI finds on your computer:
+First, see which supported clients are on your computer:
 
 ```bash
 npx @taskade/cli plug
@@ -155,7 +155,7 @@ This command lists each client that it finds and the command to connect it. It c
 
 Except for Claude Desktop, each command shows the change first. In a terminal, it asks before it changes anything. When there is no terminal, for example in CI, it only prints the change.
 
-Then sign in to Taskade. The command starts the sign-in or tells you how to start it. The sign-in opens in your browser, so you need no token.
+After the change, the command starts the sign-in or tells you how to start it. You sign in to Taskade in your browser, so you need no token.
 
 If a connection fails, run `doctor`:
 
@@ -163,7 +163,7 @@ If a connection fails, run `doctor`:
 npx @taskade/cli doctor
 ```
 
-It checks Node.js, the server, the sign-in metadata, and the `taskade` entry in each config file that it can read. It changes nothing. When it knows the next step for a failed check, it prints that step below the check.
+It checks Node.js, the server, and the sign-in metadata. It also looks for a `taskade` entry in the config files of the clients that it finds. It cannot read the user profile of VS Code or the connectors of Claude Desktop. It changes nothing. When it knows the next step for a failed check, it prints that step below the check.
 
 For all options, see the [README of the CLI](https://github.com/taskade/cli#readme).
 
