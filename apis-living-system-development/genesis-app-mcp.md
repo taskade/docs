@@ -151,7 +151,7 @@ This command lists each client that it finds and the command to connect it. It c
 | Codex | `npx @taskade/cli plug codex` | Runs `codex mcp add` and starts the sign-in |
 | Grok Build (formerly Cursor) | `npx @taskade/cli plug cursor` | Adds a `taskade` entry to `~/.cursor/mcp.json` and keeps your other servers |
 | VS Code | `npx @taskade/cli plug vscode` | Runs `code --add-mcp`. The server is then in your user profile |
-| Claude Desktop | `npx @taskade/cli plug claude-desktop` | Prints the steps for the **Connectors** screen and copies the server URL. Claude keeps connectors in your Claude account, so the CLI cannot add one for you |
+| Claude Desktop | `npx @taskade/cli plug claude-desktop` | Prints the steps for the **Connectors** screen. In a terminal, it also copies the server URL. Claude keeps connectors in your Claude account, so the CLI cannot add one for you |
 
 Except for Claude Desktop, each command shows the change first. In a terminal, it asks before it changes anything. When there is no terminal, for example in CI, it only prints the change.
 
