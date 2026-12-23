@@ -133,6 +133,40 @@ Pick your client below. Each section gives the exact config or command, then the
 **Tip:** Settings → **API** → **MCP connection** in Taskade has **Copy MCP URL**, **Add to Claude**, **Add to Grok Build**, and **Add to VS Code**. Under **Advanced: use a personal access token**, **Connect Grok Build** and **Connect Claude** copy a JSON config with a personal access token placeholder.
 {% endhint %}
 
+### Connect with one command
+
+The Taskade CLI ([`@taskade/cli`](https://github.com/taskade/cli)) is an open-source command-line tool that adds the hosted server to Claude Code, Codex, Grok Build, or VS Code. You need Node.js 18 or later. The hosted server works on every Taskade plan, Free included.
+
+First, see which supported clients are on your computer:
+
+```bash
+npx @taskade/cli plug
+```
+
+This command lists each client that it finds and the command to connect it. It changes nothing. Then run the command for your client:
+
+| Client | Command | What it does |
+| --- | --- | --- |
+| Claude Code | `npx @taskade/cli plug claude-code` | Runs `claude mcp add` with the user scope. The server then works in all of your projects |
+| Codex | `npx @taskade/cli plug codex` | Runs `codex mcp add` and starts the sign-in |
+| Grok Build (formerly Cursor) | `npx @taskade/cli plug cursor` | Adds a `taskade` entry to `~/.cursor/mcp.json` and keeps your other servers |
+| VS Code | `npx @taskade/cli plug vscode` | Runs `code --add-mcp`. The server is then in your user profile |
+| Claude Desktop | `npx @taskade/cli plug claude-desktop` | Prints the steps for the **Connectors** screen. In a terminal, it also copies the server URL. Claude keeps connectors in your Claude account, so the CLI cannot add one for you |
+
+Except for Claude Desktop, each command shows the change first. In a terminal, it asks before it changes anything. When there is no terminal, for example in CI, it only prints the change.
+
+After the change, the command starts the sign-in or tells you how to start it. You sign in to Taskade in your browser, so you need no token.
+
+If a connection fails, run `doctor`:
+
+```bash
+npx @taskade/cli doctor
+```
+
+It checks Node.js, the server, and the sign-in metadata. It also looks for a `taskade` entry in the config files of the clients that it finds. It cannot read the user profile of VS Code or the connectors of Claude Desktop. It changes nothing. When it knows the next step for a failed check, it prints that step below the check.
+
+For all options, see the [README of the CLI](https://github.com/taskade/cli#readme).
+
 ### Claude (desktop and web)
 
 Claude adds remote MCP servers as custom connectors. OAuth runs in your browser.
