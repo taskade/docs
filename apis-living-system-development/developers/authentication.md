@@ -100,7 +100,7 @@ Choose this option for a script, server process, CI job, or MCP client where you
 
 The connection acts as your Taskade account. Personal tokens have no OAuth scopes. A personal token has all the access of its owner. Do not give it to other people.
 
-For Claude, Cursor, and other interactive clients that support OAuth for remote MCP, use the OAuth flow. Then the client does not hold a personal token with full account access. Each user also gets a separate consent step.
+For Claude, Grok Build (formerly Cursor), and other interactive clients that support OAuth for remote MCP, use the OAuth flow. Then the client does not hold a personal token with full account access. Each user also gets a separate consent step.
 
 ---
 
@@ -317,7 +317,7 @@ Taskade supports the `authorization_code` and `refresh_token` grants only. Taska
 
 ### Scopes and the hosted MCP
 
-When you use OAuth, the hosted MCP server at [https://www.taskade.com/mcp](../genesis-app-mcp.md) requires an access token with the **`mcp`** scope. MCP clients (Claude Desktop, Cursor, Claude Code) do this handshake automatically when you add the server URL. They use dynamic client registration.
+When you use OAuth, the hosted MCP server at [https://www.taskade.com/mcp](../genesis-app-mcp.md) requires an access token with the **`mcp`** scope. MCP clients (Claude Desktop, Grok Build, Claude Code) do this handshake automatically when you add the server URL. They use dynamic client registration.
 
 Personal access tokens do not use OAuth scopes. If you set the `Authorization` header yourself, as shown earlier, use a personal token.
 

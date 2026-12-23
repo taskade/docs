@@ -17,7 +17,7 @@ Taskade uses MCP in two directions. Before you select an integration pattern, id
 graph TB
     subgraph "Inbound (Taskade as MCP server)"
         direction TB
-        CLIENTS["Claude Desktop, Cursor,<br/>Claude Code, Windsurf,<br/>VS Code, and other clients"]
+        CLIENTS["Claude Desktop,<br/>Grok Build (formerly Cursor),<br/>Claude Code, Windsurf,<br/>VS Code, and other clients"]
         MCP_LOCAL["@taskade/mcp-server<br/>local stdio server"]
         CLIENTS --> MCP_LOCAL
         MCP_LOCAL --> TASKADE_API[Taskade API]
@@ -88,7 +88,7 @@ The exact config for each client is on the Workspace MCP page:
 | --- | --- |
 | Claude Desktop | [`claude_desktop_config.json`](workspace-mcp.md#claude-desktop) |
 | Claude Code | [`claude mcp add` with `--env`](workspace-mcp.md#claude-code) |
-| Cursor | [`.cursor/mcp.json`](workspace-mcp.md#cursor) |
+| Grok Build | [`.cursor/mcp.json`](workspace-mcp.md#grok-build) |
 | VS Code | [`.vscode/mcp.json` with a token prompt](workspace-mcp.md#vs-code) |
 | Windsurf | [`mcp_config.json`](workspace-mcp.md#windsurf) |
 

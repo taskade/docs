@@ -10,7 +10,7 @@ MCP lets an AI assistant such as Claude work in your Taskade projects, and it le
 Taskade uses MCP in two directions. Choose a path by what starts the connection: an AI client that connects to Taskade, or a Taskade automation, Taskade EVE, or a custom agent that calls out.
 
 {% hint style="info" %}
-**In short:** To use Taskade from Claude, Codex, Cursor, VS Code, or ChatGPT, use the [hosted Taskade MCP](genesis-app-mcp.md) at `https://www.taskade.com/mcp` (every plan, Free included). To call another MCP server from Taskade, use the [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) in an automation (every plan).
+**In short:** To use Taskade from Claude, Codex, Grok Build (formerly Cursor), VS Code, or ChatGPT, use the [hosted Taskade MCP](genesis-app-mcp.md) at `https://www.taskade.com/mcp` (every plan, Free included). To call another MCP server from Taskade, use the [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) in an automation (every plan).
 {% endhint %}
 
 ## Pick a path in two questions
@@ -110,7 +110,7 @@ No. Neither MCP server publishes an app that is not live yet. An edit to an app 
 
 ## Next steps
 
-- [Hosted Taskade MCP](genesis-app-mcp.md): set up Claude, Claude Code, Codex, Cursor, VS Code, ChatGPT, or Windsurf. The server has its own setup page at [taskade.com/mcp](https://www.taskade.com/mcp).
+- [Hosted Taskade MCP](genesis-app-mcp.md): set up Claude, Claude Code, Codex, Grok Build, VS Code, ChatGPT, or Windsurf. The server has its own setup page at [taskade.com/mcp](https://www.taskade.com/mcp).
 - [MCP developer docs](https://www.taskade.com/docs/mcp): the MCP pages on taskade.com.
 - [Taskade App Factory](https://www.taskade.com/apps): App Kits that hosted MCP can find and copy.
 - [Workspace MCP](workspace-mcp.md): install the local server.

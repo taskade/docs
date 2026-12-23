@@ -197,7 +197,7 @@ Then run `/mcp`, select **taskade**, and sign in. A Taskade plugin installs in o
 | --- | --- |
 | Codex | `codex plugin marketplace add taskade/skills`, then install Taskade from the plugin list in Codex |
 | GitHub Copilot CLI | `copilot plugin marketplace add taskade/mcp`, then `copilot plugin install taskade@taskade` |
-| Gemini CLI | `gemini extensions install https://github.com/taskade/mcp` |
+| Gemini CLI | `gemini extensions install https://github.com/taskade/mcp --ref main` |
 
 The plugin in [`taskade/skills`](https://github.com/taskade/skills) and the plugin in [`taskade/mcp`](https://github.com/taskade/mcp) both have the name `taskade`. Install one of the two. `taskade/skills` gets each new skill first.
 

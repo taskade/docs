@@ -55,7 +55,7 @@ Every surface below uses the workspaces that your Taskade account already has. C
 ```mermaid
 graph TD
   A["Your code or script"] -->|"REST v1 or Action v2"| T["Your Taskade workspace"]
-  B["AI client<br/>Claude, Cursor, VS Code, ChatGPT"] -->|"Hosted MCP"| T
+  B["AI client<br/>Claude, Grok Build (formerly Cursor),<br/>VS Code, ChatGPT"] -->|"Hosted MCP"| T
   T -->|"Signed webhooks"| C["Your HTTPS endpoint"]
   T -->|"Public agent embed"| D["Your website"]
 ```
@@ -64,7 +64,7 @@ graph TD
 | --- | --- | --- |
 | **REST API v1** | Resources and HTTP verbs for workspaces, folders, projects, tasks, agents, media, and bundles | [REST API guide](../comprehensive-api-guide/README.md) · [Reference](https://www.taskade.com/docs/rest) |
 | **Action API v2** (beta, `2.0.0-beta`) | One verb for each operation, such as `/listSpaces`, `/createTask`, and `/promptAgent`. It works well for AI tools. | [Action API guide](../api-v2-reference.md) · [Reference](https://www.taskade.com/docs/actions) |
-| **Hosted MCP server** | Lets Claude, Cursor, VS Code, ChatGPT, and other MCP clients read and change a workspace and edit Taskade Genesis app source | [Hosted Taskade MCP](../genesis-app-mcp.md) |
+| **Hosted MCP server** | Lets Claude, Grok Build, VS Code, ChatGPT, and other MCP clients read and change a workspace and edit Taskade Genesis app source | [Hosted Taskade MCP](../genesis-app-mcp.md) |
 | **Workspace MCP** (local) | Runs a local stdio server. By default, it forwards each request to the hosted MCP server. With `--legacy`, it wraps REST API v1 | [Workspace MCP](../workspace-mcp.md) |
 | **Webhooks** | Sends signed Taskade events to your endpoint, or starts an automation from an incoming HTTP call | [Webhooks](../webhooks.md) |
 | **Public agent embed** | Puts a public AI agent on your site as an iframe or a chat widget | [Agent embeds](../agent-embeds.md) |
@@ -97,7 +97,7 @@ Use REST API v1 for scripts and back-end jobs. Use the Action API v2 or MCP when
 | Make your first call and create a project | REST API v1 | [Quickstart](https://www.taskade.com/docs/getting-started/quickstart) |
 | Sync tasks with another system | REST API v1 | [REST API guide](../comprehensive-api-guide/README.md) |
 | Give an AI agent or LLM a set of Taskade tools | Action API v2 | [Action API guide](../api-v2-reference.md) |
-| Work on a workspace from Claude, Cursor, VS Code, or ChatGPT | Hosted MCP server | [Hosted Taskade MCP](../genesis-app-mcp.md) |
+| Work on a workspace from Claude, Grok Build, VS Code, or ChatGPT | Hosted MCP server | [Hosted Taskade MCP](../genesis-app-mcp.md) |
 | Get an event when data changes, instead of polling | Webhooks | [Webhooks](../webhooks.md) |
 | Act for other Taskade users from your app | OAuth 2.0 | [Authentication](authentication.md) |
 | Back up, move, or share a whole app | Bundles | [Bundles & App Kits](../bundles.md) |
@@ -418,7 +418,7 @@ No. A personal access token has no scopes, so it can do everything that its acco
 
 ### Which Taskade API do I use for an AI agent?
 
-Connect an MCP client, such as Cursor or VS Code, to the [hosted Taskade MCP](../genesis-app-mcp.md). If your own code gives an AI model a set of Taskade tools, use [Action API v2](../api-v2-reference.md). It has one verb for each operation, such as `/promptAgent`.
+Connect an MCP client, such as Grok Build or VS Code, to the [hosted Taskade MCP](../genesis-app-mcp.md). If your own code gives an AI model a set of Taskade tools, use [Action API v2](../api-v2-reference.md). It has one verb for each operation, such as `/promptAgent`.
 
 ### Where is the OpenAPI spec of the Taskade API?
 
@@ -429,7 +429,7 @@ Each API serves its live OpenAPI spec: [REST API v1](https://www.taskade.com/api
 1. **Make a full first integration:** [Quickstart](https://www.taskade.com/docs/getting-started/quickstart) creates a project and adds tasks in about five minutes.
 2. **Look up an endpoint:** [REST API reference](https://www.taskade.com/docs/rest) lists every v1 endpoint with its parameters and responses.
 3. **Build AI tools:** [Action API guide](../api-v2-reference.md) gives one verb for each operation.
-4. **Connect an AI client:** [Hosted Taskade MCP](../genesis-app-mcp.md) has the setup for Claude, Cursor, VS Code, and ChatGPT.
+4. **Connect an AI client:** [Hosted Taskade MCP](../genesis-app-mcp.md) has the setup for Claude, Grok Build, VS Code, and ChatGPT.
 5. **Get help:** search the [Help Center](https://www.taskade.com/learn), or email support@taskade.com.
 6. **Read the help center summary:** [Taskade Developer API](https://help.taskade.com/en/articles/8958531-taskade-developer-api) lists the APIs, the tokens and hosted MCP.
 7. **See the whole platform:** [Developer Platform](../developer-home.md) maps each developer task to its page.

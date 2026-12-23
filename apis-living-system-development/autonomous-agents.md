@@ -302,7 +302,7 @@ Each building block has an exact plan gate.
 | **Every few minutes** schedule | **Every paid plan** |
 | **Webhook Received** trigger and the webhook registration API | **Pro and above** |
 | AI Teams (**Ask an agent team**) | **Pro and above** |
-| Hosted Taskade MCP (inbound: Claude or Cursor reach your workspace) | **Every plan, Free included**, with a daily limit on tool calls |
+| Hosted Taskade MCP (inbound: Claude or Grok Build (formerly Cursor) reach your workspace) | **Every plan, Free included**, with a daily limit on tool calls |
 | MCP Client connector (outbound: an automation calls a remote MCP server) | **Every plan, Free included** |
 | An agent that connects to an outside MCP server | **Every plan, Free included.** The agent uses its **MCP Client** tool with a server from the **MCP servers** tab |
 

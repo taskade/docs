@@ -12,7 +12,7 @@ This page explains Taskade MCP (Model Context Protocol) connectors: how AI tools
 The **Model Context Protocol (MCP)** is an open standard that lets AI tools use the data and actions of other apps. Taskade uses MCP in two directions. Your AI tool can work in your workspace. Your automations, Taskade EVE, and your custom agents can call other MCP servers.
 
 {% hint style="info" %}
-**TL;DR:** With the hosted Taskade MCP server, Claude, ChatGPT, Cursor or VS Code can work in your workspace on **every plan, Free included**. Setup: [Taskade MCP Server](https://www.taskade.com/learn/connect/mcp-server). The other direction runs in an [automation](https://www.taskade.com/learn/automation/automations-execution), where the [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) calls a remote MCP server on every plan. Taskade EVE uses the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) of your workspace.
+**TL;DR:** With the hosted Taskade MCP server, Claude, ChatGPT, Grok Build (formerly Cursor) or VS Code can work in your workspace on **every plan, Free included**. Setup: [Taskade MCP Server](https://www.taskade.com/learn/connect/mcp-server). The other direction runs in an [automation](https://www.taskade.com/learn/automation/automations-execution), where the [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) calls a remote MCP server on every plan. Taskade EVE uses the [MCP servers](https://www.taskade.com/learn/connect/mcp-servers) of your workspace.
 {% endhint %}
 
 ## Keep the MCP Paths Apart
@@ -22,7 +22,8 @@ Each MCP path has its own setup and its own plan rule. Pick the path from the th
 ```text
 AI TOOL STARTS       TASKADE STARTS
 ┌────────────────┐   ┌────────────────┐
-│ Claude, Cursor │   │ An automation  │
+│ Claude,        │   │ An automation  │
+│ Grok Build     │   │                │
 └───────┬────────┘   └───────┬────────┘
         ▼                    ▼
 ┌────────────────┐   ┌────────────────┐
@@ -155,7 +156,7 @@ Yes: open **Connections** > **MCP servers**, click **Add connector** > **Custom 
 
 ## Related guides
 
-- [Taskade MCP Server](https://www.taskade.com/learn/connect/mcp-server). Connect Claude, ChatGPT, Cursor, or VS Code
+- [Taskade MCP Server](https://www.taskade.com/learn/connect/mcp-server). Connect Claude, ChatGPT, Grok Build, or VS Code
 - [Hosted Taskade MCP server](https://www.taskade.com/mcp). The setup page of the server
 - [Taskade App Factory](https://www.taskade.com/apps). App Kits that your AI tool can find and copy
 - [MCP Client Integration](https://www.taskade.com/learn/connect/mcp-client-integration). Call a remote MCP server from an automation

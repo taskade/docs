@@ -514,7 +514,7 @@ The official TypeScript SDK (`@taskade/sdk`) is in preview and **not yet publish
 {% endhint %}
 
 * [**TypeScript SDK (Preview)**](../../apis-living-system-development/sdk-quickstart.md) — call the API from TypeScript with the built-in `fetch`
-* [**Workspace MCP Server**](https://github.com/taskade/mcp) — `@taskade/mcp-server` on npm; connect Claude Desktop, Cursor, and any MCP client to your workspace
+* [**Workspace MCP Server**](https://github.com/taskade/mcp) — `@taskade/mcp-server` on npm; connect Claude Desktop, Grok Build (formerly Cursor), and any MCP client to your workspace
 * [**Integration Kit**](https://github.com/taskade/integrations) — open-source Zapier and n8n actions & triggers built on this public API
 
 <figure><img src="https://www.taskade.com/newsletters/uploads/1/nl-1202-mcp-hero-v3.gif" alt="An AI tool connects through the Taskade MCP server and adds follow-up tasks to a Taskade project."><figcaption><p>An AI tool sends one request through the Taskade MCP server, and three follow-up tasks appear in a Taskade project.</p></figcaption></figure>

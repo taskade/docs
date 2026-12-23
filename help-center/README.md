@@ -58,7 +58,7 @@ To learn the basics, read the [Quick Start Guide](../getting-started/README.md) 
 
 **Developers**
 
-* [Workspace MCP](../apis-living-system-development/workspace-mcp.md) and [Hosted Taskade MCP](../apis-living-system-development/genesis-app-mcp.md): connect Claude, Cursor, or VS Code to your workspace.
+* [Workspace MCP](../apis-living-system-development/workspace-mcp.md) and [Hosted Taskade MCP](../apis-living-system-development/genesis-app-mcp.md): connect Claude, Grok Build (formerly Cursor), or VS Code to your workspace.
 * [REST API v1 Reference](../apis-living-system-development/comprehensive-api-guide/README.md): every endpoint.
 * [Webhooks](../apis-living-system-development/webhooks.md): get an event when your data changes.
 * [Bundles & App Kits](../apis-living-system-development/bundles.md): export and share a full app.
