@@ -5,7 +5,7 @@ description: >-
 
 # Taskade CLI
 
-The Taskade CLI is a connector: it adds the hosted Taskade MCP server to an AI client on your computer and checks the connection, and it reads and writes no Taskade data.
+The Taskade CLI is a connector: it connects an AI client to Taskade, checks the connection, and reads and writes no Taskade data.
 
 It connects Claude Code, Codex, Grok Build (formerly Cursor) and VS Code, and it gives the link and the steps for Claude Desktop. The CLI has no command for tasks, projects or agents. After the connection, your AI client works in your workspace through the [hosted Taskade MCP server](genesis-app-mcp.md) at `https://www.taskade.com/mcp`.
 
@@ -31,7 +31,7 @@ The package is [`@taskade/cli`](https://www.npmjs.com/package/@taskade/cli) on n
 
 ## See it run
 
-This capture shows version 0.3.2 on a computer that has Grok Build and no Taskade server yet. In its output, the CLI uses the former name of the editor, Cursor.
+The capture below shows version 0.3.2 on a computer that has Grok Build and no Taskade server yet. In its output, the CLI uses the former name of the editor, Cursor.
 
 {% code overflow="wrap" %}
 ```text
@@ -110,12 +110,12 @@ When the CLI changes a JSON file, it does these things:
 
 - It shows the file and the exact change as a diff.
 - It keeps every other key and every other server, and the format of the rest of the file.
-- It writes a backup copy beside the file first, with the name `<file>.bak-<timestamp>`.
+- When the file exists, it writes a backup copy beside the file first, with the name `<file>.bak-<timestamp>`. A new file gets no backup.
 - It writes a temp file, then renames it over the file. The file keeps its mode.
 - It refuses a file that is not valid JSON and leaves it unchanged. JSON with comments counts as not valid.
 - It says "Already connected" and changes nothing when an equal `taskade` entry exists. When a different entry exists, it shows both and asks.
 
-This capture shows `plug cursor --yes` on a computer with no `~/.cursor/mcp.json`:
+The capture below shows `plug cursor --yes` on a computer with no `~/.cursor/mcp.json`:
 
 ```text
 $ npx @taskade/cli plug cursor --yes
@@ -143,7 +143,7 @@ Remove the `taskade` server from the client. Your other servers stay.
 | --- | --- |
 | Claude Code | Run `claude mcp remove --scope user taskade` |
 | Codex | Run `codex mcp remove taskade` |
-| Grok Build (formerly Cursor) | Delete the `taskade` entry from `~/.cursor/mcp.json`, or restore the backup copy beside it |
+| Grok Build (formerly Cursor) | Delete the `taskade` entry from `~/.cursor/mcp.json`. If the CLI changed a file that existed, you can restore the backup copy beside it |
 | VS Code | Run `MCP: Open User Configuration`, then delete the `taskade` entry |
 | Claude Desktop | Open **Customize**, then **Connectors**. In the menu of the Taskade connector, select **Remove** |
 
@@ -278,7 +278,7 @@ Each object has `ok`, `client`, `action` and `changed`. Read `action`, not the e
 
 - Only `applied` and `already_connected` mean that the client has the server.
 - `replaces` is true when the change replaces a different `taskade` entry. The object does not show that entry, so look at it in `file` first.
-- `changed` is true when a config changed. With `failed`, a part of the change is in place.
+- `changed` is true when a config changed. `failed` with `changed: true` means that a part of the change is in place, for example a server with no sign-in.
 - A later version can add keys and `action` values. It does not rename them. The text in `error`, `next`, `steps` and `warning` can change.
 
 `doctor --json` prints `{ ok, server, checks }`. Each check has a `group`, a `status` (`ok`, `fail` or `skip`) and a `message`. It has a `next` when the CLI knows the next step.
@@ -293,10 +293,10 @@ Connect this machine to Taskade with the Taskade CLI. Read https://github.com/ta
 
 ## Connect a machine with no browser
 
-A machine with no browser cannot do the browser sign-in. Create a [personal access token](developers/personal-tokens.md) at [taskade.com/settings/api](https://www.taskade.com/settings/api), put it in the environment variable `TASKADE_TOKEN`, and add `--token`:
+A machine with no browser cannot do the browser sign-in. Create a [personal access token](developers/personal-tokens.md) at [taskade.com/settings/api](https://www.taskade.com/settings/api). Put it in the environment variable `TASKADE_TOKEN`, and add `--token`:
 
 ```bash
-export TASKADE_TOKEN=<paste-your-token-here>
+export TASKADE_TOKEN="tskdp_your_token_here"
 npx @taskade/cli plug cursor --token
 ```
 
@@ -310,7 +310,7 @@ npx @taskade/cli plug cursor --token
 - Codex keeps only the name `TASKADE_TOKEN` in its config and reads the token from the environment each time it starts.
 - Claude Desktop takes no token from the CLI.
 
-To check the token, run `doctor` with `TASKADE_TOKEN` set. This capture shows a token that the server does not accept:
+To check the token, run `doctor` with `TASKADE_TOKEN` set. The capture below shows a token that the server does not accept:
 
 {% code overflow="wrap" %}
 ```text
@@ -321,7 +321,7 @@ fail  The server refused the token (401: Invalid or expired token).
 
 ## When the Taskade plugin is installed
 
-The Taskade plugin adds the Taskade skills and the server together. If the plugin is installed in Claude Code or Codex for all of your projects, that client has the server already, and you do not need `plug`.
+The Taskade plugin adds the Taskade skills and the server together. If the plugin is installed in Claude Code or Codex for all of your projects, that client has the server already. You do not need `plug` for that client.
 
 - `plug claude-code` and `plug codex` then say "Already connected" and change nothing. With `--json`, `action` is `already_connected`, and `plugin` holds the id of the plugin, for example `taskade@taskade-skills`.
 - `--token` still adds an entry, and so does `plug claude-code --project`.
@@ -354,7 +354,7 @@ The file is not valid JSON, and JSON with comments counts as not valid. The CLI 
 
 ### Why do I see no Taskade tools after plug?
 
-The client has the server, but you did not sign in yet. `plug` starts the sign-in only for Codex. For the other clients, do the step on the `Next:` line of `plug`. On a Free workspace, verify your email address first.
+The client has the server, but you did not sign in yet. `plug` starts the sign-in only for Codex. For the other clients, do the step on the `Next:` line of `plug`. On a Free workspace, you need a verified email.
 
 ### Why can the CLI not add Taskade to Claude Desktop?
 
