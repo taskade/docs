@@ -1,11 +1,11 @@
 ---
 description: >-
-  Run the local Taskade MCP server and connect Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf to your workspace projects, tasks, agents, and media.
+  Run the local Taskade MCP server and connect Claude Desktop, Claude Code, Grok Build (formerly Cursor), VS Code, or Windsurf to your workspace projects, tasks, agents, and media.
 ---
 
 # Workspace MCP
 
-Workspace MCP lets Claude Desktop, Cursor or another AI tool on your computer read and change your Taskade projects through a local MCP server.
+Workspace MCP lets Claude Desktop, Grok Build or another AI tool on your computer read and change your Taskade projects through a local MCP server.
 
 Workspace MCP runs `@taskade/mcp-server` on your computer and connects your MCP client to your Taskade workspace. Since version 1.0.0, the local server forwards each request to the [hosted Taskade MCP](genesis-app-mcp.md) by default and serves the hosted tools. With `--legacy`, it serves the tools of version 0.2, which wrap [REST API v1](comprehensive-api-guide/README.md) and add a small set of Action API v2 tools.
 
@@ -25,7 +25,7 @@ You need a token and Node.js.
 | --- | --- |
 | Token | A [personal access token](developers/personal-tokens.md) from [taskade.com/settings/api](https://www.taskade.com/settings/api) |
 | Runtime | Node.js 18 or later, with `npx` |
-| Client | An MCP client that runs local stdio servers: Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf |
+| Client | An MCP client that runs local stdio servers: Claude Desktop, Claude Code, Grok Build, VS Code, or Windsurf |
 | Plan | In the default mode, the plan rule of the hosted server: every plan, Free included, with a daily limit on tool calls. Any plan with `--legacy`: each legacy tool keeps the access rules of the API call that it makes. |
 
 ## What is MCP?
@@ -36,7 +36,7 @@ Your MCP client starts the server on your computer. In the default mode, the ser
 
 ```mermaid
 graph TD
-  A["MCP client<br/>Claude Desktop, Cursor, VS Code"] -->|"MCP tools"| B["@taskade/mcp-server<br/>on your computer"]
+  A["MCP client<br/>Claude Desktop, Grok Build, VS Code"] -->|"MCP tools"| B["@taskade/mcp-server<br/>on your computer"]
   B -->|"Default mode, token from TASKADE_API_KEY"| C["Hosted Taskade MCP<br/>www.taskade.com/mcp"]
   B -->|"Legacy mode"| E["REST API v1 and v2"]
   C --> D["Your Taskade workspace"]
@@ -98,9 +98,9 @@ One command adds the server with its token:
 claude mcp add --transport stdio taskade --env TASKADE_API_KEY=your_api_token_placeholder -- npx -y @taskade/mcp-server
 ```
 
-### Cursor
+### Grok Build
 
-Cursor uses the same shape, in `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project):
+Grok Build uses the same shape, in `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project):
 
 ```json
 {

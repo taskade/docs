@@ -45,7 +45,7 @@ AI agents keep long-term memory. They write this memory to projects in your work
 | Prompt agents, register signed webhooks | [Action API v2](api-v2-reference.md) |
 | Manage agents, export/import bundles | Either version |
 | Call endpoints from any language | [REST API v1](comprehensive-api-guide/README.md) + [Action API v2](api-v2-reference.md) |
-| Give Claude Desktop, Cursor, or other MCP clients access to Taskade projects, tasks, and agents | [Hosted Taskade MCP](genesis-app-mcp.md) or [Workspace MCP](workspace-mcp.md) |
+| Give Claude Desktop, Grok Build (formerly Cursor), or other MCP clients access to Taskade projects, tasks, and agents | [Hosted Taskade MCP](genesis-app-mcp.md) or [Workspace MCP](workspace-mcp.md) |
 | Call the tools of another MCP server from an automation | [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) |
 | Edit Taskade Genesis app source code from your IDE | [Hosted MCP (Taskade Genesis apps)](genesis-app-mcp.md) |
 | Receive real-time events in your app | [Webhooks](webhooks.md) |
@@ -176,7 +176,7 @@ Some `PAYMENT_REQUIRED` errors also have a `featureId` field. It names the plan 
 | [REST API Guide](comprehensive-api-guide/README.md) | REST concepts, examples, and usage patterns, written by hand |
 | [Action API Guide](api-v2-reference.md) | Action (RPC) concepts, examples, and usage patterns, written by hand |
 | [Authentication Guide](developers/authentication.md) | Personal access tokens and OAuth 2.0 (PKCE), including both hosted MCP options |
-| [Workspace MCP](workspace-mcp.md) | Run `@taskade/mcp-server` to connect Claude Desktop, Cursor, and Claude Code ([source](https://github.com/taskade/mcp)) |
+| [Workspace MCP](workspace-mcp.md) | Run `@taskade/mcp-server` to connect Claude Desktop, Grok Build, and Claude Code ([source](https://github.com/taskade/mcp)) |
 | [Workspace MCP - Advanced](workspace-mcp-advanced.md) | Setup for more than one client, troubleshooting, and security |
 | [Hosted Taskade MCP](genesis-app-mcp.md) | Connect to `https://www.taskade.com/mcp` with OAuth or a Personal Access Token. Create and manage projects, edit tasks, manage and prompt agents, and edit Taskade Genesis app source |
 | [MCP Client connector](https://www.taskade.com/learn/connect/mcp-client-integration) | Outbound MCP through an **automation**. Point the connector at a remote MCP server. A custom agent can also call one with its MCP Client tool ([which MCP?](mcp-overview.md)) |

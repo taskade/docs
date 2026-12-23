@@ -290,7 +290,7 @@ Your app solves a real business problem. In this step, you put it in front of re
 2. **Custom domain**: Publish on your own domain, for example `app.yourcompany.com`, on Starter and up.
 3. **Community**: List your app in Taskade App Factory. To let others clone it, set **Let others clone** to **Free** or **Paid**.
 4. **Public link**: Share one link with external users.
-5. **Hosted Taskade MCP** (every plan): Connect Claude, Cursor, or another MCP client to your workspace. You can then make projects, manage agents, and edit the source of your app from your IDE. Read [Hosted Taskade MCP](../../apis-living-system-development/genesis-app-mcp.md).
+5. **Hosted Taskade MCP** (every plan): Connect Claude, Grok Build (formerly Cursor), or another MCP client to your workspace. You can then make projects, manage agents, and edit the source of your app from your IDE. Read [Hosted Taskade MCP](../../apis-living-system-development/genesis-app-mcp.md).
 
 ### **Getting It Live**
 
