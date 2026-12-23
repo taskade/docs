@@ -290,6 +290,8 @@ The Action API checks the target workspace's plan before an import creates anyth
 
 A bundle of only projects, templates, and media imports on every plan. A ZIP or `.tsk` upload can be at most **50 MB**.
 
+After an import, Taskade turns on an imported automation only when it is complete: every input is set, and every connection that it needs exists in the target workspace. An automation with a webhook trigger or an agent tool trigger stays off. Turn it on yourself in the target workspace.
+
 Export requires permission to create a bundle in the source workspace.
 
 Read the live `X-Rate-Limit-*` response headers for the current request budget. See [Rate Limits](api-v2-reference.md#rate-limits).

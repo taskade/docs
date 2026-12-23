@@ -108,7 +108,7 @@ Use this as the canonical overview: [Workspace DNA](genesis-living-system-builde
 
 ### Is Taskade free?
 
-Yes, the [Free plan](https://www.taskade.com/pricing) includes 3 Taskade Genesis apps, 1 AI agent and 2 workspace members. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+Yes, the [Free plan](https://www.taskade.com/pricing) includes 3 Taskade Genesis apps, 1 AI agent and 2 workspace members. Free has no monthly AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
 
 ### Does Taskade connect project management to development and communication tools?
 

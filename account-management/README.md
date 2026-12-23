@@ -122,7 +122,7 @@ Account deletion is irreversible. Export any data you need before deleting your 
 
 ## Build an App for Your Team
 
-Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. You can build apps on every plan, Free included.
+Taskade Genesis turns one prompt into a live, hosted app with its own data, AI agents and automations. Taskade Genesis works on every plan, Free included. A build uses AI credits, and Free has no monthly AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend.
 
 ### Clone a ready app
 

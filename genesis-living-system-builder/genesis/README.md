@@ -106,7 +106,7 @@ Taskade Genesis turns one prompt into a live, hosted app with its own data, AI a
 
 ### Is Taskade Genesis free?
 
-Yes. Taskade Genesis works on every plan, Free included: Free holds 3 apps in each workspace, and paid plans have no app limit. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend.
+Taskade Genesis works on every plan, Free included: Free holds 3 apps in each workspace, and paid plans have no app limit. A build uses AI credits, and Free has no monthly AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend.
 
 ### Do I need to know how to code?
 

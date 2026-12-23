@@ -5,7 +5,7 @@ description: >-
 
 # Quick Start Guide
 
-In about 5 minutes, you have a free account and your first live app, built from one prompt.
+In about 5 minutes, you have an account and your first live app. A build uses AI credits, and Free has no monthly AI credits. On Free, you earn AI credits first, or you clone a free App Kit.
 
 ## What is Taskade?
 
@@ -192,7 +192,7 @@ You do not have to build apps. Taskade also works as a project tool:
 
 ### Is Taskade free to start?
 
-Yes: the [Free plan](https://www.taskade.com/pricing) includes 2 workspace members, 3 Taskade Genesis apps and 1 AI agent. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+Yes: the [Free plan](https://www.taskade.com/pricing) includes 2 workspace members, 3 Taskade Genesis apps and 1 AI agent. Free has no monthly AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
 
 ### Do I need to write code to build an app?
 

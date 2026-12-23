@@ -451,7 +451,7 @@ No. You describe the app in plain English, and Taskade Genesis writes the code. 
 
 ### Which plan do I need to publish a Space App?
 
-You can build and publish a Space App on every plan, Free included. A custom domain needs Starter or above, and App Analytics needs Business or above. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
+You can publish a Space App on every plan, Free included. A build uses AI credits, and Free has no monthly AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. A custom domain needs Starter or above, and App Analytics needs Business or above. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ***
 
