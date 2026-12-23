@@ -189,7 +189,7 @@ Each check starts with its result. A check that does not fit in 80 columns has o
 | `--` | The CLI skipped the check. A client that is not on your computer and a client with no `taskade` server get this line. It is not a failure, and a `Next:` line below it is an offer |
 | `Next:` | The next step for the check above it. The CLI prints it when it knows the step |
 
-At the end, `doctor` prints `Every check passed.` or `A check failed.` The exit code is 0 when every check passes and 1 when a check fails.
+At the end, `doctor` prints `Every check passed.` or `A check failed. Read each fail line.` After a failure, one more line tells you about the `Next:` lines. The exit code is 0 when every check passes and 1 when a check fails.
 
 ### An entry that points at another address
 
@@ -377,10 +377,12 @@ An agent that reads no web page can learn the CLI from this object. It holds `ve
 
 Some agents run a command in a terminal where nobody can answer. When one of the variables below is set, `plug` with a client name asks no question. It shows the change, changes nothing, and gives the command to run after you agree:
 
+{% code overflow="wrap" %}
 ```text
 CLAUDECODE is set. The CLI asks an AI agent no question.
 Nothing changed. After the user agrees, run: npx -y @taskade/cli plug cursor --yes
 ```
+{% endcode %}
 
 | Variable | Agent |
 | --- | --- |
@@ -448,7 +450,7 @@ The `taskade` entry of that client holds an address that is not `https://www.tas
 
 ### Why does plug print the change and not apply it?
 
-The command does not run in a terminal, or a [variable of an AI agent](#an-ai-agent-in-a-terminal) is set, so the CLI does not ask you. Its last line gives the command that applies the change. Run that command.
+For Claude Desktop, `plug` never applies a change. It prints a link and the steps, and you add the connector. For each other client, the command does not run in a terminal, or a [variable of an AI agent](#an-ai-agent-in-a-terminal) is set, so the CLI does not ask you. Its last line gives the command that applies the change. Run that command.
 
 ### Why does plug say that a command is not on my PATH?
 
