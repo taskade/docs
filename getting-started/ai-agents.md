@@ -90,7 +90,7 @@ The command installs skill files, not the server, so add `https://www.taskade.co
 | --- | --- |
 | Claude Code | `claude plugin marketplace add taskade/skills`, then `claude plugin install taskade@taskade-skills`. Run `/mcp`, select **taskade**, and sign in |
 | Codex | `codex plugin marketplace add taskade/skills`, then install Taskade from the plugin list in Codex |
-| Gemini CLI | `gemini extensions install https://github.com/taskade/mcp` |
+| Gemini CLI | `gemini extensions install https://github.com/taskade/mcp --ref main` |
 
 Install the skills from one source only, because each source uses the same skill names.
 
