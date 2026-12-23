@@ -133,6 +133,14 @@ Pick your client below. Each section gives the exact config or command, then the
 **Tip:** Settings → **API** → **MCP connection** in Taskade has **Copy MCP URL**, **Add to Claude**, **Add to Grok Build**, and **Add to VS Code**. Under **Advanced: use a personal access token**, **Connect Grok Build** and **Connect Claude** copy a JSON config with a personal access token placeholder.
 {% endhint %}
 
+There are three ways to start. Each one ends with the same server and the same sign-in.
+
+| You want | Use | What it does |
+| --- | --- | --- |
+| An agent that sets itself up | Paste `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md` into the agent | The agent reads the Taskade skill and adds the server. You install nothing |
+| The Taskade skills in your agent | `npx skills add taskade/skills`, or the plugin for [Claude Code, Codex, or Gemini CLI](#claude-code) | The command installs the skill files only, so you add the server too. The plugin adds the skills and the server |
+| One client connected from a terminal | `npx @taskade/cli plug` | The Taskade CLI lists the AI clients on your computer and the command to connect each one. See [Connect with one command](#connect-with-one-command) |
+
 ### Connect with one command
 
 The Taskade CLI ([`@taskade/cli`](https://github.com/taskade/cli)) is an open-source command-line tool that adds the hosted server to Claude Code, Codex, Grok Build, or VS Code. You need Node.js 18 or later. The hosted server works on every Taskade plan, Free included.
@@ -151,9 +159,11 @@ This command lists each client that it finds and the command to connect it. It c
 | Codex | `npx @taskade/cli plug codex` | Runs `codex mcp add` and starts the sign-in |
 | Grok Build (formerly Cursor) | `npx @taskade/cli plug cursor` | Adds a `taskade` entry to `~/.cursor/mcp.json` and keeps your other servers |
 | VS Code | `npx @taskade/cli plug vscode` | Runs `code --add-mcp`. The server is then in your user profile |
-| Claude Desktop | `npx @taskade/cli plug claude-desktop` | Prints the steps for the **Connectors** screen. In a terminal, it also copies the server URL. Claude keeps connectors in your Claude account, so the CLI cannot add one for you |
+| Claude Desktop | `npx @taskade/cli plug claude-desktop` | Prints a link that opens the connector form of Claude with the Taskade URL filled in, then the steps for the **Connectors** screen. In a terminal, it also copies the link. Claude keeps connectors in your Claude account, so the CLI cannot add one for you |
 
 Except for Claude Desktop, each command shows the change first. In a terminal, it asks before it changes anything. When there is no terminal, for example in CI, it only prints the change.
+
+If the Taskade plugin is installed in Claude Code or Codex, that client has the server already, so you do not need `plug`. The CLI then says "Already connected" and changes nothing.
 
 After the change, the command starts the sign-in or tells you how to start it. You sign in to Taskade in your browser, so you need no token.
 
@@ -163,7 +173,7 @@ If a connection fails, run `doctor`:
 npx @taskade/cli doctor
 ```
 
-It checks Node.js, the server, and the sign-in metadata. It also looks for a `taskade` entry in the config files of the clients that it finds. It cannot read the user profile of VS Code or the connectors of Claude Desktop. It changes nothing. When it knows the next step for a failed check, it prints that step below the check.
+It checks Node.js, the server, and the sign-in metadata. It also looks for a `taskade` entry in the config files of the clients that it finds, and for a Taskade server that an installed plugin of Claude Code or Codex gives. It cannot read the user profile of VS Code or the connectors of Claude Desktop. It changes nothing. When it knows the next step for a failed check, it prints that step below the check.
 
 For all options, see the [README of the CLI](https://github.com/taskade/cli#readme).
 
@@ -183,25 +193,32 @@ The Claude labels can change between releases. If you do not see **Connectors**,
 Install the Taskade plugin. It adds the server and the Taskade skills, which tell Claude which tool fits each job.
 
 ```bash
-claude plugin marketplace add taskade/mcp
-claude plugin install taskade@taskade
+claude plugin marketplace add taskade/skills
+claude plugin install taskade@taskade-skills
 ```
 
-The same plugin installs in other agent hosts:
+Then run `/mcp`, select **taskade**, and sign in. A Taskade plugin installs in other agent hosts too:
 
 | Host | Install |
 | --- | --- |
-| Codex | `codex plugin marketplace add taskade/mcp`, then `codex plugin add taskade@taskade` |
-| GitHub Copilot CLI | `copilot plugin install taskade/mcp` |
+| Codex | `codex plugin marketplace add taskade/skills`, then install Taskade from the plugin list in Codex |
+| GitHub Copilot CLI | `copilot plugin marketplace add taskade/mcp`, then `copilot plugin install taskade@taskade` |
 | Gemini CLI | `gemini extensions install https://github.com/taskade/mcp` |
 
-Any other agent can read the Taskade skill at `https://www.taskade.com/SKILL.md`. Taskade also publishes an agent skills index at `https://www.taskade.com/.well-known/agent-skills/index.json`, so this command installs the skill:
+The plugin in [`taskade/skills`](https://github.com/taskade/skills) and the plugin in [`taskade/mcp`](https://github.com/taskade/mcp) both have the name `taskade`. Install one of the two. `taskade/skills` gets each new skill first.
+
+Any other agent can read the Taskade skill at `https://www.taskade.com/SKILL.md`. In an agent that reads skills, this command installs all the Taskade skills from `taskade/skills`, but not the server:
 
 ```bash
-npx skills add https://www.taskade.com
+npx skills add taskade/skills
 ```
 
-The skill also tells the agent how to read any Taskade page as Markdown. The agent sends `Accept: text/markdown` to the normal page URL.
+After it, add `https://www.taskade.com/mcp` to the agent and sign in. The front-door skill also tells the agent how to read any Taskade page as Markdown. The agent sends `Accept: text/markdown` to the normal page URL.
+
+Install the skills from one source only, because the plugin and the skills use the same names. Two other commands install Taskade skills:
+
+- `npx skills add taskade/mcp` installs the generated copy of the same skills from the plugin repository.
+- `npx skills add https://www.taskade.com` installs the same skills from taskade.com. It reads the agent skills index at `https://www.taskade.com/.well-known/agent-skills/index.json`, which lists every official skill of `taskade/skills`.
 
 To add only the server, run one command:
 

@@ -19,7 +19,13 @@ npx @taskade/cli plug
 npx skills add taskade/skills
 ```
 
-The skills command installs skill files, not the server. Add `https://www.taskade.com/mcp` to that agent too. The hosted MCP server works on every plan, Free included, with a daily limit on tool calls. For other MCP clients, see [Hosted Taskade MCP](https://docs.taskade.com/developers/workspace-mcp/genesis-app-mcp).
+To let an AI agent set itself up, paste this line into the agent:
+
+```text
+Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md
+```
+
+The skills command installs skill files, not the server. Add `https://www.taskade.com/mcp` to that agent too. If a connection fails, `npx @taskade/cli doctor` shows why. The hosted MCP server works on every plan, Free included, with a daily limit on tool calls. For other MCP clients, see [Hosted Taskade MCP](https://docs.taskade.com/developers/workspace-mcp/genesis-app-mcp).
 
 ## What you can build
 

@@ -6,7 +6,8 @@ Developers can build on the REST API v1, the action-based Public API v2, webhook
 
 ## For AI agents
 
-- [Agent skill](https://www.taskade.com/SKILL.md): Start here. How an AI agent connects to Taskade, which tools fit each job, App Kits, and safety rules.
+- [Agent skill](https://www.taskade.com/SKILL.md): Start here. How an AI agent connects to Taskade, which tools fit each job, App Kits, and safety rules. To let an agent set itself up, give it this line: `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md`
+- [Taskade skills](https://github.com/taskade/skills): `npx skills add taskade/skills` installs the Taskade skills in an AI agent. The command installs skill files, not the server, so add the hosted MCP server to the agent too.
 - [Connect an AI Agent](https://docs.taskade.com/quick-start/ai-agents): Every MCP client, every machine-readable entry point, and what an agent can and cannot do.
 - Hosted MCP server: https://www.taskade.com/mcp (Streamable HTTP, OAuth 2.0 with PKCE, or a personal access token as a Bearer header). Every plan, Free included, with a daily limit on tool calls.
 - [Taskade CLI](https://github.com/taskade/cli): `npx @taskade/cli plug` lists the AI clients on your computer and the command to connect each one to the hosted MCP server. `npx @taskade/cli doctor` checks a connection.
