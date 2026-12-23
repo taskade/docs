@@ -172,6 +172,7 @@
   * [Run Your Live App by Talking to Claude](apis-living-system-development/run-your-app-with-ai.md)
   * [Workspace MCP: Advanced](apis-living-system-development/workspace-mcp-advanced.md)
   * [Hosted Taskade MCP](apis-living-system-development/genesis-app-mcp.md)
+* [Taskade CLI](apis-living-system-development/cli.md)
 * [MCP Connectors](genesis-living-system-builder/genesis/mcp-connectors.md)
 * [Webhooks](apis-living-system-development/webhooks.md)
 * [Bundles & App Kits](apis-living-system-development/bundles.md)

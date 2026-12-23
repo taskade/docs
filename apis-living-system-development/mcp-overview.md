@@ -60,7 +60,7 @@ There are three ways to connect a client to the hosted server. [Hosted Taskade M
 
 - For an agent that sets itself up, paste `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md` into the agent.
 - For the Taskade skills in your agent, run `npx skills add taskade/skills`. It installs the skill files only, so you add the server too.
-- For one client connected from a terminal, run `npx @taskade/cli plug`. It lists the AI clients on your computer and the command to connect each one.
+- For one client connected from a terminal, run `npx @taskade/cli plug`. It lists the AI clients on your computer and the command to connect each one. See [Taskade CLI](cli.md).
 
 {% hint style="info" %}
 **Note:** Neither MCP server uploads media. Upload a file with the REST API ([`media-upload`](https://www.taskade.com/docs/rest/media-upload)) or the Action API ([`upload-media`](https://www.taskade.com/docs/actions/upload-media)).

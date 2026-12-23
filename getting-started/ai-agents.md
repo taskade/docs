@@ -31,7 +31,7 @@ There are three ways to start. Each one ends with the same server and the same s
 | --- | --- | --- |
 | An agent that sets itself up | Paste `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md` into the agent | The agent reads the Taskade skill and adds the server. You install nothing |
 | The Taskade skills in your agent | `npx skills add taskade/skills`, or the plugin for [Claude Code, Codex or Gemini CLI](#give-your-agent-the-taskade-skill) | The command installs the skill files only, so you add the server too. The plugin adds the skills and the server |
-| One client connected from a terminal | `npx @taskade/cli plug` | The Taskade CLI lists the AI clients on your computer and the command to connect each one. `npx @taskade/cli doctor` shows why a connection fails |
+| One client connected from a terminal | `npx @taskade/cli plug` | The [Taskade CLI](../apis-living-system-development/cli.md) lists the AI clients on your computer and the command to connect each one. `npx @taskade/cli doctor` shows why a connection fails |
 
 ## Connect in two minutes
 
@@ -52,13 +52,13 @@ The Claude Code command:
 claude mcp add --transport http taskade https://www.taskade.com/mcp
 ```
 
-To connect a client from a terminal, use the Taskade CLI ([`@taskade/cli`](https://github.com/taskade/cli)). You need Node.js 18 or later. This command lists the AI clients on your computer and the command to connect each one. It changes nothing:
+To connect a client from a terminal, use the [Taskade CLI](../apis-living-system-development/cli.md) ([`@taskade/cli`](https://github.com/taskade/cli)). You need Node.js 18 or later. This command lists the AI clients on your computer and the command to connect each one. It changes nothing:
 
 ```bash
 npx @taskade/cli plug
 ```
 
-Then run the command for your client, for example `npx @taskade/cli plug claude-code`. The CLI connects Claude Code, Codex, Grok Build (formerly Cursor) and VS Code. For Claude Desktop, it gives a link and the steps, because only you can add a connector in Claude. If the Taskade plugin is installed in Claude Code or Codex, that client has the server already, so you do not need `plug`. If a connection fails, run `npx @taskade/cli doctor`.
+Then run the command for your client, for example `npx @taskade/cli plug claude-code`. The CLI connects Claude Code, Codex, Grok Build (formerly Cursor) and VS Code. For Claude Desktop, it gives a link and the steps, because only you can add a connector in Claude. If the Taskade plugin is installed in Claude Code or Codex, that client has the server already, so you do not need `plug`. If a connection fails, run `npx @taskade/cli doctor`. [Taskade CLI](../apis-living-system-development/cli.md) has every command and option.
 
 After you add the server, restart the client and sign in. Then ask the client to call `list_spaces`. If you get a response, the connection works. An empty list is also a response.
 
