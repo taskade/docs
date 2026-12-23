@@ -151,13 +151,13 @@ First, see which supported clients are on your computer:
 npx @taskade/cli plug
 ```
 
-This command lists each client that it finds and the command to connect it. It changes nothing. Then run `plug` with the name of your client: `claude-code`, `codex`, `cursor` for Grok Build (formerly Cursor), `vscode`, or `claude-desktop`. For example:
+This command lists the clients that it finds, then the other supported clients, each with the command to connect it. It changes nothing. Then run `plug` with the name of your client: `claude-code`, `codex`, `cursor` for Grok Build (formerly Cursor), `vscode`, or `claude-desktop`. For example:
 
 ```bash
 npx @taskade/cli plug claude-code
 ```
 
-Except for Claude Desktop, each command shows the change first. In a terminal, it asks before it changes anything. When there is no terminal, for example in CI, it only prints the change. For Claude Desktop, the CLI prints a link that opens the connector form of Claude, then the steps, because Claude keeps connectors in your Claude account.
+Except for Claude Desktop, each command shows the change first. In a terminal, it asks before it changes anything. With no terminal, or for an AI agent that it knows, it only prints the change. For Claude Desktop, the CLI prints a link that opens the connector form of Claude, then the steps, because Claude keeps connectors in your Claude account.
 
 After the change, the command starts the sign-in or tells you how to start it. You sign in to Taskade in your browser, so you need no token.
 
