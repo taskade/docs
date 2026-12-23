@@ -103,7 +103,7 @@ Find more App Kits in the [Taskade App Factory](https://www.taskade.com/apps). F
 
 ### Which plan do I need for an internal ops dashboard?
 
-You can build the dashboard and add team sign-in on every plan, Free included. The Free plan includes 3 [Taskade Genesis](../genesis/README.md) apps per workspace, and paid plans have no app limit. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
+Taskade Genesis and team sign-in work on every plan, Free included. A build uses AI credits, and Free has no monthly AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. The Free plan includes 3 [Taskade Genesis](../genesis/README.md) apps per workspace, and paid plans have no app limit. Compare the plans on [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ### How many automation runs does a daily digest use?
 

@@ -96,7 +96,7 @@ Do the checklist, select the correct plan and credits, and launch. Read [Go-live
 
 ### Can I run a business app on the Free plan?
 
-Yes, with limits: on Free, a workspace holds up to 3 Taskade Genesis apps, and automations get 10 runs per billing period. A custom domain needs Starter or above, and an app password needs Pro or above. Compare plans at [taskade.com/pricing](https://www.taskade.com/pricing).
+Yes, with limits: on Free, a workspace holds up to 3 Taskade Genesis apps, and automations get 10 runs per billing period. A build uses AI credits, and Free has no monthly AI credits. A custom domain needs Starter or above, and an app password needs Pro or above. Compare plans at [taskade.com/pricing](https://www.taskade.com/pricing).
 
 ### Can each client see only their own records?
 

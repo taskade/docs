@@ -361,7 +361,7 @@ You can clone an app when its creator turned on **Let others clone**. A kit with
 
 ### Do these prompts work on the Free plan?
 
-Yes. Taskade Genesis works on every plan, and Free holds 3 apps in each workspace. Automations run on every plan, with 10 runs in each billing period on Free, and premium integrations need a paid plan.
+Yes, when your workspace has AI credits. Taskade Genesis works on every plan, and Free holds 3 apps in each workspace. A build uses AI credits, and Free has no monthly AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. Automations run on every plan, with 10 runs in each billing period on Free, and premium integrations need a paid plan.
 
 ### How do I change an app after Taskade Genesis builds it?
 

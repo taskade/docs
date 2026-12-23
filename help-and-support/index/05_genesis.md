@@ -332,7 +332,7 @@ You do not need to know these technical parts to build an app.
 
 ### Is Taskade Genesis free?
 
-Yes, the Free plan includes 3 Taskade Genesis apps. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+The Free plan includes 3 Taskade Genesis apps. A build uses AI credits, and Free has no monthly AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
 
 ### Do I need to write code to build an app?
 

@@ -83,7 +83,7 @@ Yes. The Taskade API lets your own code read and change your Taskade data. The R
 
 ### Is Taskade free?
 
-Yes: the [Free plan](https://www.taskade.com/pricing) includes 2 workspace members, 3 Taskade Genesis apps and 1 AI agent. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
+Yes: the [Free plan](https://www.taskade.com/pricing) includes 2 workspace members, 3 Taskade Genesis apps and 1 AI agent. Free has no monthly AI credits. On Free, you earn free AI credits when you clone your first app, invite a teammate or refer a friend. You can upgrade any time.
 
 ### Where can I read the help center articles?
 

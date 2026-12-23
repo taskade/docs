@@ -33,7 +33,7 @@ Taskade gets the app bundle and imports it into your workspace.
 
 Import works with a repo that holds an exported Taskade app. Import does not change a normal code repo into an app.
 
-If your plan includes automations, the full app kit comes in: projects, agents and automations. Taskade **turns on the automations automatically** after the import. Thus the app is ready to run, and you do not have to configure it. On a plan without automations (Free), Taskade stops the import of an app that holds automations and asks you to upgrade.
+If your plan includes automations, the full app kit comes in: projects, agents and automations. After the import, Taskade turns on each automation that is complete and needs no connected account. An automation that starts from a webhook or by hand stays off, and so does one that needs a connected account. Open each one and turn it on when it is ready. On a plan without automations (Free), Taskade stops the import of an app that holds automations and asks you to upgrade.
 
 ### From a Private Repository
 
