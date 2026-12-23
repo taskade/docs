@@ -73,7 +73,7 @@ https://booking.restaurantname.com
 
 **Plan requirements:**
 
-* A Taskade Pro plan or higher
+* A Taskade Starter plan or higher
 * Admin access to your workspace
 * Ownership of the domain, and access to its DNS settings
 
