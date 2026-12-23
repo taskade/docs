@@ -177,7 +177,7 @@ Each check is one line. The start of the line gives the result.
 | `--` | The CLI skipped the check. A client that is not on your computer and a client with no `taskade` server get this line. It is not a failure |
 | `Next:` | The next step for the line above it. The CLI prints it when it knows the step |
 
-The last line is `Every check passed.` or `A check failed.` The exit code is 0 when every check passes and 1 when a check fails.
+The last line starts with `Every check passed.` or `A check failed.` The exit code is 0 when every check passes and 1 when a check fails.
 
 ### An entry that points at another address
 
@@ -301,7 +301,7 @@ npx @taskade/cli plug cursor --token
 ```
 
 {% hint style="warning" %}
-**Warning:** With `--token`, the config file holds your token, and anyone who can read the file can use your Taskade account. Do not commit a project file that holds a token.
+**Warning:** With `--token`, the config of Claude Code, Grok Build, and VS Code holds your token. Anyone who can read the file can use your Taskade account. Do not commit a project file that holds a token. The config of Codex holds only the name `TASKADE_TOKEN`.
 {% endhint %}
 
 - The CLI reads the token only from `TASKADE_TOKEN`. It refuses a token on the command line, because your shell history keeps it.
