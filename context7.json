@@ -5,11 +5,12 @@
   "projectTitle": "Taskade Docs",
   "description": "Taskade is a workspace for projects, AI agents and automations. Taskade Genesis builds a running app from one prompt. This repository holds the product guides and the developer guides for the REST API, webhooks and the MCP server.",
   "excludeFolders": ["changelog", "updates-and-timeline", "contributing", ".gitbook", ".github"],
-  "excludeFiles": ["SECURITY.md", "contributing.md", "LICENSE"],
+  "excludeFiles": ["SECURITY.md", "CODE_OF_CONDUCT.md", "contributing.md", "LICENSE"],
   "rules": [
     "The developer docs with the current API reference are at https://www.taskade.com/docs. An index for agents is at https://www.taskade.com/docs/llms.txt.",
     "The REST API reference is at https://www.taskade.com/docs/rest. Send a personal access token for a script, or an OAuth 2.0 token for an app that acts for other users.",
     "The hosted MCP server is at https://www.taskade.com/mcp (Streamable HTTP, OAuth sign-in). It works on every Taskade plan, Free included. Setup is at https://www.taskade.com/docs/mcp.",
+    "The Taskade CLI connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted MCP server. With no client name, npx @taskade/cli plug only lists the AI clients on the computer and the command for each one.",
     "For agent setup steps, read https://www.taskade.com/SKILL.md."
   ]
 }

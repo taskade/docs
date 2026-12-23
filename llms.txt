@@ -9,6 +9,7 @@ Developers can build on the REST API v1, the action-based Public API v2, webhook
 - [Agent skill](https://www.taskade.com/SKILL.md): Start here. How an AI agent connects to Taskade, which tools fit each job, App Kits, and safety rules.
 - [Connect an AI Agent](https://docs.taskade.com/quick-start/ai-agents): Every MCP client, every machine-readable entry point, and what an agent can and cannot do.
 - Hosted MCP server: https://www.taskade.com/mcp (Streamable HTTP, OAuth 2.0 with PKCE, or a personal access token as a Bearer header). Every plan, Free included, with a daily limit on tool calls.
+- [Taskade CLI](https://github.com/taskade/cli): `npx @taskade/cli plug` lists the AI clients on your computer and the command to connect each one to the hosted MCP server. `npx @taskade/cli doctor` checks a connection.
 - [API catalog (RFC 9727)](https://www.taskade.com/.well-known/api-catalog): The machine-readable list of Taskade APIs.
 - [Developer docs index](https://www.taskade.com/docs/llms.txt): taskade.com/docs pages, each with a Markdown copy at the same URL plus `.md`.
 - Docs MCP server: https://docs.taskade.com/~gitbook/mcp (public, no sign-in). Three tools: `searchDocumentation` and `getPage` search and read this documentation site, and `sendFeedback` reports a docs problem. It is separate from the hosted Taskade MCP server, which works in your workspace.

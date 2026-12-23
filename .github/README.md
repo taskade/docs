@@ -12,6 +12,9 @@ Describe an app in one prompt, and Taskade Genesis builds it as a live app with 
 # Claude Code: connect the hosted Taskade MCP server. Then type /mcp and sign in.
 claude mcp add --transport http taskade https://www.taskade.com/mcp
 
+# Any supported client: list the AI clients on your computer and the command to connect each one
+npx @taskade/cli plug
+
 # Any coding agent: install the Taskade skills
 npx skills add taskade/skills
 ```
@@ -65,8 +68,10 @@ This repository is the source of [docs.taskade.com](https://docs.taskade.com), t
 | Hosted MCP server (add it to your MCP client) | `https://www.taskade.com/mcp` |
 | MCP guide | [taskade.com/docs/mcp](https://www.taskade.com/docs/mcp) |
 | MCP server package and agent plugin (open source) | [github.com/taskade/mcp](https://github.com/taskade/mcp) |
+| CLI that connects an AI client to the MCP server (open source) | [github.com/taskade/cli](https://github.com/taskade/cli) |
 | Agent skill | [taskade.com/SKILL.md](https://www.taskade.com/SKILL.md) |
 | Agent skills (open source) | [github.com/taskade/skills](https://github.com/taskade/skills) |
+| All public Taskade repositories | [github.com/taskade](https://github.com/taskade) |
 | `llms.txt` | [taskade.com/llms.txt](https://www.taskade.com/llms.txt) |
 | AI models | [taskade.com/models](https://www.taskade.com/models) |
 | Changelog | [taskade.com/changelog](https://www.taskade.com/changelog) |
