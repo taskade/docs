@@ -86,8 +86,8 @@ Use this as the canonical overview: [Workspace DNA](genesis-living-system-builde
 
 #### Connect an AI agent (2 minutes)
 
-1. Add the hosted MCP server `https://www.taskade.com/mcp` to your AI client and sign in. In Claude Code: `claude mcp add --transport http taskade https://www.taskade.com/mcp`
-2. Give your agent [**taskade.com/SKILL.md**](https://www.taskade.com/SKILL.md) - the Taskade skill for AI agents
+1. Add the hosted MCP server `https://www.taskade.com/mcp` to your AI client and sign in. In Claude Code: `claude mcp add --transport http taskade https://www.taskade.com/mcp`. For other clients, `npx @taskade/cli plug` lists the AI clients on your computer and the command to connect each one
+2. Give your agent [**taskade.com/SKILL.md**](https://www.taskade.com/SKILL.md) - the Taskade skill for AI agents. Paste `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md` into the agent, or install the full set of skills with `npx skills add taskade/skills`
 3. [**Connect an AI Agent**](getting-started/ai-agents.md) - every client, every entry point, and what an agent can do
 4. Let your agent search these docs: add the docs MCP server `https://docs.taskade.com/~gitbook/mcp` (public, no sign-in)
 
@@ -97,7 +97,7 @@ Use this as the canonical overview: [Workspace DNA](genesis-living-system-builde
 * [**REST API v1**](apis-living-system-development/comprehensive-api-guide/README.md) - Complete RESTful reference (full task CRUD)
 * [**Action API v2**](apis-living-system-development/api-v2-reference.md) - The newer action-based API (agent prompting, bundles)
 * [**Authentication**](apis-living-system-development/developers/authentication.md) - Personal tokens & OAuth 2.0
-* [**Open Source**](https://github.com/taskade) - Public repos: [taskade/mcp](https://github.com/taskade/mcp) (MCP server and Claude Code plugin), [taskade/skills](https://github.com/taskade/skills) (agent skills), [taskade/docs](https://github.com/taskade/docs) (this documentation), [taskade/awesome-vibe-coding](https://github.com/taskade/awesome-vibe-coding) (curated tools index), [taskade/tasks.md](https://github.com/taskade/tasks.md) (agent build ledger spec), [taskade/integrations](https://github.com/taskade/integrations) (Integration Kit)
+* [**Open Source**](https://github.com/taskade) - Public repos: [taskade/mcp](https://github.com/taskade/mcp) (MCP server and Claude Code plugin), [taskade/skills](https://github.com/taskade/skills) (agent skills), [taskade/cli](https://github.com/taskade/cli) (CLI that connects an AI client to the MCP server), [taskade/docs](https://github.com/taskade/docs) (this documentation), [taskade/awesome-vibe-coding](https://github.com/taskade/awesome-vibe-coding) (curated tools index), [taskade/tasks.md](https://github.com/taskade/tasks.md) (agent build ledger spec), [taskade/integrations](https://github.com/taskade/integrations) (Integration Kit)
 * [**Awesome Vibe Coding**](https://github.com/taskade/awesome-vibe-coding) - Curated vibe-coding tools, agents, and Taskade Genesis App Kits
 
 ### Explore docs

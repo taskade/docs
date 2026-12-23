@@ -23,6 +23,16 @@ Taskade turns one prompt into a running app. Your own AI agent can work in that 
 └──────────────────────────┘      └───────────────────────────┘
 ```
 
+## Pick your install path
+
+There are three ways to start. Each one ends with the same server and the same sign-in.
+
+| You want | Use | What it does |
+| --- | --- | --- |
+| An agent that sets itself up | Paste `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md` into the agent | The agent reads the Taskade skill and adds the server. You install nothing |
+| The Taskade skills in your agent | `npx skills add taskade/skills`, or the plugin for [Claude Code, Codex or Gemini CLI](#give-your-agent-the-taskade-skill) | The command installs the skill files only, so you add the server too. The plugin adds the skills and the server |
+| One client connected from a terminal | `npx @taskade/cli plug` | The Taskade CLI lists the AI clients on your computer and the command to connect each one. `npx @taskade/cli doctor` shows why a connection fails |
+
 ## Connect in two minutes
 
 Pick your client. Every client uses the same server: `https://www.taskade.com/mcp` (Streamable HTTP, OAuth 2.0 with PKCE, automatic client registration).
@@ -30,7 +40,7 @@ Pick your client. Every client uses the same server: `https://www.taskade.com/mc
 | Client | Do this |
 | --- | --- |
 | **Claude Code** | Run the Claude Code command below this table, then run `/mcp` and sign in. |
-| **Claude Code plugin** | Run `claude plugin marketplace add taskade/mcp`, then `claude plugin install taskade@taskade`. You get the Taskade skill plus one skill for each job. |
+| **Claude Code plugin** | Run `claude plugin marketplace add taskade/skills`, then `claude plugin install taskade@taskade-skills`. You get the server, the Taskade skill and one skill for each job. Then run `/mcp` and sign in. |
 | **Claude (desktop and web)** | **Settings → Connectors → Add custom connector**. Name it `Taskade` and paste the URL. |
 | **Grok Build, VS Code** | In Taskade, open **Settings → API → MCP connection** and click **Add to Grok Build** or **Add to VS Code**. |
 | **Any other MCP client** | Add the URL as a remote MCP server or connector, then sign in. |
@@ -41,6 +51,14 @@ The Claude Code command:
 ```bash
 claude mcp add --transport http taskade https://www.taskade.com/mcp
 ```
+
+To connect a client from a terminal, use the Taskade CLI ([`@taskade/cli`](https://github.com/taskade/cli)). You need Node.js 18 or later. This command lists the AI clients on your computer and the command to connect each one. It changes nothing:
+
+```bash
+npx @taskade/cli plug
+```
+
+Then run the command for your client, for example `npx @taskade/cli plug claude-code`. The CLI connects Claude Code, Codex, Grok Build (formerly Cursor) and VS Code. For Claude Desktop, it gives a link and the steps, because only you can add a connector in Claude. If the Taskade plugin is installed in Claude Code or Codex, that client has the server already, so you do not need `plug`. If a connection fails, run `npx @taskade/cli doctor`.
 
 After you add the server, restart the client and sign in. Then ask the client to call `list_spaces`. If you get a response, the connection works. An empty list is also a response.
 
@@ -59,6 +77,22 @@ Full setup for each client, the tool list, and fixes: [Hosted Taskade MCP](../ap
 Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md
 ```
 {% endcode %}
+
+This prompt needs no install. To install the full set of Taskade skills from [taskade/skills](https://github.com/taskade/skills), run this command in a terminal:
+
+```bash
+npx skills add taskade/skills
+```
+
+The command installs skill files, not the server, so add `https://www.taskade.com/mcp` to that agent too. In these agents, a plugin adds the skills and the server together:
+
+| Agent | Install |
+| --- | --- |
+| Claude Code | `claude plugin marketplace add taskade/skills`, then `claude plugin install taskade@taskade-skills`. Run `/mcp`, select **taskade**, and sign in |
+| Codex | `codex plugin marketplace add taskade/skills`, then install Taskade from the plugin list in Codex |
+| Gemini CLI | `gemini extensions install https://github.com/taskade/mcp` |
+
+Install the skills from one source only, because each source uses the same skill names.
 
 ## Machine-readable entry points
 
@@ -79,6 +113,7 @@ Every URL below is public and works without a sign-in.
 | Source of this docs site | [github.com/taskade/docs](https://github.com/taskade/docs) |
 | MCP server and plugin source | [github.com/taskade/mcp](https://github.com/taskade/mcp) |
 | Agent skills source | [github.com/taskade/skills](https://github.com/taskade/skills) |
+| Taskade CLI source | [github.com/taskade/cli](https://github.com/taskade/cli) |
 
 ## Let your agent search these docs
 

@@ -56,6 +56,12 @@ If you need a REST API v1 operation that the hosted server does not expose, use 
 
 Since version 1.0.0, `@taskade/mcp-server` forwards each request to the hosted server by default. `--legacy` starts the REST API v1 tools of version 0.2.
 
+There are three ways to connect a client to the hosted server. [Hosted Taskade MCP](genesis-app-mcp.md#connecting-your-client) has the steps for each one:
+
+- For an agent that sets itself up, paste `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md` into the agent.
+- For the Taskade skills in your agent, run `npx skills add taskade/skills`. It installs the skill files only, so you add the server too.
+- For one client connected from a terminal, run `npx @taskade/cli plug`. It lists the AI clients on your computer and the command to connect each one.
+
 {% hint style="info" %}
 **Note:** Neither MCP server uploads media. Upload a file with the REST API ([`media-upload`](https://www.taskade.com/docs/rest/media-upload)) or the Action API ([`upload-media`](https://www.taskade.com/docs/actions/upload-media)).
 {% endhint %}
