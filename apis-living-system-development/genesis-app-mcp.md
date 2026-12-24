@@ -288,13 +288,16 @@ Start the server from `mcp.json`, and sign in when VS Code asks. Use the Taskade
 
 Open the [Taskade plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adaa1c62afc8191b378f12c8a6ea023), select **Connect**, and sign in to Taskade. You do not need an API key.
 
-If you cannot use the plugin, add the server by hand. ChatGPT connects to a remote MCP server as a custom connector in developer mode. It uses OAuth only.
+If you cannot use the plugin, add the server by hand. Use ChatGPT on the web and add a custom MCP server. It uses OAuth only. You do not need developer mode.
 
-1. In ChatGPT settings, turn on developer mode for apps and connectors.
-2. Create a connector. Type `Taskade` as the name and `https://www.taskade.com/mcp` as the server URL.
-3. Select OAuth as the authentication. Sign in to Taskade and allow access.
+1. In ChatGPT, open **Plugins**.
+2. Select the plus button, then select **Add custom MCP server**.
+3. Type `Taskade` as the name and `https://www.taskade.com/mcp` as the server URL.
+4. Select OAuth as the authentication.
+5. Read the risk warning, select **I understand and want to continue**, then select **Create as a plugin**.
+6. Sign in to Taskade when ChatGPT asks, and allow access.
 
-Developer mode is available only on some ChatGPT plans, and the labels change often. If you cannot find it, search the ChatGPT help for "developer mode" and "connectors".
+Custom MCP servers are available on ChatGPT Business and Enterprise/Edu, on the web, and a workspace admin controls who can add one. The labels change often. The reference is the OpenAI help page [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
 
 ### Windsurf
 
