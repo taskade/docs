@@ -10,7 +10,12 @@
     "The developer docs with the current API reference are at https://www.taskade.com/docs. An index for agents is at https://www.taskade.com/docs/llms.txt.",
     "The REST API reference is at https://www.taskade.com/docs/rest. Send a personal access token for a script, or an OAuth 2.0 token for an app that acts for other users.",
     "The hosted MCP server is at https://www.taskade.com/mcp (Streamable HTTP, OAuth sign-in). It works on every Taskade plan, Free included. Setup is at https://www.taskade.com/docs/mcp.",
-    "The Taskade CLI connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted MCP server. With no client name, npx @taskade/cli plug only lists the AI clients on the computer and the command for each one.",
-    "For agent setup steps, read https://www.taskade.com/SKILL.md."
+    "The Taskade CLI connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted MCP server. With no client name, its command `plug` only lists the AI clients on the computer and the command for each one.",
+    "For agent setup steps, read https://www.taskade.com/SKILL.md.",
+    "The Taskade skills for an AI agent are the package `taskade/skills` (https://github.com/taskade/skills). A skills install adds the skill files only, so add the hosted MCP server https://www.taskade.com/mcp too.",
+    "The Taskade CLI is the npm package `@taskade/cli`. Its command `plug <client>` connects one AI client from a terminal. Show the user the change before you apply it. The guide is at https://docs.taskade.com/developers/cli.",
+    "The command `doctor` of the Taskade CLI checks the connection to the hosted MCP server and shows why it fails. It changes nothing.",
+    "The hosted MCP server needs no API key: the user signs in with a Taskade account in the browser. For a machine with no browser, use a personal access token.",
+    "Write the name of the editor as Grok Build (formerly Cursor). Its client name in the Taskade CLI is `cursor`."
   ]
 }
