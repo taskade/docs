@@ -329,7 +329,7 @@ Connect your app to the business tools that you use, and build workflows with ma
 
 ### Business Integrations
 
-Taskade Genesis apps can connect to **100+ business tools** through Taskade integrations. The Free plan includes the standard connectors only. Premium integrations need a paid plan.
+Taskade Genesis apps can connect to your **business tools** through Taskade integrations. The Free plan includes the standard connectors only. Premium integrations need a paid plan.
 
 #### Communication and Collaboration
 

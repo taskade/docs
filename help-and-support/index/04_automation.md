@@ -231,7 +231,7 @@ Every Monday at 9 AM:
 * **Retry if this step fails**: The step tries again when an app is busy or down for a few minutes. You select the wait (1 to 5 minutes) and the number of tries (1 to 5).
 * **Continue if this step fails**: The run continues after a failed step, or stops at that step without a failed status.
 
-## Connect 100+ Tools
+## Connect Your Tools
 
 **Integrations let your automations work in the tools that you use.** Automations run on every plan, Free included. The Free plan has 10 runs for each billing period. Free runs the standard connectors. Premium integrations such as Slack and Gmail need a paid plan. Webhook triggers need Pro and up.
 

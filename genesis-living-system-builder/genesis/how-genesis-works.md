@@ -42,7 +42,7 @@ One prompt gives you these parts:
 | **User Interface** | A React app with shadcn/ui components, a layout for each screen size, and styles that you can change |
 | **Databases** | Project databases with custom fields, relationships, and persistent memory |
 | **AI Agents** | Custom agents trained on your business context. You can put them in your apps |
-| **Automations** | Workflows across 100+ integrated tools (Slack, Gmail, HubSpot, Google Sheets, and more) |
+| **Automations** | Workflows across your connected tools (Slack, Gmail, HubSpot, Google Sheets, and more) |
 | **File Handling** | Upload, storage, and AI processing for documents and media |
 | **Security** | Role-based access control, app sign-in on every plan, password protection (Pro and up), and custom domains (Starter and up) |
 | **Analytics** | Visitor counts, locations, traffic sources, and devices (Business and up) |
