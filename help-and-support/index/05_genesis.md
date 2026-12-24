@@ -36,7 +36,7 @@ flowchart TD
     FEATURES --> UI[User Interface<br/>Professional design]
     FEATURES --> AI[AI Assistant<br/>Business-trained]
     FEATURES --> AUTO[Automations<br/>Workflow logic]
-    FEATURES --> INT[Integrations<br/>100+ tools]
+    FEATURES --> INT[Integrations<br/>Your other tools]
 
     DB --> LIVE[Live & Shareable<br/>Instant URL]
     UI --> LIVE
@@ -58,7 +58,7 @@ flowchart TD
 * **🎨 Screens**: an interface that works on phones and computers
 * **🤖 AI agents**: assistants that use your business knowledge
 * **⚡ Automations**: workflows that run on their own
-* **🔗 Integrations**: connections to 100+ business tools
+* **🔗 Integrations**: connections to your business tools
 
 ## How Genesis Works (From Description to Application)
 
@@ -326,7 +326,7 @@ You do not need to know these technical parts to build an app.
 
 **Well done.** You can now build a complete business app from a description.
 
-**Next:** [Chapter 6: Integrations](06_integrations.md) shows how to connect your apps and automations to 100+ business tools.
+**Next:** [Chapter 6: Integrations](06_integrations.md) shows how to connect your apps and automations to your business tools.
 
 ## Frequently asked questions
 

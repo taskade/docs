@@ -1,6 +1,6 @@
 ---
 description: >-
-  Run the local Taskade MCP server and connect Claude Desktop, Claude Code, Grok Build (formerly Cursor), VS Code, or Windsurf to your workspace projects, tasks, agents, and media.
+  Run the local Taskade MCP server and connect Claude Desktop, Claude Code, Grok Build (formerly Cursor), VS Code, or Devin Desktop (formerly Windsurf) to your workspace projects, tasks, agents, and media.
 ---
 
 # Workspace MCP
@@ -25,7 +25,7 @@ You need a token and Node.js.
 | --- | --- |
 | Token | A [personal access token](developers/personal-tokens.md) from [taskade.com/settings/api](https://www.taskade.com/settings/api) |
 | Runtime | Node.js 18 or later, with `npx` |
-| Client | An MCP client that runs local stdio servers: Claude Desktop, Claude Code, Grok Build, VS Code, or Windsurf |
+| Client | An MCP client that runs local stdio servers: Claude Desktop, Claude Code, Grok Build, VS Code, or Devin Desktop |
 | Plan | In the default mode, the plan rule of the hosted server: every plan, Free included, with a daily limit on tool calls. Any plan with `--legacy`: each legacy tool keeps the access rules of the API call that it makes. |
 
 ## What is MCP?
@@ -143,9 +143,9 @@ Add `.vscode/mcp.json` to your workspace. VS Code uses `servers`. The `${input:â
 }
 ```
 
-### Windsurf
+### Devin Desktop (formerly Windsurf)
 
-Add the server to `~/.codeium/windsurf/mcp_config.json`:
+Add the server to `~/.config/devin/mcp_config.json`. On Windows, the file is `%APPDATA%\devin\mcp_config.json`.
 
 ```json
 {

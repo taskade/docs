@@ -1,6 +1,6 @@
 ---
 description: >-
-  Connect Taskade to 100+ tools such as Slack, Google Workspace, HubSpot and GitHub to sync data both ways, react to events and add AI steps to your work.
+  Connect Taskade to tools such as Slack, Google Workspace, HubSpot and GitHub to sync data both ways, react to events and add AI steps to your work.
 title: 'Chapter 6: Integrations - Connecting Your Tools'
 ---
 

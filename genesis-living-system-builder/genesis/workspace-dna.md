@@ -58,7 +58,7 @@ AI agents use the context of your workspace to think about your data. They write
 
 ### 3. Execution — Automations
 
-Automations run workflows when an event occurs. They connect your workspace to 100+ outside tools and run 24/7 in the background.
+Automations run workflows when an event occurs. They connect your workspace to your outside tools and run 24/7 in the background.
 
 **What you get:**
 - Native triggers (webhooks on Pro and up, forms, schedules, project events)

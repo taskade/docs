@@ -60,7 +60,7 @@ Taskade works best when three parts stay connected. **Memory** stores knowledge.
 
 <figure><img src=".gitbook/assets/ai-agents-teams.gif" alt="AI agent teams with persistent memory and custom tools"><figcaption>Intelligence — AI agents with persistent memory, custom tools, and slash commands.</figcaption></figure>
 
-<figure><img src=".gitbook/assets/workflows-integrations.gif" alt="Automations connecting 100+ integrations"><figcaption>Execution — automations connect 100+ tools to run work end to end.</figcaption></figure>
+<figure><img src=".gitbook/assets/workflows-integrations.gif" alt="Automations connecting 100+ integrations"><figcaption>Execution — automations connect the tools that you use to run work end to end.</figcaption></figure>
 
 Use this as the canonical overview: [Workspace DNA](genesis-living-system-builder/genesis/workspace-dna.md).
 

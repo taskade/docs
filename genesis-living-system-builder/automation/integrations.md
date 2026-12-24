@@ -5,7 +5,7 @@ description: >-
 
 # Supported Integrations
 
-You can connect Taskade automations to **100+ tools and services** for communication, productivity, AI, and development. Each integration gives you triggers, actions, or both. A trigger is an event that starts an automation. An action is a step that the automation does. Some connectors have only actions or only triggers.
+You can connect Taskade automations to **tools and services** for communication, productivity, AI, and development. Each integration gives you triggers, actions, or both. A trigger is an event that starts an automation. An action is a step that the automation does. Some connectors have only actions or only triggers.
 
 {% hint style="info" %}
 **Plans:** Premium integrations need a paid plan. Pro integrations need Pro and up. The Free plan runs the built-in Taskade steps and the standard connectors: HTTP Request, RSS, Pushover, and MCP Client. The step picker shows the plan badge on each step.

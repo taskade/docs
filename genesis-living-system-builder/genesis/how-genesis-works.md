@@ -42,7 +42,7 @@ One prompt gives you these parts:
 | **User Interface** | A React app with shadcn/ui components, a layout for each screen size, and styles that you can change |
 | **Databases** | Project databases with custom fields, relationships, and persistent memory |
 | **AI Agents** | Custom agents trained on your business context. You can put them in your apps |
-| **Automations** | Workflows across 100+ integrated tools (Slack, Gmail, HubSpot, Google Sheets, and more) |
+| **Automations** | Workflows across your connected tools (Slack, Gmail, HubSpot, Google Sheets, and more) |
 | **File Handling** | Upload, storage, and AI processing for documents and media |
 | **Security** | Role-based access control, app sign-in on every plan, password protection (Pro and up), and custom domains (Starter and up) |
 | **Analytics** | Visitor counts, locations, traffic sources, and devices (Business and up) |
@@ -157,7 +157,7 @@ Intelligence means AI agents that do more than answer questions. They are **pers
 
 ### Execution: Automations & Integrations
 
-Execution means **automation workflows**. They make your app react to events across 100+ outside tools.
+Execution means **automation workflows**. They make your app react to events across your outside tools.
 
 | App Type | Automation Workflows Created |
 |---|---|
@@ -167,7 +167,7 @@ Execution means **automation workflows**. They make your app react to events acr
 | **Lead CRM** | New form submission → Create lead record → AI qualification score → Route to sales rep → Set follow-up reminder → Add to nurturing sequence |
 | **Help Desk** | Ticket submitted → AI categorizes issue → Route to specialist → Send acknowledgment → Track SLA timer → Follow-up survey on close |
 
-**Supported integration categories (100+ tools):**
+**Supported integration categories:**
 
 | Category | Tools |
 |---|---|
