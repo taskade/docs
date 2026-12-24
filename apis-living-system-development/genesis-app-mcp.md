@@ -286,7 +286,9 @@ Start the server from `mcp.json`, and sign in when VS Code asks. Use the Taskade
 
 ### ChatGPT
 
-ChatGPT connects to a remote MCP server as a custom connector in developer mode. It uses OAuth only.
+Open the [Taskade plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adaa1c62afc8191b378f12c8a6ea023), select **Connect**, and sign in to Taskade. You do not need an API key.
+
+If you cannot use the plugin, add the server by hand. ChatGPT connects to a remote MCP server as a custom connector in developer mode. It uses OAuth only.
 
 1. In ChatGPT settings, turn on developer mode for apps and connectors.
 2. Create a connector. Type `Taskade` as the name and `https://www.taskade.com/mcp` as the server URL.
