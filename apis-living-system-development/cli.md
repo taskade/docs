@@ -95,6 +95,8 @@ Except for Claude Desktop, each command shows the change first:
 - For an AI agent that the CLI knows, the command only prints the change too, also in a terminal. See [An AI agent in a terminal](#an-ai-agent-in-a-terminal).
 - When the command of a client (`claude`, `codex` or `code`) is not on your PATH, the CLI changes nothing. It prints the command of the client, the install step, and the command to run after that step.
 
+On Windows, since version 0.3.6, you can copy the client command that `plug` prints into `cmd.exe`, Windows PowerShell 5.1 or PowerShell 7. In earlier versions, the printed `code --add-mcp` command for VS Code did not work in these shells.
+
 After a change, the CLI prints the next step and one prompt to try in your agent:
 
 {% code overflow="wrap" %}
