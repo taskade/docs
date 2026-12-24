@@ -10,7 +10,7 @@ The hosted Taskade MCP server lets Claude, ChatGPT or another AI assistant add t
 Connect Claude, Codex, Grok Build (formerly Cursor), VS Code, ChatGPT, or any MCP client to your Taskade workspace through the hosted server at `https://www.taskade.com/mcp`. You install nothing: add the URL, sign in, and your client can work with projects, tasks, agents, automations, App Kits, and Taskade Genesis app source. It can also ask Taskade EVE to build an app.
 
 {% hint style="info" %}
-**TL;DR:** Add `https://www.taskade.com/mcp` to your MCP client and sign in with Taskade. It works on every plan, Free included, with a daily limit on tool calls. For a local server that wraps REST API v1 in legacy mode, see [Workspace MCP](workspace-mcp.md).
+**TL;DR:** Add `https://www.taskade.com/mcp` to your MCP client and sign in with Taskade. You sign in with your browser, so you need no API key. It works on every plan, Free included, with a daily limit on tool calls. [Taskade MCP Server Questions](mcp-questions.md) has a short answer for each client. For a local server that wraps REST API v1 in legacy mode, see [Workspace MCP](workspace-mcp.md).
 {% endhint %}
 
 ```text

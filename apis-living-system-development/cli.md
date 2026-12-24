@@ -491,6 +491,7 @@ Three npm packages run the same CLI. Their sources are in the [taskade/cli](http
 ## Next steps
 
 - [Hosted Taskade MCP](genesis-app-mcp.md): the setup for each client, the tools of the server, and the limits.
+- [Taskade MCP Server Questions](mcp-questions.md): short answers about plans, sign-in and each AI client.
 - [Connect an AI Agent](../getting-started/ai-agents.md): the three install paths, and the Taskade skill.
 - [Which Taskade MCP do I want?](mcp-overview.md): compare the hosted server, the local server, and the MCP Client connector.
 - [taskade/cli on GitHub](https://github.com/taskade/cli): the source and the README of the CLI.
