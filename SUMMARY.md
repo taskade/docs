@@ -168,6 +168,7 @@
 * [TypeScript SDK (Preview)](apis-living-system-development/sdk-quickstart.md)
   * [SDK Cookbook](apis-living-system-development/sdk-cookbook.md)
 * [Which Taskade MCP Do I Want?](apis-living-system-development/mcp-overview.md)
+* [Taskade MCP Server Questions](apis-living-system-development/mcp-questions.md)
 * [Workspace MCP](apis-living-system-development/workspace-mcp.md)
   * [Run Your Live App by Talking to Claude](apis-living-system-development/run-your-app-with-ai.md)
   * [Workspace MCP: Advanced](apis-living-system-development/workspace-mcp-advanced.md)
