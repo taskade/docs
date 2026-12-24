@@ -36,7 +36,7 @@ flowchart TD
     FEATURES --> UI[User Interface<br/>Professional design]
     FEATURES --> AI[AI Assistant<br/>Business-trained]
     FEATURES --> AUTO[Automations<br/>Workflow logic]
-    FEATURES --> INT[Integrations<br/>100+ tools]
+    FEATURES --> INT[Integrations<br/>Your other tools]
 
     DB --> LIVE[Live & Shareable<br/>Instant URL]
     UI --> LIVE

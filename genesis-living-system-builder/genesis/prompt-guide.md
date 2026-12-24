@@ -224,7 +224,7 @@ Use these phrases when you build:
 |---|---|---|
 | "Make me an app" | Too vague. Genesis cannot guess what you want. | "Build a customer feedback form with star ratings and email notifications" |
 | You ask for all features at one time | A prompt with too much gives confused results. | Start simple, then improve with more prompts. |
-| You forget integrations | You do not use the 100+ tools that Genesis can connect. | Always name the tools that you use. |
+| You forget integrations | You do not use the integrations that Taskade Genesis can connect. | Always name the tools that you use. |
 | You do not test after each change | Errors add up if you do not find them early. | Do a test after each change. |
 | You forget agents | You lose the Intelligence pillar. | Ask: "Who would I hire to manage this?" That person is your agent. |
 | You skip permissions | All users see all data. | Define roles and access levels. |

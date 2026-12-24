@@ -81,7 +81,7 @@ Developers can build on the REST API v1, the action-based Public API v2, webhook
 - [Action & Trigger Reference](https://docs.taskade.com/automations/automation/actions): Complete action reference — create tasks, run agents, send HTTP requests, chain steps.
 - [Workflow Generator](https://docs.taskade.com/automations/automation/workflow-generator): Build complex automations from plain English — triggers, branches, loops, integrations.
 - [Integration Overview](https://docs.taskade.com/automations/automation/comprehensive-integration-guide): Connect Slack, Gmail, HubSpot, Sheets, and more, plus custom HTTP and webhook integrations.
-- [Integration Options](https://docs.taskade.com/automations/automation/integrations): Triggers and actions for 100+ tools, plus custom webhook integrations.
+- [Integration Options](https://docs.taskade.com/automations/automation/integrations): Triggers and actions for your other tools, plus custom webhook integrations.
 - [Automation Recipes](https://docs.taskade.com/automations/automation/recipes): Ready-to-use recipes with flow outlines — publishing, lead capture, ticket routing, GitHub sync.
 
 ## Workspaces
@@ -126,7 +126,7 @@ Developers can build on the REST API v1, the action-based Public API v2, webhook
 
 - [Which Taskade MCP do I want?](https://docs.taskade.com/developers/mcp-overview): Pick a Taskade MCP path: the hosted Taskade MCP server, the local package (@taskade/mcp-server), the MCP Client step in an automation to call an outside MCP server, or the MCP servers that Taskade EVE can call.
 - [Taskade MCP Server Questions](https://docs.taskade.com/developers/mcp-questions): The hosted MCP server works on every Taskade plan, Free included, and needs no API key. One short answer for each AI client, the CLI and the tools.
-- [Workspace MCP](https://docs.taskade.com/developers/workspace-mcp): Connect Claude Desktop, Grok Build (formerly Cursor), Claude Code, Windsurf, VS Code, and more to your workspace via @taskade/mcp-server.
+- [Workspace MCP](https://docs.taskade.com/developers/workspace-mcp): Connect Claude Desktop, Grok Build (formerly Cursor), Claude Code, Devin Desktop (formerly Windsurf), VS Code, and more to your workspace via @taskade/mcp-server.
 - [Workspace MCP: Advanced](https://docs.taskade.com/developers/workspace-mcp/workspace-mcp-advanced): Rate limits, multi-client setup, troubleshooting, and security for production use.
 - [Run Your Live App by Talking to Claude](https://docs.taskade.com/developers/workspace-mcp/run-your-app-with-ai): Run your Genesis app's day-to-day data through conversation — no IDs, no API code.
 - [Hosted Taskade MCP](https://docs.taskade.com/developers/workspace-mcp/genesis-app-mcp): Orchestrate your workspace from any MCP client via https://www.taskade.com/mcp (OAuth 2.0) — create projects, manage and prompt agents, and edit your Genesis app's source.

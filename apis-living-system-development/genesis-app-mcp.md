@@ -1,6 +1,6 @@
 ---
 description: >-
-  Connect Claude, Claude Code, Codex, Grok Build, VS Code, ChatGPT, Windsurf, or any MCP client to the hosted Taskade MCP server at taskade.com/mcp.
+  Connect Claude, Claude Code, Codex, Grok Build, VS Code, ChatGPT, Devin Desktop (formerly Windsurf), or any MCP client to the hosted Taskade MCP server at taskade.com/mcp.
 ---
 
 # Hosted Taskade MCP
@@ -294,21 +294,21 @@ ChatGPT connects to a remote MCP server as a custom connector in developer mode.
 
 Developer mode is available only on some ChatGPT plans, and the labels change often. If you cannot find it, search the ChatGPT help for "developer mode" and "connectors".
 
-### Windsurf
+### Devin Desktop (formerly Windsurf)
 
-Windsurf reads MCP servers from `~/.codeium/windsurf/mcp_config.json`. A remote server uses `serverUrl`.
+Devin Desktop reads your MCP servers from `~/.config/devin/mcp_config.json`. On Windows, the file is `%APPDATA%\devin\mcp_config.json`. A remote server uses `url`.
 
 ```json
 {
   "mcpServers": {
     "taskade": {
-      "serverUrl": "https://www.taskade.com/mcp"
+      "url": "https://www.taskade.com/mcp"
     }
   }
 }
 ```
 
-If Windsurf does not open a sign-in page, add the `headers` block from "Other clients" below.
+If Devin Desktop does not open a sign-in page, add the `headers` block from "Other clients" below.
 
 ### Other clients
 

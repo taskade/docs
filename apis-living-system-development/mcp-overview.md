@@ -110,7 +110,7 @@ No. Neither MCP server publishes an app that is not live yet. An edit to an app 
 
 ## Next steps
 
-- [Hosted Taskade MCP](genesis-app-mcp.md): set up Claude, Claude Code, Codex, Grok Build, VS Code, ChatGPT, or Windsurf. The server has its own setup page at [taskade.com/mcp](https://www.taskade.com/mcp).
+- [Hosted Taskade MCP](genesis-app-mcp.md): set up Claude, Claude Code, Codex, Grok Build, VS Code, ChatGPT, or Devin Desktop (formerly Windsurf). The server has its own setup page at [taskade.com/mcp](https://www.taskade.com/mcp).
 - [MCP developer docs](https://www.taskade.com/docs/mcp): the MCP pages on taskade.com.
 - [Taskade App Factory](https://www.taskade.com/apps): App Kits that hosted MCP can find and copy.
 - [Workspace MCP](workspace-mcp.md): install the local server.
