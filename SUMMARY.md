@@ -48,6 +48,7 @@
   * [Tools for AI Agents](genesis-living-system-builder/ai-features/agent-tools.md)
   * [AI Agent Teams](genesis-living-system-builder/ai-features/agent-teams.md)
   * [Multi-Agent Collaboration](genesis-living-system-builder/ai-features/multi-agents.md)
+  * [Add AI Agent Responses to a Project](genesis-living-system-builder/ai-features/agent-responses.md)
   * [Image Generation](genesis-living-system-builder/ai-features/image-generation.md)
   * [Media AI Chat](genesis-living-system-builder/ai-features/media-ai-chat.md)
   * [Autopilot](genesis-living-system-builder/ai-features/autopilot.md)

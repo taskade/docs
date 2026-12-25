@@ -70,6 +70,7 @@ Developers can build on the REST API v1, the action-based Public API v2, webhook
 - [Tools for AI Agents](https://docs.taskade.com/ai-features/ai-features/agent-tools): Native tools, Slack/Gmail/HubSpot integrations, custom automation tools, and human-in-the-loop approvals.
 - [AI Agent Teams](https://docs.taskade.com/ai-features/ai-features/agent-teams): Teams of agents where Taskade picks the best-qualified agent to respond.
 - [Multi-Agent Collaboration](https://docs.taskade.com/ai-features/ai-features/multi-agents): Specialized agents collaborating on projects, with Taskade EVE orchestrating handoffs.
+- [Add AI Agent Responses to a Project](https://docs.taskade.com/ai-features/ai-features/agent-responses): Insert, replace or add an AI Agent response in a project as tasks, prompt an AI Team in a project, and the limits of these actions.
 - [Image Generation](https://docs.taskade.com/ai-features/ai-features/image-generation): Generate images in Taskade EVE chat with prompt templates, auto-saved to Media.
 - [Media AI Chat](https://docs.taskade.com/ai-features/ai-features/media-ai-chat): Chat with files, projects, and media — extract insights and generate content.
 - [Autopilot](https://docs.taskade.com/ai-features/ai-features/autopilot): Turn one prompt into a full workspace of connected projects, agents, teams, and automations.

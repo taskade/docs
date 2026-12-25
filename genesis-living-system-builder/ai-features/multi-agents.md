@@ -130,7 +130,7 @@ AI agents and team members can be in the same chat:
 | **Human team members** | Give direction, make decisions, add context |
 | **Taskade EVE** | Orchestrates the chat and can call other agents |
 
-> **Tip:** Type @ and the name of an agent to send a question or a task to that agent.
+> **Tip:** In Taskade EVE chat, mention an agent by its name, and Taskade EVE gives the work to that agent. To run an agent on a task in a project, type `/` and the name of its command. Read [Add AI Agent Responses to a Project](agent-responses.md).
 
 ---
 
