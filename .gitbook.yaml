@@ -58,6 +58,27 @@ redirects:
   industry-solutions: taskade-genesis/genesis/examples-and-templates
   account-management: help/account-management
   vision: contributing/vision
+  # Old developer hub paths (developers.taskade.com/docs/...)
+  api: apis-living-system-development/comprehensive-api-guide/README.md
+  api/agents: apis-living-system-development/comprehensive-api-guide/agents/README.md
+  api/agents/create: apis-living-system-development/comprehensive-api-guide/folders/create-agent-in-folder.md
+  api/agents/public-access: apis-living-system-development/comprehensive-api-guide/agents/update-agent-public-access.md
+  api/folders: apis-living-system-development/comprehensive-api-guide/folders/README.md
+  api/folders/projects: apis-living-system-development/comprehensive-api-guide/folders/get-folder-projects.md
+  api/me: apis-living-system-development/comprehensive-api-guide/me/README.md
+  api/media: apis-living-system-development/comprehensive-api-guide/media/README.md
+  api/projects: apis-living-system-development/comprehensive-api-guide/projects/README.md
+  api/projects/copy: apis-living-system-development/comprehensive-api-guide/projects/copy-project.md
+  api/projects/sharelink: apis-living-system-development/comprehensive-api-guide/projects/get-share-link.md
+  api/tasks: apis-living-system-development/comprehensive-api-guide/tasks/README.md
+  api/tasks/assignees: apis-living-system-development/comprehensive-api-guide/tasks/update-task-assignees.md
+  api/tasks/complete: apis-living-system-development/comprehensive-api-guide/tasks/complete-task.md
+  api/tasks/create: apis-living-system-development/comprehensive-api-guide/tasks/create-task.md
+  api/tasks/date: apis-living-system-development/comprehensive-api-guide/tasks/update-task-date.md
+  api/workspaces: apis-living-system-development/comprehensive-api-guide/workspaces/README.md
+  api/workspaces/folders: apis-living-system-development/comprehensive-api-guide/workspaces/get-folders.md
+  api/workspaces/projects: apis-living-system-development/comprehensive-api-guide/workspaces/get-projects.md
+  start: apis-living-system-development/developers/authentication.md
 
 integrations:
   googleAnalytics:
