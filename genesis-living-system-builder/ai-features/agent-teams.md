@@ -75,7 +75,9 @@ The team uses the project as context. Thus the answers come from your real work.
 
 ### Assign a Team to Tasks
 
-In a project, type **/** and the team name to assign the team to a task. The team picks the correct agent for the content of the task.
+In a project, type **/** and the team name to assign the team to a task. The team picks the correct agent for the content of the task. When the response is ready, click **Insert** or **Replace**.
+
+For the steps to review a response and save it in a project, read [Add AI Agent Responses to a Project](agent-responses.md).
 
 ## Execution Modes
 

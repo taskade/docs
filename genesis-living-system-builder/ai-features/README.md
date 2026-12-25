@@ -16,6 +16,7 @@ With AI features, you can make AI agents that read your workspace, answer from y
 | Let an agent use tools and take actions | [Tools for AI Agents](agent-tools.md) |
 | Build a team of agents | [AI Agent Teams](agent-teams.md) |
 | Run multiple agents together | [Multi-Agent Collaboration](multi-agents.md) |
+| Insert an agent response in a project | [Add AI Agent Responses to a Project](agent-responses.md) |
 
 AI features are the Intelligence layer of Workspace DNA. Your agents use your projects and files to answer questions and do work.
 
