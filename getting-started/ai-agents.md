@@ -42,6 +42,7 @@ Pick your client. Every client uses the same server: `https://www.taskade.com/mc
 | **Claude Code** | Run the Claude Code command below this table, then run `/mcp` and sign in. |
 | **Claude Code plugin** | Run `claude plugin marketplace add taskade/skills`, then `claude plugin install taskade@taskade-skills`. You get the server, the Taskade skill and one skill for each job. Then run `/mcp` and sign in. |
 | **Claude (desktop and web)** | **Settings → Connectors → Add custom connector**. Name it `Taskade` and paste the URL. |
+| **ChatGPT** | Open the [Taskade plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adaa1c62afc8191b378f12c8a6ea023), select **Connect**, and sign in to Taskade. To add the server by hand, use the [ChatGPT steps](../apis-living-system-development/genesis-app-mcp.md#chatgpt). |
 | **Grok Build, VS Code** | In Taskade, open **Settings → API → MCP connection** and click **Add to Grok Build** or **Add to VS Code**. |
 | **Any other MCP client** | Add the URL as a remote MCP server or connector, then sign in. |
 | **A client that only takes headers** | Create a personal access token at [Settings → API](https://www.taskade.com/settings/api) and send `Authorization: Bearer <token>`. Never commit a token to a file. |
